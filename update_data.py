@@ -19,8 +19,8 @@ OUTPUT_FILE = os.path.join(DATA_DIR, "market_data.json")
 THEMES_FILE = "themes.csv"
 
 INCLUDE_ALL_NSE_EQUITIES = True
-MAX_NEW_PROFILES_PER_RUN = 900   # Fetches up to 900 missing business summaries per run & caches permanently
-MAX_LLM_BATCHES_PER_RUN = 18     # Up to 1,080 stocks (18 x 60) classified by Gemini per run
+MAX_NEW_PROFILES_PER_RUN = 900
+MAX_LLM_BATCHES_PER_RUN = 18
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -32,7 +32,11 @@ WIKI_HEADERS = {
     "Accept": "application/json",
 }
 
-# Maps Yahoo Finance 145+ granular industryKey tags to India Theme > SubTheme taxonomy
+THEME_ALIAS_MAP = {
+    "Education & Digital Learning": "Education & EdTech",
+    "Chemicals & Agrochemicals": "Chemicals & Agrochemicals",
+}
+
 YF_INDUSTRY_MAP = {
     # Education & EdTech
     "education-training-services": ("Education & EdTech", "EdTech & Test Prep Platforms"),
@@ -77,10 +81,10 @@ YF_INDUSTRY_MAP = {
     "medical-instruments-supplies": ("Hospitals & Diagnostics", "Diagnostic Labs & MedTech"),
     "medical-distribution": ("Pharma & Life Sciences", "Specialty & Domestic Pharma"),
     "health-information-services": ("Hospitals & Diagnostics", "Diagnostic Labs & MedTech"),
-    # Banking, NBFCs, Capital Markets & Insurance
+    # Banking, NBFCs, Fintech, Capital Markets & Insurance
     "banks-regional": ("Banking", "Regional & Mid Private Banks"),
     "banks-diversified": ("Banking", "Large Private Banks"),
-    "credit-services": ("NBFCs & Microfinance", "Consumer & Diversified NBFCs"),
+    "credit-services": ("Fintech & Digital Payments", "Digital Payments & Merchant Tech"),
     "mortgage-finance": ("NBFCs & Microfinance", "Gold & Housing Finance"),
     "financial-conglomerates": ("NBFCs & Microfinance", "Consumer & Diversified NBFCs"),
     "capital-markets": ("Capital Markets & WealthTech", "Brokers AMCs & Wealth Managers"),
@@ -91,12 +95,13 @@ YF_INDUSTRY_MAP = {
     "insurance-diversified": ("Insurance", "General & Health Insurance"),
     "insurance-specialty": ("Insurance", "General & Health Insurance"),
     "insurance-reinsurance": ("Insurance", "General & Health Insurance"),
-    "insurance-brokers": ("Insurance", "General & Health Insurance"),
+    "insurance-brokers": ("Fintech & Digital Payments", "InsurTech LendingTech & Wealth Infra"),
     "healthcare-plans": ("Insurance", "General & Health Insurance"),
-    # Chemicals, Metals & Oil/Gas
+    # Chemicals, Agri-Inputs, Metals & Oil/Gas
     "specialty-chemicals": ("Chemicals & Agrochemicals", "Specialty & Fluorochemicals"),
     "chemicals": ("Chemicals & Agrochemicals", "Specialty & Fluorochemicals"),
-    "agricultural-inputs": ("Chemicals & Agrochemicals", "Agrochemicals & Fertilizers"),
+    "agricultural-inputs": ("Agri-Inputs Seeds & Aquaculture", "Agrochemicals Seeds & Fertilizers"),
+    "farm-products": ("Agri-Inputs Seeds & Aquaculture", "Aquaculture Poultry & Agri-Processing"),
     "steel": ("Metals Mining & Pipes", "Ferrous Steel"),
     "aluminum": ("Metals Mining & Pipes", "Non-Ferrous & Mining"),
     "copper": ("Metals Mining & Pipes", "Non-Ferrous & Mining"),
@@ -112,7 +117,7 @@ YF_INDUSTRY_MAP = {
     "oil-gas-midstream": ("Oil Gas & Petrochemicals", "Gas Transmission & City Gas"),
     "oil-gas-equipment-services": ("Oil Gas & Petrochemicals", "Upstream & Refining"),
     "oil-gas-drilling": ("Oil Gas & Petrochemicals", "Upstream & Refining"),
-    # Infrastructure, Real Estate & Cement
+    # Infrastructure, Real Estate, Cement & Paints/Home Decor
     "engineering-construction": ("Infrastructure & EPC", "Heavy EPC & Civil Engineering"),
     "real-estate-development": ("Real Estate & REITs", "Residential & Commercial Developers"),
     "real-estate-services": ("Real Estate & REITs", "Residential & Commercial Developers"),
@@ -121,7 +126,7 @@ YF_INDUSTRY_MAP = {
     "reit-retail": ("Real Estate & REITs", "Listed REITs"),
     "reit-diversified": ("Real Estate & REITs", "Listed REITs"),
     "building-materials": ("Cement & Building Materials", "Cement Manufacturers"),
-    "building-products-equipment": ("Cement & Building Materials", "Tiles Sanitaryware & Plywood"),
+    "building-products-equipment": ("Paints Tiles & Home Decor", "Tiles Sanitaryware & Wood Panels"),
     # Consumer, Retail, QSR & FMCG
     "apparel-retail": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
     "department-stores": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
@@ -130,12 +135,11 @@ YF_INDUSTRY_MAP = {
     "luxury-goods": ("Consumer Discretionary & Retail", "Jewellery & Luxury"),
     "footwear-accessories": ("Consumer Discretionary & Retail", "Footwear & Luggage"),
     "furnishings-fixtures-appliances": ("Consumer Discretionary & Retail", "Home Appliances & FMEG"),
-    "home-improvement-retail": ("Consumer Discretionary & Retail", "Home Appliances & FMEG"),
+    "home-improvement-retail": ("Paints Tiles & Home Decor", "Tiles Sanitaryware & Wood Panels"),
     "restaurants": ("Consumer Internet & QSR", "Quick Service Restaurants"),
     "household-personal-products": ("FMCG Staples & Beverages", "Personal Care & Staples"),
     "packaged-foods": ("FMCG Staples & Beverages", "Packaged Foods & Dairy"),
     "confectioners": ("FMCG Staples & Beverages", "Packaged Foods & Dairy"),
-    "farm-products": ("FMCG Staples & Beverages", "Packaged Foods & Dairy"),
     "grocery-stores": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
     "beverages-non-alcoholic": ("FMCG Staples & Beverages", "Packaged Foods & Dairy"),
     "beverages-brewers": ("FMCG Staples & Beverages", "Alcoholic Beverages"),
@@ -150,7 +154,7 @@ YF_INDUSTRY_MAP = {
     "railroads": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
     "integrated-freight-logistics": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
     "trucking": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
-    # Telecom, Textiles, Water/ESG, Media & Industrials
+    # Telecom, Textiles, Water/ESG, Media, Packaging & Industrials
     "telecom-services": ("Telecom & Connectivity", "Telecom Operators & Towers"),
     "communication-equipment": ("Telecom & Connectivity", "Telecom Equipment & Optical Fiber"),
     "apparel-manufacturing": ("Textiles & Apparel", "Apparel & Garment Exporters"),
@@ -162,11 +166,11 @@ YF_INDUSTRY_MAP = {
     "entertainment": ("Media Gaming & Entertainment", "Broadcasters Multiplexes & Music"),
     "advertising-agencies": ("Media Gaming & Entertainment", "Gaming & Digital Media"),
     "electronic-gaming-multimedia": ("Media Gaming & Entertainment", "Gaming & Digital Media"),
-    "specialty-industrial-machinery": ("Industrial Engineering & Services", "Industrial Consumables & Pumps"),
+    "specialty-industrial-machinery": ("Drones Robotics & Automation", "Industrial Automation & Robotics"),
     "farm-heavy-construction-machinery": ("Industrial Engineering & Services", "Industrial Consumables & Pumps"),
     "tools-accessories": ("Industrial Engineering & Services", "Industrial Consumables & Pumps"),
-    "packaging-containers": ("Industrial Engineering & Services", "Packaging & Paper"),
-    "paper-paper-products": ("Industrial Engineering & Services", "Packaging & Paper"),
+    "packaging-containers": ("Packaging & Paper", "Flexible Packaging & Specialty Films"),
+    "paper-paper-products": ("Packaging & Paper", "Paper & Forest Products"),
     "staffing-employment-services": ("Industrial Engineering & Services", "B2B Staffing & Business Services"),
     "specialty-business-services": ("Industrial Engineering & Services", "B2B Staffing & Business Services"),
     "security-protection-services": ("Industrial Engineering & Services", "B2B Staffing & Business Services"),
@@ -174,8 +178,71 @@ YF_INDUSTRY_MAP = {
     "personal-services": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
 }
 
-# Business-nature domain scorers (first 2 sentences of business description weighted 3x)
 SCORED_SUBTHEMES = [
+    {
+        "theme": "Cybersecurity & Digital Trust",
+        "subtheme": "Cybersecurity Software & Managed Security",
+        "allowed_ik": set(),
+        "phrases": {
+            "cybersecurity": 10, "cyber security": 10, "antivirus": 10, "endpoint security": 10,
+            "malware": 9, "ransomware": 9, "threat detection": 9, "vulnerability management": 10,
+            "information security": 9, "network security": 9, "cloud security": 9, "seqrite": 10,
+            "quick heal": 10, "saksoft": 10, "subex": 9, "fraud management": 9, "penetration testing": 10,
+        },
+        "threshold": 7,
+    },
+    {
+        "theme": "Cybersecurity & Digital Trust",
+        "subtheme": "Digital Identity PKI & e-Governance",
+        "allowed_ik": set(),
+        "phrases": {
+            "digital signature": 10, "certifying authority": 10, "pki": 10, "public key infrastructure": 10,
+            "digital trust": 10, "emudhra": 10, "protean": 10, "e-governance": 9, "digital identity": 10,
+            "authentication": 8, "payment infrastructure": 8,
+        },
+        "threshold": 7,
+    },
+    {
+        "theme": "Fintech & Digital Payments",
+        "subtheme": "Digital Payments & Merchant Tech",
+        "allowed_ik": set(),
+        "phrases": {
+            "digital payment": 10, "upi": 10, "payment gateway": 10, "merchant payment": 10,
+            "soundbox": 10, "pos terminal": 10, "fintech": 9, "prepaid card": 9, "spend management": 9,
+            "paytm": 10, "mobikwik": 10, "zaggle": 10, "infibeam": 10, "cash management": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Fintech & Digital Payments",
+        "subtheme": "InsurTech LendingTech & Wealth Infra",
+        "allowed_ik": set(),
+        "phrases": {
+            "insurtech": 10, "insurance aggregator": 10, "policybazaar": 10, "paisabazaar": 10,
+            "registrar and transfer agent": 10, "rta": 8, "mutual fund servicing": 10, "digital lending": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Drones Robotics & Automation",
+        "subtheme": "Drones & Unmanned Systems",
+        "allowed_ik": set(),
+        "phrases": {
+            "drone": 10, "uav": 10, "unmanned aerial": 10, "counter-drone": 10, "anti-drone": 10,
+            "ideaforge": 10, "quadcopter": 10,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Drones Robotics & Automation",
+        "subtheme": "Industrial Automation & Robotics",
+        "allowed_ik": set(),
+        "phrases": {
+            "industrial automation": 10, "robotics": 10, "process automation": 9, "control system": 8,
+            "cnc": 8, "precision engineering": 8, "gearbox": 8,
+        },
+        "threshold": 8,
+    },
     {
         "theme": "Education & EdTech",
         "subtheme": "EdTech & Test Prep Platforms",
@@ -198,6 +265,65 @@ SCORED_SUBTHEMES = [
             "textbook": 9, "educational publishing": 10, "curriculum": 8, "niit": 9, "aptech": 9,
         },
         "threshold": 7,
+    },
+    {
+        "theme": "Agri-Inputs Seeds & Aquaculture",
+        "subtheme": "Agrochemicals Seeds & Fertilizers",
+        "allowed_ik": set(),
+        "phrases": {
+            "agrochemical": 10, "crop protection": 10, "pesticide": 10, "herbicide": 10,
+            "insecticide": 10, "hybrid seed": 10, "fertilizer": 10, "urea": 9, "npk": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Agri-Inputs Seeds & Aquaculture",
+        "subtheme": "Aquaculture Poultry & Agri-Processing",
+        "allowed_ik": set(),
+        "phrases": {
+            "shrimp": 10, "aquaculture": 10, "prawn": 10, "fish feed": 10, "poultry": 10,
+            "basmati": 10, "rice": 8, "animal feed": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Paints Tiles & Home Decor",
+        "subtheme": "Paints Coatings & Adhesives",
+        "allowed_ik": set(),
+        "phrases": {
+            "decorative paint": 10, "paints and coatings": 10, "industrial coating": 9,
+            "adhesive": 10, "sealant": 9, "waterproofing": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Paints Tiles & Home Decor",
+        "subtheme": "Tiles Sanitaryware & Wood Panels",
+        "allowed_ik": set(),
+        "phrases": {
+            "ceramic tile": 10, "vitrified tile": 10, "sanitaryware": 10, "faucet": 9,
+            "plywood": 10, "mdf": 10, "laminate": 10,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Packaging & Paper",
+        "subtheme": "Flexible Packaging & Specialty Films",
+        "allowed_ik": set(),
+        "phrases": {
+            "flexible packaging": 10, "bopp": 10, "bopet": 10, "packaging film": 10,
+            "laminated tube": 10, "carton": 9, "corrugated": 9,
+        },
+        "threshold": 8,
+    },
+    {
+        "theme": "Packaging & Paper",
+        "subtheme": "Paper & Forest Products",
+        "allowed_ik": set(),
+        "phrases": {
+            "writing and printing paper": 10, "paperboard": 10, "kraft paper": 10, "pulp and paper": 10,
+        },
+        "threshold": 8,
     },
     {
         "theme": "Semiconductors & Electronics",
@@ -234,7 +360,7 @@ SCORED_SUBTHEMES = [
         "allowed_ik": set(),
         "phrases": {
             "defence": 8, "defense": 8, "radar": 9, "avionics": 10, "electronic warfare": 10,
-            "drone": 9, "uav": 9, "unmanned aerial": 10, "aerospace": 8, "military": 8,
+            "aerospace": 8, "military": 8,
         },
         "threshold": 8,
     },
@@ -383,7 +509,6 @@ def save_profiles_cache(cache: dict):
 
 
 def fetch_nse_equity_names() -> dict:
-    """Fetches official NSE EQUITY_L.csv mapping every NSE symbol to its full company name."""
     url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
     try:
         resp = requests.get(url, headers=HEADERS, timeout=20)
@@ -407,7 +532,6 @@ def fetch_nse_equity_names() -> dict:
 
 
 def fetch_nse_bhavcopy_for_date(dt: datetime, mapped_symbols: set, include_all_eq: bool = True):
-    """Fetches official NSE Full Bhavcopy CSV (EQ, BE, BZ + mapped SM/ST/SZ)."""
     date_str = dt.strftime("%d%m%Y")
     url = f"https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{date_str}.csv"
     try:
@@ -453,7 +577,6 @@ def fetch_nse_bhavcopy_for_date(dt: datetime, mapped_symbols: set, include_all_e
 
 
 def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, days_back: int = 195):
-    """Seeds historical EOD closes & volumes and auto-backfills any newly added/listed symbols."""
     now_ist = datetime.now(IST)
     meta = load_cache_meta()
     known_universe = mapped_symbols | set(nse_name_map.keys())
@@ -463,7 +586,7 @@ def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, day
     if mode_upgraded:
         print("Upgrading cache to include all NSE EQ/BE/BZ equities...")
     elif newly_added_symbols:
-        print(f"Detected {len(newly_added_symbols)} new NSE symbols (including {sorted(list(newly_added_symbols))[:5]}). Backfilling...")
+        print(f"Detected {len(newly_added_symbols)} new NSE symbols. Backfilling...")
 
     for i in range(days_back, -1, -1):
         dt = now_ist - timedelta(days=i)
@@ -519,7 +642,6 @@ def fetch_wikipedia_summary(company_name: str) -> str:
 
 
 def fetch_single_nse_profile(sym: str, company_name: str):
-    """Fetches Yahoo Finance (.NS) industryKey & longBusinessSummary with Wikipedia fallback."""
     try:
         info = yf.Ticker(f"{sym}.NS").info or {}
         summary = str(info.get("longBusinessSummary") or "").strip()
@@ -579,14 +701,13 @@ def enrich_profiles_cache(symbols_by_turnover: list, nse_name_map: dict, cache: 
 
 
 def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cache: dict, allowed_pairs: list):
-    """Uses Gemini 3.5 Flash-Lite (when GEMINI_API_KEY secret is set) to classify NSE stocks by business nature."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         return cache
 
     to_classify = [
         s for s in symbols_by_turnover
-        if cache.get(s) and cache[s].get("llm_v") != 1
+        if cache.get(s) and cache[s].get("llm_v") != 2
     ]
     if not to_classify:
         return cache
@@ -645,7 +766,7 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
                     if (t_val, s_val) in valid_set:
                         cache[sym_u]["ai_t"] = t_val
                         cache[sym_u]["ai_s"] = s_val
-                        cache[sym_u]["llm_v"] = 1
+                        cache[sym_u]["llm_v"] = 2
                         classified_count += 1
             time.sleep(0.5)
         except Exception as e:
@@ -682,10 +803,9 @@ def score_phrase_match(core_text: str, body_text: str, phrase: str, weight: int)
 
 
 def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
-    """Classifies unmapped NSE stocks into their true Theme & SubTheme by business nature."""
     prof = profile or {}
 
-    if prof.get("llm_v") == 1 and prof.get("ai_t") and prof.get("ai_s"):
+    if prof.get("llm_v") == 2 and prof.get("ai_t") and prof.get("ai_s"):
         return (prof["ai_t"], prof["ai_s"])
 
     ik = prof.get("ik", "")
@@ -712,10 +832,21 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
     if ik in YF_INDUSTRY_MAP:
         return YF_INDUSTRY_MAP[ik]
 
-    # Company-name keyword fallback for newly listed NSE companies before Yahoo profile populates
     cn = cname.lower()
+    if any(k in cn for k in ("cyber", "quick heal", "emudhra", "saksoft", "subex", "protean", "infosec")):
+        return ("Cybersecurity & Digital Trust", "Cybersecurity Software & Managed Security")
+    if any(k in cn for k in ("fintech", "paytm", "mobikwik", "payment", "zaggle", "infibeam")):
+        return ("Fintech & Digital Payments", "Digital Payments & Merchant Tech")
+    if any(k in cn for k in ("drone", "unmanned", "robotics", "automation")):
+        return ("Drones Robotics & Automation", "Drones & Unmanned Systems")
     if any(k in cn for k in ("educat", "edutech", "learning", "school", "academy", "career", "niit", "aptech", "physicswallah", "tutorial")):
         return ("Education & EdTech", "EdTech & Test Prep Platforms")
+    if any(k in cn for k in ("fertiliz", "agro", "pesticide", "seed", "aqua", "shrimp", "poultry")):
+        return ("Agri-Inputs Seeds & Aquaculture", "Agrochemicals Seeds & Fertilizers")
+    if any(k in cn for k in ("paint", "ceramic", "tile", "plywood", "laminate", "sanitary", "adhesive")):
+        return ("Paints Tiles & Home Decor", "Paints Coatings & Adhesives")
+    if any(k in cn for k in ("packag", "polyplex", "paper", "pulp", "board")):
+        return ("Packaging & Paper", "Flexible Packaging & Specialty Films")
     if any(k in cn for k in ("pharma", "laborator", "lifescience", "biotech", "drugs", "remedies", "medica")):
         return ("Pharma & Life Sciences", "Specialty & Domestic Pharma")
     if any(k in cn for k in ("hospital", "healthcare", "diagnostic", "clinic", "medtech")):
@@ -728,7 +859,7 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
         return ("Capital Markets & WealthTech", "Brokers AMCs & Wealth Managers")
     if any(k in cn for k in ("insurance", "assurance")):
         return ("Insurance", "General & Health Insurance")
-    if any(k in cn for k in ("chem", "fertiliz", "agro", "pesticide", "fluor", "dye", "pigment")):
+    if any(k in cn for k in ("chem", "fluor", "dye", "pigment")):
         return ("Chemicals & Agrochemicals", "Specialty & Fluorochemicals")
     if any(k in cn for k in ("steel", "metal", "alloys", "iron", "mining", "aluminium", "copper", "zinc", "pipe", "tube")):
         return ("Metals Mining & Pipes", "Ferrous Steel")
@@ -746,7 +877,7 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
         return ("Infrastructure & EPC", "Heavy EPC & Civil Engineering")
     if any(k in cn for k in ("realty", "estate", "developer", "properti", "housing")):
         return ("Real Estate & REITs", "Residential & Commercial Developers")
-    if any(k in cn for k in ("cement", "ceramic", "tile", "plywood", "laminate", "paint")):
+    if any(k in cn for k in ("cement",)):
         return ("Cement & Building Materials", "Cement Manufacturers")
     if any(k in cn for k in ("textile", "spin", "yarn", "garment", "apparel", "fabric", "denim", "mill")):
         return ("Textiles & Apparel", "Home & Technical Textiles")
@@ -760,11 +891,11 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
         return ("Water Recycling & ESG", "Water Treatment & Desalination")
     if any(k in cn for k in ("media", "entertain", "broadcast", "film", "studio", "gaming", "television")):
         return ("Media Gaming & Entertainment", "Broadcasters Multiplexes & Music")
-    if any(k in cn for k in ("food", "agro", "dairy", "milk", "sugar", "tea", "coffee", "brewer", "distiller", "fmcg")):
+    if any(k in cn for k in ("food", "dairy", "milk", "sugar", "tea", "coffee", "brewer", "distiller", "fmcg")):
         return ("FMCG Staples & Beverages", "Packaged Foods & Dairy")
     if any(k in cn for k in ("jewel", "gold", "diamond", "retail", "fashion", "footwear", "appliance")):
         return ("Consumer Discretionary & Retail", "Apparel & Value Retail")
-    if any(k in cn for k in ("soft", "tech", "infotech", "system", "digital", "cyber", "cloud", "data")):
+    if any(k in cn for k in ("soft", "tech", "infotech", "system", "digital", "cloud", "data")):
         return ("IT Services & ER&D", "Mid-Cap IT & ER&D")
 
     return ("Industrial Engineering & Services", "Industrial Consumables & Pumps")
@@ -849,7 +980,7 @@ def pct_change(curr, past):
 
 def build_dashboard_json():
     themes_df = pd.read_csv(THEMES_FILE)
-    themes_df["Theme"] = themes_df["Theme"].str.strip()
+    themes_df["Theme"] = themes_df["Theme"].str.strip().map(lambda t: THEME_ALIAS_MAP.get(t, t))
     themes_df["SubTheme"] = themes_df["SubTheme"].str.strip()
     themes_df["Symbol"] = themes_df["Symbol"].str.strip().str.upper()
 
@@ -931,7 +1062,6 @@ def build_dashboard_json():
             "r6m": pct_change(px, get_past_close(sym, 126)),
         }
 
-    # Enrich & classify all unmapped NSE stocks sorted by highest daily turnover first
     unmapped_by_turnover = sorted(
         [s for s in stock_metrics.keys() if s not in mapped_symbols],
         key=lambda s: stock_metrics[s]["price"] * stock_metrics[s]["volume"],
@@ -954,7 +1084,6 @@ def build_dashboard_json():
     hierarchy = {}
     all_unique_loaded = {}
 
-    # 1. Manual themes.csv overrides first
     for _, row in themes_df.iterrows():
         t_name = row["Theme"]
         s_name = row["SubTheme"]
@@ -963,7 +1092,6 @@ def build_dashboard_json():
             hierarchy.setdefault(t_name, {}).setdefault(s_name, {})[sym] = stock_metrics[sym]
             all_unique_loaded[sym] = stock_metrics[sym]
 
-    # 2. Smart business-nature classification for all remaining ~1,600+ NSE stocks
     if INCLUDE_ALL_NSE_EQUITIES:
         for sym in unmapped_by_turnover:
             m = stock_metrics[sym]
