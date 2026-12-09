@@ -1,0 +1,7 @@
+nse-theme-tracker/
+├── themes.csv
+├── update_data.py
+├── index.html
+└── .github/
+    └── workflows/
+        └── update.yml
