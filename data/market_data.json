@@ -1,38 +1,3329 @@
 {
-  "updated_at": "09 Dec 2026, 07:41 PM IST",
+  "updated_at": "09 Dec 2026, 07:45 PM IST",
   "source": "NSE EOD Bhavcopy (2026-12-09)",
   "market_status": "Closed (EOD)",
   "summary": {
-    "themes": 4,
-    "subthemes": 8,
-    "stocks": 20,
-    "advancers": 6,
-    "decliners": 14
+    "themes": 30,
+    "subthemes": 78,
+    "stocks": 510,
+    "advancers": 221,
+    "decliners": 285
   },
   "themes": [
     {
-      "name": "Semiconductors & Electronics",
+      "name": "IT Services & ER&D",
       "subtheme_count": 2,
-      "stock_count": 6,
-      "r1d": 1.65,
-      "r1w": 3.19,
-      "r1m": 2.9,
-      "r3m": -3.77,
-      "r6m": -4.56,
-      "advancers": 3,
+      "stock_count": 14,
+      "r1d": 2.18,
+      "r1w": 7.26,
+      "r1m": 0.6,
+      "r3m": 6.25,
+      "r6m": 14.44,
+      "advancers": 12,
+      "decliners": 1,
+      "leader": "MASTEK",
+      "subthemes": [
+        {
+          "name": "Mid-Cap IT & ER&D",
+          "count": 9,
+          "r1d": 2.56,
+          "r1w": 6.61,
+          "r1m": 3.05,
+          "r3m": 6.63,
+          "r6m": 17.3,
+          "advancers": 7,
+          "decliners": 1,
+          "leader": "MASTEK",
+          "stocks": [
+            {
+              "symbol": "MASTEK",
+              "price": 1609.0,
+              "volume": 1215207,
+              "r1d": 7.14,
+              "r1w": 9.78,
+              "r1m": 8.96,
+              "r3m": -9.24,
+              "r6m": -0.28
+            },
+            {
+              "symbol": "SONATSOFTW",
+              "price": 240.28,
+              "volume": 2628004,
+              "r1d": 4.99,
+              "r1w": 6.98,
+              "r1m": 0.28,
+              "r3m": -15.77,
+              "r6m": -7.9
+            },
+            {
+              "symbol": "ZENSARTECH",
+              "price": 609.45,
+              "volume": 2316955,
+              "r1d": 3.99,
+              "r1w": 14.49,
+              "r1m": 7.15,
+              "r3m": 32.04,
+              "r6m": 28.39
+            },
+            {
+              "symbol": "BSOFT",
+              "price": 310.75,
+              "volume": 4288420,
+              "r1d": 3.58,
+              "r1w": 4.88,
+              "r1m": -7.88,
+              "r3m": 7.4,
+              "r6m": -4.15
+            },
+            {
+              "symbol": "MPHASIS",
+              "price": 2523.9,
+              "volume": 926554,
+              "r1d": 2.66,
+              "r1w": 4.1,
+              "r1m": 0.15,
+              "r3m": 4.21,
+              "r6m": 8.13
+            },
+            {
+              "symbol": "OFSS",
+              "price": 9800.0,
+              "volume": 165300,
+              "r1d": 1.03,
+              "r1w": 0.4,
+              "r1m": -4.06,
+              "r3m": -18.73,
+              "r6m": 0.45
+            },
+            {
+              "symbol": "COFORGE",
+              "price": 2278.0,
+              "volume": 1412897,
+              "r1d": 0.42,
+              "r1w": 10.42,
+              "r1m": 9.73,
+              "r3m": 15.47,
+              "r6m": 60.3
+            },
+            {
+              "symbol": "PERSISTENT",
+              "price": 6425.0,
+              "volume": 469641,
+              "r1d": 0.0,
+              "r1w": 3.91,
+              "r1m": 6.14,
+              "r3m": 13.86,
+              "r6m": 26.85
+            },
+            {
+              "symbol": "LTTS",
+              "price": 4555.6,
+              "volume": 71101,
+              "r1d": -0.73,
+              "r1w": 4.5,
+              "r1m": 6.95,
+              "r3m": 30.41,
+              "r6m": 43.93
+            }
+          ]
+        },
+        {
+          "name": "Tier-1 IT Services",
+          "count": 5,
+          "r1d": 1.49,
+          "r1w": 8.43,
+          "r1m": -3.8,
+          "r3m": 5.58,
+          "r6m": 9.29,
+          "advancers": 5,
+          "decliners": 0,
+          "leader": "HCLTECH",
+          "stocks": [
+            {
+              "symbol": "HCLTECH",
+              "price": 1604.6,
+              "volume": 7689096,
+              "r1d": 3.19,
+              "r1w": 15.03,
+              "r1m": 11.43,
+              "r3m": 24.06,
+              "r6m": 39.37
+            },
+            {
+              "symbol": "INFY",
+              "price": 1252.8,
+              "volume": 10600421,
+              "r1d": 1.94,
+              "r1w": 8.37,
+              "r1m": 6.04,
+              "r3m": 10.87,
+              "r6m": 5.49
+            },
+            {
+              "symbol": "TCS",
+              "price": 2693.0,
+              "volume": 5232077,
+              "r1d": 0.97,
+              "r1w": 6.77,
+              "r1m": 7.78,
+              "r3m": 16.88,
+              "r6m": 25.17
+            },
+            {
+              "symbol": "WIPRO",
+              "price": 204.29,
+              "volume": 15783753,
+              "r1d": 0.95,
+              "r1w": 5.84,
+              "r1m": 3.18,
+              "r3m": 15.81,
+              "r6m": 12.4
+            },
+            {
+              "symbol": "TECHM",
+              "price": 962.25,
+              "volume": 8391086,
+              "r1d": 0.4,
+              "r1w": 6.15,
+              "r1m": -47.45,
+              "r3m": -39.74,
+              "r6m": -36.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Capital Markets & WealthTech",
+      "subtheme_count": 2,
+      "stock_count": 14,
+      "r1d": 1.18,
+      "r1w": 1.76,
+      "r1m": 5.86,
+      "r3m": 7.06,
+      "r6m": 15.52,
+      "advancers": 11,
       "decliners": 3,
+      "leader": "MOTILALOFS",
+      "subthemes": [
+        {
+          "name": "Brokers AMCs & Wealth Managers",
+          "count": 9,
+          "r1d": 1.2,
+          "r1w": 1.21,
+          "r1m": 4.29,
+          "r3m": 5.05,
+          "r6m": 14.36,
+          "advancers": 7,
+          "decliners": 2,
+          "leader": "MOTILALOFS",
+          "stocks": [
+            {
+              "symbol": "MOTILALOFS",
+              "price": 1279.5,
+              "volume": 3625202,
+              "r1d": 4.46,
+              "r1w": 4.98,
+              "r1m": 16.11,
+              "r3m": 23.38,
+              "r6m": 55.82
+            },
+            {
+              "symbol": "360ONE",
+              "price": 1285.0,
+              "volume": 1007830,
+              "r1d": 2.88,
+              "r1w": 5.85,
+              "r1m": 12.23,
+              "r3m": 13.02,
+              "r6m": 21.81
+            },
+            {
+              "symbol": "NAM-INDIA",
+              "price": 1007.35,
+              "volume": 1770523,
+              "r1d": 2.66,
+              "r1w": 5.81,
+              "r1m": -5.43,
+              "r3m": -13.15,
+              "r6m": -4.53
+            },
+            {
+              "symbol": "HDFCAMC",
+              "price": 2664.2,
+              "volume": 849399,
+              "r1d": 2.02,
+              "r1w": 2.23,
+              "r1m": 0.54,
+              "r3m": 8.38,
+              "r6m": 8.61
+            },
+            {
+              "symbol": "UTIAMC",
+              "price": 848.05,
+              "volume": 107195,
+              "r1d": 0.31,
+              "r1w": 0.68,
+              "r1m": 1.8,
+              "r3m": -3.69,
+              "r6m": -7.21
+            },
+            {
+              "symbol": "ANANDRATHI",
+              "price": 2449.5,
+              "volume": 324948,
+              "r1d": 0.27,
+              "r1w": 1.22,
+              "r1m": 3.2,
+              "r3m": 10.54,
+              "r6m": 39.65
+            },
+            {
+              "symbol": "ANGELONE",
+              "price": 389.0,
+              "volume": 11029297,
+              "r1d": 0.17,
+              "r1w": 1.94,
+              "r1m": 17.52,
+              "r3m": 29.75,
+              "r6m": 19.44
+            },
+            {
+              "symbol": "ABSLAMC",
+              "price": 870.15,
+              "volume": 152804,
+              "r1d": -0.76,
+              "r1w": -5.19,
+              "r1m": -1.0,
+              "r3m": -18.09,
+              "r6m": -16.67
+            },
+            {
+              "symbol": "NUVAMA",
+              "price": 1730.1,
+              "volume": 342987,
+              "r1d": -1.18,
+              "r1w": -6.66,
+              "r1m": -6.38,
+              "r3m": -4.71,
+              "r6m": 12.36
+            }
+          ]
+        },
+        {
+          "name": "Exchanges & Depositories",
+          "count": 5,
+          "r1d": 1.14,
+          "r1w": 2.77,
+          "r1m": 8.69,
+          "r3m": 10.69,
+          "r6m": 17.61,
+          "advancers": 4,
+          "decliners": 1,
+          "leader": "CDSL",
+          "stocks": [
+            {
+              "symbol": "CDSL",
+              "price": 1433.0,
+              "volume": 3332317,
+              "r1d": 1.91,
+              "r1w": 0.56,
+              "r1m": 7.63,
+              "r3m": 2.75,
+              "r6m": 20.08
+            },
+            {
+              "symbol": "CAMS",
+              "price": 736.4,
+              "volume": 2280417,
+              "r1d": 1.71,
+              "r1w": 2.02,
+              "r1m": 3.43,
+              "r3m": -1.66,
+              "r6m": -0.51
+            },
+            {
+              "symbol": "BSE",
+              "price": 4114.5,
+              "volume": 3571335,
+              "r1d": 1.64,
+              "r1w": 3.64,
+              "r1m": 8.28,
+              "r3m": 20.67,
+              "r6m": 5.05
+            },
+            {
+              "symbol": "MCX",
+              "price": 4146.9,
+              "volume": 2475145,
+              "r1d": 0.75,
+              "r1w": 5.52,
+              "r1m": 17.54,
+              "r3m": 26.61,
+              "r6m": 46.86
+            },
+            {
+              "symbol": "KFINTECH",
+              "price": 976.0,
+              "volume": 705202,
+              "r1d": -0.31,
+              "r1w": 2.09,
+              "r1m": 6.57,
+              "r3m": 5.07,
+              "r6m": 16.57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Cloud & Data Centers",
+      "subtheme_count": 2,
+      "stock_count": 12,
+      "r1d": 1.15,
+      "r1w": 4.69,
+      "r1m": 5.18,
+      "r3m": -7.97,
+      "r6m": 0.89,
+      "advancers": 9,
+      "decliners": 3,
+      "leader": "NAUKRI",
+      "subthemes": [
+        {
+          "name": "AI Servers & Cloud Infra",
+          "count": 5,
+          "r1d": 1.21,
+          "r1w": 6.11,
+          "r1m": 9.44,
+          "r3m": -11.27,
+          "r6m": -1.54,
+          "advancers": 4,
+          "decliners": 1,
+          "leader": "AURIONPRO",
+          "stocks": [
+            {
+              "symbol": "AURIONPRO",
+              "price": 701.25,
+              "volume": 10368171,
+              "r1d": 3.1,
+              "r1w": 25.55,
+              "r1m": 21.17,
+              "r3m": 1.67,
+              "r6m": -5.63
+            },
+            {
+              "symbol": "E2E",
+              "price": 505.4,
+              "volume": 1379295,
+              "r1d": 2.84,
+              "r1w": -2.95,
+              "r1m": 3.77,
+              "r3m": -15.98,
+              "r6m": 17.45
+            },
+            {
+              "symbol": "TATACOMM",
+              "price": 1766.7,
+              "volume": 125512,
+              "r1d": 0.59,
+              "r1w": 2.63,
+              "r1m": 3.63,
+              "r3m": 0.6,
+              "r6m": -7.3
+            },
+            {
+              "symbol": "NETWEB",
+              "price": 4453.0,
+              "volume": 455247,
+              "r1d": 0.53,
+              "r1w": 6.06,
+              "r1m": 18.07,
+              "r3m": -14.25,
+              "r6m": 4.42
+            },
+            {
+              "symbol": "ANANTRAJ",
+              "price": 447.9,
+              "volume": 871830,
+              "r1d": -0.99,
+              "r1w": -0.75,
+              "r1m": 0.55,
+              "r3m": -28.39,
+              "r6m": -16.64
+            }
+          ]
+        },
+        {
+          "name": "Digital Platforms & Enterprise SaaS",
+          "count": 7,
+          "r1d": 1.1,
+          "r1w": 3.68,
+          "r1m": 2.14,
+          "r3m": -5.61,
+          "r6m": 2.62,
+          "advancers": 5,
+          "decliners": 2,
+          "leader": "NAUKRI",
+          "stocks": [
+            {
+              "symbol": "NAUKRI",
+              "price": 1300.0,
+              "volume": 3971645,
+              "r1d": 6.78,
+              "r1w": 9.29,
+              "r1m": 9.07,
+              "r3m": -1.5,
+              "r6m": 30.1
+            },
+            {
+              "symbol": "NEWGEN",
+              "price": 438.65,
+              "volume": 904318,
+              "r1d": 2.01,
+              "r1w": 6.29,
+              "r1m": -0.47,
+              "r3m": -16.42,
+              "r6m": -8.29
+            },
+            {
+              "symbol": "AFFLE",
+              "price": 1629.0,
+              "volume": 131224,
+              "r1d": 1.62,
+              "r1w": 0.07,
+              "r1m": 3.1,
+              "r3m": 0.77,
+              "r6m": 8.87
+            },
+            {
+              "symbol": "ROUTE",
+              "price": 445.55,
+              "volume": 291765,
+              "r1d": 1.31,
+              "r1w": 4.36,
+              "r1m": -1.32,
+              "r3m": -11.17,
+              "r6m": -12.81
+            },
+            {
+              "symbol": "TANLA",
+              "price": 669.1,
+              "volume": 517693,
+              "r1d": 0.47,
+              "r1w": 1.01,
+              "r1m": 2.7,
+              "r3m": 28.39,
+              "r6m": 33.13
+            },
+            {
+              "symbol": "INTELLECT",
+              "price": 578.8,
+              "volume": 1133670,
+              "r1d": -0.1,
+              "r1w": 3.46,
+              "r1m": 12.4,
+              "r3m": -15.71,
+              "r6m": -19.83
+            },
+            {
+              "symbol": "RATEGAIN",
+              "price": 650.2,
+              "volume": 434837,
+              "r1d": -4.38,
+              "r1w": 1.31,
+              "r1m": -10.48,
+              "r3m": -23.61,
+              "r6m": -12.81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Textiles & Apparel",
+      "subtheme_count": 2,
+      "stock_count": 13,
+      "r1d": 0.98,
+      "r1w": 1.54,
+      "r1m": 9.86,
+      "r3m": 7.04,
+      "r6m": 23.03,
+      "advancers": 5,
+      "decliners": 8,
+      "leader": "GOKEX",
+      "subthemes": [
+        {
+          "name": "Home & Technical Textiles",
+          "count": 6,
+          "r1d": 1.1,
+          "r1w": 1.0,
+          "r1m": 9.91,
+          "r3m": 6.58,
+          "r6m": 17.39,
+          "advancers": 3,
+          "decliners": 3,
+          "leader": "KITEX",
+          "stocks": [
+            {
+              "symbol": "KITEX",
+              "price": 171.11,
+              "volume": 7038029,
+              "r1d": 4.2,
+              "r1w": 6.81,
+              "r1m": 27.67,
+              "r3m": 32.8,
+              "r6m": 4.61
+            },
+            {
+              "symbol": "TRIDENT",
+              "price": 25.26,
+              "volume": 124455368,
+              "r1d": 3.36,
+              "r1w": 5.29,
+              "r1m": 5.78,
+              "r3m": 4.55,
+              "r6m": 5.12
+            },
+            {
+              "symbol": "WELSPUNLIV",
+              "price": 291.9,
+              "volume": 1767561,
+              "r1d": 1.58,
+              "r1w": 1.09,
+              "r1m": 20.97,
+              "r3m": 39.99,
+              "r6m": 105.0
+            },
+            {
+              "symbol": "VTL",
+              "price": 528.05,
+              "volume": 247109,
+              "r1d": -0.23,
+              "r1w": 0.83,
+              "r1m": 3.78,
+              "r3m": -11.73,
+              "r6m": -14.67
+            },
+            {
+              "symbol": "GARFIBRES",
+              "price": 706.55,
+              "volume": 23978,
+              "r1d": -0.23,
+              "r1w": -3.01,
+              "r1m": -1.27,
+              "r3m": -11.74,
+              "r6m": 7.72
+            },
+            {
+              "symbol": "SUTLEJTEX",
+              "price": 35.0,
+              "volume": 8781,
+              "r1d": -2.07,
+              "r1w": -4.99,
+              "r1m": 2.52,
+              "r3m": -14.4,
+              "r6m": -3.45
+            }
+          ]
+        },
+        {
+          "name": "Apparel & Garment Exporters",
+          "count": 7,
+          "r1d": 0.88,
+          "r1w": 2.01,
+          "r1m": 9.81,
+          "r3m": 7.43,
+          "r6m": 27.87,
+          "advancers": 2,
+          "decliners": 5,
+          "leader": "GOKEX",
+          "stocks": [
+            {
+              "symbol": "GOKEX",
+              "price": 879.1,
+              "volume": 3855995,
+              "r1d": 8.05,
+              "r1w": 12.55,
+              "r1m": 28.72,
+              "r3m": 11.39,
+              "r6m": 30.0
+            },
+            {
+              "symbol": "ARVIND",
+              "price": 529.65,
+              "volume": 1066377,
+              "r1d": 4.61,
+              "r1w": 3.71,
+              "r1m": 7.05,
+              "r3m": -4.21,
+              "r6m": 7.48
+            },
+            {
+              "symbol": "KPRMILL",
+              "price": 1233.6,
+              "volume": 603867,
+              "r1d": -0.11,
+              "r1w": 3.12,
+              "r1m": 5.94,
+              "r3m": 3.99,
+              "r6m": 18.86
+            },
+            {
+              "symbol": "PAGEIND",
+              "price": 31705.0,
+              "volume": 26629,
+              "r1d": -0.6,
+              "r1w": -0.22,
+              "r1m": -11.76,
+              "r3m": -12.66,
+              "r6m": -17.76
+            },
+            {
+              "symbol": "RAYMONDLSL",
+              "price": 525.4,
+              "volume": 79452,
+              "r1d": -0.77,
+              "r1w": -5.96,
+              "r1m": -0.98,
+              "r3m": -20.83,
+              "r6m": -29.15
+            },
+            {
+              "symbol": "SPAL",
+              "price": 984.0,
+              "volume": 116742,
+              "r1d": -1.3,
+              "r1w": -1.04,
+              "r1m": 14.77,
+              "r3m": -8.13,
+              "r6m": 20.8
+            },
+            {
+              "symbol": "RAYMOND",
+              "price": 1351.9,
+              "volume": 459753,
+              "r1d": -3.69,
+              "r1w": 1.89,
+              "r1m": 24.94,
+              "r3m": 82.48,
+              "r6m": 164.84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consumer Internet & QSR",
+      "subtheme_count": 2,
+      "stock_count": 13,
+      "r1d": 0.93,
+      "r1w": 0.9,
+      "r1m": 2.0,
+      "r3m": -4.95,
+      "r6m": 21.9,
+      "advancers": 7,
+      "decliners": 6,
+      "leader": "ETERNAL",
+      "subthemes": [
+        {
+          "name": "Quick Commerce & Consumer Tech",
+          "count": 8,
+          "r1d": 1.98,
+          "r1w": 1.27,
+          "r1m": 4.62,
+          "r3m": -5.8,
+          "r6m": 21.4,
+          "advancers": 6,
+          "decliners": 2,
+          "leader": "ETERNAL",
+          "stocks": [
+            {
+              "symbol": "ETERNAL",
+              "price": 402.35,
+              "volume": 75918770,
+              "r1d": 6.05,
+              "r1w": 7.7,
+              "r1m": 10.79,
+              "r3m": 24.66,
+              "r6m": 62.04
+            },
+            {
+              "symbol": "SWIGGY",
+              "price": 182.31,
+              "volume": 135477417,
+              "r1d": 4.36,
+              "r1w": -5.55,
+              "r1m": -4.63,
+              "r3m": -33.97,
+              "r6m": -24.42
+            },
+            {
+              "symbol": "NYKAA",
+              "price": 381.4,
+              "volume": 10207468,
+              "r1d": 2.97,
+              "r1w": 5.83,
+              "r1m": 8.05,
+              "r3m": 14.71,
+              "r6m": 46.52
+            },
+            {
+              "symbol": "CARTRADE",
+              "price": 2599.4,
+              "volume": 376616,
+              "r1d": 2.65,
+              "r1w": 3.74,
+              "r1m": -3.73,
+              "r3m": -13.36,
+              "r6m": 25.59
+            },
+            {
+              "symbol": "POLICYBZR",
+              "price": 1230.0,
+              "volume": 4617297,
+              "r1d": 2.62,
+              "r1w": 2.44,
+              "r1m": 27.2,
+              "r3m": -33.01,
+              "r6m": -18.65
+            },
+            {
+              "symbol": "JUSTDIAL",
+              "price": 712.4,
+              "volume": 94764,
+              "r1d": 1.09,
+              "r1w": -0.7,
+              "r1m": 5.13,
+              "r3m": 2.82,
+              "r6m": 37.74
+            },
+            {
+              "symbol": "INDIAMART",
+              "price": 1522.9,
+              "volume": 54466,
+              "r1d": -1.42,
+              "r1w": -1.63,
+              "r1m": -1.56,
+              "r3m": -11.79,
+              "r6m": -24.17
+            },
+            {
+              "symbol": "PAYTM",
+              "price": 1718.0,
+              "volume": 6266193,
+              "r1d": -2.5,
+              "r1w": -1.66,
+              "r1m": -4.26,
+              "r3m": 3.53,
+              "r6m": 66.52
+            }
+          ]
+        },
+        {
+          "name": "Quick Service Restaurants",
+          "count": 5,
+          "r1d": -0.74,
+          "r1w": 0.32,
+          "r1m": -2.2,
+          "r3m": -3.58,
+          "r6m": 22.71,
+          "advancers": 1,
+          "decliners": 4,
+          "leader": "RBA",
+          "stocks": [
+            {
+              "symbol": "RBA",
+              "price": 97.32,
+              "volume": 4485988,
+              "r1d": 2.92,
+              "r1w": 6.86,
+              "r1m": 9.82,
+              "r3m": 0.17,
+              "r6m": 41.68
+            },
+            {
+              "symbol": "JUBLFOOD",
+              "price": 409.2,
+              "volume": 732987,
+              "r1d": -0.78,
+              "r1w": -2.57,
+              "r1m": -10.5,
+              "r3m": -15.23,
+              "r6m": -1.3
+            },
+            {
+              "symbol": "DEVYANI",
+              "price": 125.26,
+              "volume": 645313,
+              "r1d": -1.06,
+              "r1w": -0.94,
+              "r1m": -2.64,
+              "r3m": -10.07,
+              "r6m": 13.36
+            },
+            {
+              "symbol": "SAPPHIRE",
+              "price": 202.13,
+              "volume": 108644,
+              "r1d": -1.76,
+              "r1w": -3.4,
+              "r1m": -3.78,
+              "r3m": -11.51,
+              "r6m": 14.01
+            },
+            {
+              "symbol": "WESTLIFE",
+              "price": 630.1,
+              "volume": 58631,
+              "r1d": -3.04,
+              "r1w": 1.64,
+              "r1m": -3.88,
+              "r3m": 18.75,
+              "r6m": 45.82
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Logistics Ports & Shipping",
+      "subtheme_count": 2,
+      "stock_count": 15,
+      "r1d": 0.71,
+      "r1w": 0.33,
+      "r1m": -0.9,
+      "r3m": -5.36,
+      "r6m": 2.11,
+      "advancers": 8,
+      "decliners": 6,
+      "leader": "GESHIP",
+      "subthemes": [
+        {
+          "name": "Ports & Maritime",
+          "count": 6,
+          "r1d": 2.28,
+          "r1w": 1.26,
+          "r1m": 3.38,
+          "r3m": 1.97,
+          "r6m": 5.03,
+          "advancers": 6,
+          "decliners": 0,
+          "leader": "GESHIP",
+          "stocks": [
+            {
+              "symbol": "GESHIP",
+              "price": 1725.9,
+              "volume": 875750,
+              "r1d": 4.21,
+              "r1w": 3.83,
+              "r1m": 20.8,
+              "r3m": 26.01,
+              "r6m": 20.48
+            },
+            {
+              "symbol": "DREDGECORP",
+              "price": 834.35,
+              "volume": 273804,
+              "r1d": 3.21,
+              "r1w": 1.6,
+              "r1m": -2.86,
+              "r3m": -23.29,
+              "r6m": -24.92
+            },
+            {
+              "symbol": "GPPL",
+              "price": 172.77,
+              "volume": 1725413,
+              "r1d": 2.8,
+              "r1w": -0.72,
+              "r1m": 3.77,
+              "r3m": 6.9,
+              "r6m": 12.67
+            },
+            {
+              "symbol": "SCI",
+              "price": 253.09,
+              "volume": 3162526,
+              "r1d": 2.18,
+              "r1w": 1.69,
+              "r1m": -3.06,
+              "r3m": -14.31,
+              "r6m": -13.65
+            },
+            {
+              "symbol": "JSWINFRA",
+              "price": 348.6,
+              "volume": 3263427,
+              "r1d": 1.18,
+              "r1w": 0.93,
+              "r1m": 3.04,
+              "r3m": 4.68,
+              "r6m": 29.86
+            },
+            {
+              "symbol": "ADANIPORTS",
+              "price": 1909.0,
+              "volume": 1491728,
+              "r1d": 0.1,
+              "r1w": 0.26,
+              "r1m": -1.43,
+              "r3m": 11.81,
+              "r6m": 5.76
+            }
+          ]
+        },
+        {
+          "name": "Rail Road & Express Logistics",
+          "count": 9,
+          "r1d": -0.34,
+          "r1w": -0.3,
+          "r1m": -3.76,
+          "r3m": -10.25,
+          "r6m": 0.17,
+          "advancers": 2,
+          "decliners": 6,
+          "leader": "TCIEXP",
+          "stocks": [
+            {
+              "symbol": "TCIEXP",
+              "price": 394.4,
+              "volume": 240996,
+              "r1d": 1.0,
+              "r1w": 0.42,
+              "r1m": -19.21,
+              "r3m": -28.67,
+              "r6m": -23.13
+            },
+            {
+              "symbol": "DELHIVERY",
+              "price": 467.1,
+              "volume": 844909,
+              "r1d": 0.42,
+              "r1w": 1.81,
+              "r1m": 9.14,
+              "r3m": 2.01,
+              "r6m": 6.32
+            },
+            {
+              "symbol": "GATEWAY",
+              "price": 57.18,
+              "volume": 866266,
+              "r1d": 0.0,
+              "r1w": 3.83,
+              "r1m": 21.71,
+              "r3m": 4.55,
+              "r6m": 1.17
+            },
+            {
+              "symbol": "VRLLOG",
+              "price": 321.65,
+              "volume": 397642,
+              "r1d": -0.06,
+              "r1w": -4.57,
+              "r1m": -5.13,
+              "r3m": 8.05,
+              "r6m": 37.05
+            },
+            {
+              "symbol": "CONCOR",
+              "price": 407.2,
+              "volume": 1195047,
+              "r1d": -0.2,
+              "r1w": -1.64,
+              "r1m": -7.41,
+              "r3m": -19.84,
+              "r6m": -8.57
+            },
+            {
+              "symbol": "ALLCARGO",
+              "price": 8.94,
+              "volume": 2386131,
+              "r1d": -0.67,
+              "r1w": -0.67,
+              "r1m": -9.24,
+              "r3m": -28.14,
+              "r6m": 3.83
+            },
+            {
+              "symbol": "MAHLOG",
+              "price": 353.5,
+              "volume": 127941,
+              "r1d": -0.83,
+              "r1w": -4.25,
+              "r1m": -16.05,
+              "r3m": -12.79,
+              "r6m": 4.6
+            },
+            {
+              "symbol": "TCI",
+              "price": 790.15,
+              "volume": 45357,
+              "r1d": -1.18,
+              "r1w": 3.98,
+              "r1m": -8.28,
+              "r3m": -8.99,
+              "r6m": -18.13
+            },
+            {
+              "symbol": "BLUEDART",
+              "price": 4570.6,
+              "volume": 2843,
+              "r1d": -1.53,
+              "r1w": -1.58,
+              "r1m": 0.65,
+              "r3m": -8.44,
+              "r6m": -1.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telecom & Connectivity",
+      "subtheme_count": 2,
+      "stock_count": 9,
+      "r1d": 0.64,
+      "r1w": -2.12,
+      "r1m": -5.86,
+      "r3m": -11.23,
+      "r6m": -2.28,
+      "advancers": 3,
+      "decliners": 6,
+      "leader": "HFCL",
+      "subthemes": [
+        {
+          "name": "Telecom Equipment & Optical Fiber",
+          "count": 5,
+          "r1d": 1.48,
+          "r1w": -3.99,
+          "r1m": -6.37,
+          "r3m": -18.46,
+          "r6m": -1.59,
+          "advancers": 2,
+          "decliners": 3,
+          "leader": "HFCL",
+          "stocks": [
+            {
+              "symbol": "HFCL",
+              "price": 181.34,
+              "volume": 21189673,
+              "r1d": 5.0,
+              "r1w": 1.49,
+              "r1m": -13.92,
+              "r3m": -21.65,
+              "r6m": 1.95
+            },
+            {
+              "symbol": "STLTECH",
+              "price": 618.3,
+              "volume": 1556070,
+              "r1d": 4.99,
+              "r1w": -8.35,
+              "r1m": -14.11,
+              "r3m": -17.44,
+              "r6m": 5.1
+            },
+            {
+              "symbol": "VINDHYATEL",
+              "price": 2331.8,
+              "volume": 13713,
+              "r1d": -0.05,
+              "r1w": -4.56,
+              "r1m": -5.66,
+              "r3m": -14.67,
+              "r6m": 22.39
+            },
+            {
+              "symbol": "TEJASNET",
+              "price": 407.4,
+              "volume": 694462,
+              "r1d": -0.56,
+              "r1w": -7.36,
+              "r1m": -2.35,
+              "r3m": -33.66,
+              "r6m": -24.9
+            },
+            {
+              "symbol": "ITI",
+              "price": 259.25,
+              "volume": 456025,
+              "r1d": -1.98,
+              "r1w": -1.16,
+              "r1m": 4.18,
+              "r3m": -4.86,
+              "r6m": -12.5
+            }
+          ]
+        },
+        {
+          "name": "Telecom Operators & Towers",
+          "count": 4,
+          "r1d": -0.42,
+          "r1w": 0.21,
+          "r1m": -5.23,
+          "r3m": -2.21,
+          "r6m": -3.13,
+          "advancers": 1,
+          "decliners": 3,
+          "leader": "BHARTIHEXA",
+          "stocks": [
+            {
+              "symbol": "BHARTIHEXA",
+              "price": 1528.8,
+              "volume": 114114,
+              "r1d": 1.06,
+              "r1w": 0.66,
+              "r1m": -8.15,
+              "r3m": 2.23,
+              "r6m": 5.09
+            },
+            {
+              "symbol": "BHARTIARTL",
+              "price": 2030.9,
+              "volume": 7562417,
+              "r1d": -0.14,
+              "r1w": -0.93,
+              "r1m": -3.62,
+              "r3m": 10.38,
+              "r6m": 12.0
+            },
+            {
+              "symbol": "IDEA",
+              "price": 11.82,
+              "volume": 268220638,
+              "r1d": -1.09,
+              "r1w": 1.55,
+              "r1m": -7.37,
+              "r3m": -21.3,
+              "r6m": -17.92
+            },
+            {
+              "symbol": "INDUSTOWER",
+              "price": 376.3,
+              "volume": 3255153,
+              "r1d": -1.49,
+              "r1w": -0.45,
+              "r1m": -1.77,
+              "r3m": -0.13,
+              "r6m": -11.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banking",
+      "subtheme_count": 4,
+      "stock_count": 29,
+      "r1d": 0.61,
+      "r1w": -0.12,
+      "r1m": 5.82,
+      "r3m": 2.09,
+      "r6m": 7.99,
+      "advancers": 15,
+      "decliners": 14,
+      "leader": "MAHABANK",
+      "subthemes": [
+        {
+          "name": "PSU Banks",
+          "count": 10,
+          "r1d": 1.78,
+          "r1w": 2.99,
+          "r1m": 14.04,
+          "r3m": 14.14,
+          "r6m": 18.29,
+          "advancers": 9,
+          "decliners": 1,
+          "leader": "MAHABANK",
+          "stocks": [
+            {
+              "symbol": "MAHABANK",
+              "price": 105.7,
+              "volume": 61919753,
+              "r1d": 5.57,
+              "r1w": 6.12,
+              "r1m": 21.62,
+              "r3m": 22.98,
+              "r6m": 32.77
+            },
+            {
+              "symbol": "BANKINDIA",
+              "price": 181.57,
+              "volume": 17639465,
+              "r1d": 3.12,
+              "r1w": 10.14,
+              "r1m": 31.03,
+              "r3m": 25.22,
+              "r6m": 29.62
+            },
+            {
+              "symbol": "CANBK",
+              "price": 136.0,
+              "volume": 40963693,
+              "r1d": 2.29,
+              "r1w": 3.94,
+              "r1m": 10.63,
+              "r3m": 8.37,
+              "r6m": 3.1
+            },
+            {
+              "symbol": "PNB",
+              "price": 153.52,
+              "volume": 34266511,
+              "r1d": 2.28,
+              "r1w": 2.46,
+              "r1m": 21.31,
+              "r3m": 31.21,
+              "r6m": 45.23
+            },
+            {
+              "symbol": "IOB",
+              "price": 30.65,
+              "volume": 8281668,
+              "r1d": 1.86,
+              "r1w": -0.26,
+              "r1m": 0.29,
+              "r3m": -8.64,
+              "r6m": -6.3
+            },
+            {
+              "symbol": "CENTRALBK",
+              "price": 33.97,
+              "volume": 17965393,
+              "r1d": 1.16,
+              "r1w": 1.28,
+              "r1m": 10.9,
+              "r3m": 9.3,
+              "r6m": 11.63
+            },
+            {
+              "symbol": "SBIN",
+              "price": 1132.5,
+              "volume": 9494571,
+              "r1d": 0.85,
+              "r1w": -0.09,
+              "r1m": 11.19,
+              "r3m": 11.46,
+              "r6m": 15.33
+            },
+            {
+              "symbol": "BANKBARODA",
+              "price": 294.5,
+              "volume": 10764464,
+              "r1d": 0.7,
+              "r1w": 5.95,
+              "r1m": 17.65,
+              "r3m": 23.22,
+              "r6m": 13.6
+            },
+            {
+              "symbol": "INDIANB",
+              "price": 928.85,
+              "volume": 1244648,
+              "r1d": 0.52,
+              "r1w": 0.85,
+              "r1m": 2.98,
+              "r3m": 5.59,
+              "r6m": 10.18
+            },
+            {
+              "symbol": "UNIONBANK",
+              "price": 211.0,
+              "volume": 17613420,
+              "r1d": -0.57,
+              "r1w": -0.54,
+              "r1m": 12.83,
+              "r3m": 12.7,
+              "r6m": 27.74
+            }
+          ]
+        },
+        {
+          "name": "Large Private Banks",
+          "count": 5,
+          "r1d": 0.62,
+          "r1w": 1.41,
+          "r1m": 7.73,
+          "r3m": 13.85,
+          "r6m": 21.83,
+          "advancers": 1,
+          "decliners": 4,
+          "leader": "INDUSINDBK",
+          "stocks": [
+            {
+              "symbol": "INDUSINDBK",
+              "price": 978.0,
+              "volume": 3758305,
+              "r1d": 4.32,
+              "r1w": 4.6,
+              "r1m": 7.44,
+              "r3m": -3.02,
+              "r6m": 9.27
+            },
+            {
+              "symbol": "KOTAKBANK",
+              "price": 518.7,
+              "volume": 14499896,
+              "r1d": -0.02,
+              "r1w": -0.13,
+              "r1m": 8.06,
+              "r3m": 22.19,
+              "r6m": 37.55
+            },
+            {
+              "symbol": "ICICIBANK",
+              "price": 1665.3,
+              "volume": 12957609,
+              "r1d": -0.07,
+              "r1w": 0.93,
+              "r1m": 5.99,
+              "r3m": 17.01,
+              "r6m": 33.2
+            },
+            {
+              "symbol": "HDFCBANK",
+              "price": 866.5,
+              "volume": 23014064,
+              "r1d": -0.51,
+              "r1w": 0.97,
+              "r1m": 9.93,
+              "r3m": 21.68,
+              "r6m": 17.31
+            },
+            {
+              "symbol": "AXISBANK",
+              "price": 1418.3,
+              "volume": 5345668,
+              "r1d": -0.61,
+              "r1w": 0.67,
+              "r1m": 7.21,
+              "r3m": 11.41,
+              "r6m": 11.84
+            }
+          ]
+        },
+        {
+          "name": "Regional & Mid Private Banks",
+          "count": 8,
+          "r1d": 0.34,
+          "r1w": -2.46,
+          "r1m": 2.91,
+          "r3m": -3.7,
+          "r6m": 2.52,
+          "advancers": 5,
+          "decliners": 3,
+          "leader": "BANDHANBNK",
+          "stocks": [
+            {
+              "symbol": "BANDHANBNK",
+              "price": 160.25,
+              "volume": 6348177,
+              "r1d": 1.49,
+              "r1w": -3.14,
+              "r1m": -2.88,
+              "r3m": -2.85,
+              "r6m": -21.02
+            },
+            {
+              "symbol": "RBLBANK",
+              "price": 416.0,
+              "volume": 3740380,
+              "r1d": 1.22,
+              "r1w": 5.29,
+              "r1m": 9.76,
+              "r3m": 0.4,
+              "r6m": 20.6
+            },
+            {
+              "symbol": "KARURVYSYA",
+              "price": 340.6,
+              "volume": 4290813,
+              "r1d": 0.77,
+              "r1w": -3.43,
+              "r1m": -7.96,
+              "r3m": -2.36,
+              "r6m": 21.04
+            },
+            {
+              "symbol": "CUB",
+              "price": 216.5,
+              "volume": 3249843,
+              "r1d": 0.77,
+              "r1w": -8.53,
+              "r1m": -1.37,
+              "r3m": -8.27,
+              "r6m": -12.35
+            },
+            {
+              "symbol": "J&KBANK",
+              "price": 142.58,
+              "volume": 1659882,
+              "r1d": 0.48,
+              "r1w": -3.99,
+              "r1m": 15.82,
+              "r3m": -4.96,
+              "r6m": -3.77
+            },
+            {
+              "symbol": "CSBBANK",
+              "price": 292.85,
+              "volume": 166218,
+              "r1d": -0.26,
+              "r1w": -0.22,
+              "r1m": -1.97,
+              "r3m": -10.87,
+              "r6m": -17.27
+            },
+            {
+              "symbol": "IDFCFIRSTB",
+              "price": 83.45,
+              "volume": 12801760,
+              "r1d": -0.29,
+              "r1w": -4.73,
+              "r1m": 7.91,
+              "r3m": -3.76,
+              "r6m": 16.83
+            },
+            {
+              "symbol": "FEDERALBNK",
+              "price": 353.6,
+              "volume": 6199695,
+              "r1d": -1.5,
+              "r1w": -0.95,
+              "r1m": 3.97,
+              "r3m": 3.09,
+              "r6m": 16.09
+            }
+          ]
+        },
+        {
+          "name": "Small Finance Banks",
+          "count": 6,
+          "r1d": -1.0,
+          "r1w": -3.44,
+          "r1m": -5.59,
+          "r3m": -20.1,
+          "r6m": -13.41,
+          "advancers": 0,
+          "decliners": 6,
+          "leader": "EQUITASBNK",
+          "stocks": [
+            {
+              "symbol": "EQUITASBNK",
+              "price": 48.78,
+              "volume": 5930642,
+              "r1d": -0.14,
+              "r1w": -4.56,
+              "r1m": -10.81,
+              "r3m": -33.13,
+              "r6m": -34.81
+            },
+            {
+              "symbol": "AUBANK",
+              "price": 968.0,
+              "volume": 1728721,
+              "r1d": -0.31,
+              "r1w": -0.5,
+              "r1m": 3.88,
+              "r3m": -9.11,
+              "r6m": 0.95
+            },
+            {
+              "symbol": "JSFB",
+              "price": 388.8,
+              "volume": 256135,
+              "r1d": -0.83,
+              "r1w": -4.39,
+              "r1m": -4.52,
+              "r3m": -27.34,
+              "r6m": -17.61
+            },
+            {
+              "symbol": "UTKARSHBNK",
+              "price": 10.67,
+              "volume": 4350187,
+              "r1d": -0.84,
+              "r1w": -4.22,
+              "r1m": -9.04,
+              "r3m": -26.72,
+              "r6m": -13.6
+            },
+            {
+              "symbol": "SURYODAY",
+              "price": 142.77,
+              "volume": 58739,
+              "r1d": -1.63,
+              "r1w": 0.83,
+              "r1m": -2.05,
+              "r3m": -6.12,
+              "r6m": -16.15
+            },
+            {
+              "symbol": "UJJIVANSFB",
+              "price": 52.73,
+              "volume": 17731044,
+              "r1d": -2.23,
+              "r1w": -7.8,
+              "r1m": -10.99,
+              "r3m": -18.16,
+              "r6m": 0.76
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hotels Aviation & Tourism",
+      "subtheme_count": 2,
+      "stock_count": 14,
+      "r1d": 0.55,
+      "r1w": -0.02,
+      "r1m": 3.2,
+      "r3m": 4.95,
+      "r6m": 8.08,
+      "advancers": 9,
+      "decliners": 5,
+      "leader": "IXIGO",
+      "subthemes": [
+        {
+          "name": "Hotels & Hospitality",
+          "count": 7,
+          "r1d": 0.88,
+          "r1w": -0.86,
+          "r1m": 1.34,
+          "r3m": 6.66,
+          "r6m": 12.29,
+          "advancers": 5,
+          "decliners": 2,
+          "leader": "INDHOTEL",
+          "stocks": [
+            {
+              "symbol": "INDHOTEL",
+              "price": 920.9,
+              "volume": 4139479,
+              "r1d": 1.81,
+              "r1w": -0.01,
+              "r1m": 3.7,
+              "r3m": 27.9,
+              "r6m": 41.19
+            },
+            {
+              "symbol": "CHALET",
+              "price": 885.25,
+              "volume": 230712,
+              "r1d": 1.76,
+              "r1w": 0.19,
+              "r1m": 9.2,
+              "r3m": -1.28,
+              "r6m": 17.93
+            },
+            {
+              "symbol": "SAMHI",
+              "price": 155.93,
+              "volume": 2052511,
+              "r1d": 1.74,
+              "r1w": 0.2,
+              "r1m": -7.38,
+              "r3m": 1.26,
+              "r6m": -2.1
+            },
+            {
+              "symbol": "EIHOTEL",
+              "price": 349.45,
+              "volume": 738833,
+              "r1d": 0.65,
+              "r1w": -2.89,
+              "r1m": 11.63,
+              "r3m": 19.72,
+              "r6m": 22.38
+            },
+            {
+              "symbol": "JUNIPER",
+              "price": 196.28,
+              "volume": 280898,
+              "r1d": 0.62,
+              "r1w": 0.61,
+              "r1m": -5.66,
+              "r3m": -9.47,
+              "r6m": -2.66
+            },
+            {
+              "symbol": "LEMONTREE",
+              "price": 123.17,
+              "volume": 3420408,
+              "r1d": -0.21,
+              "r1w": -2.72,
+              "r1m": 4.92,
+              "r3m": 17.36,
+              "r6m": 15.02
+            },
+            {
+              "symbol": "TAJGVK",
+              "price": 303.15,
+              "volume": 44898,
+              "r1d": -0.21,
+              "r1w": -1.38,
+              "r1m": -7.05,
+              "r3m": -8.84,
+              "r6m": -5.72
+            }
+          ]
+        },
+        {
+          "name": "Aviation Airports & Travel Tech",
+          "count": 7,
+          "r1d": 0.21,
+          "r1w": 0.82,
+          "r1m": 5.07,
+          "r3m": 3.23,
+          "r6m": 3.87,
+          "advancers": 4,
+          "decliners": 3,
+          "leader": "IXIGO",
+          "stocks": [
+            {
+              "symbol": "IXIGO",
+              "price": 162.72,
+              "volume": 921249,
+              "r1d": 3.4,
+              "r1w": -1.42,
+              "r1m": -1.91,
+              "r3m": -2.42,
+              "r6m": 7.28
+            },
+            {
+              "symbol": "GMRAIRPORT",
+              "price": 98.39,
+              "volume": 6978724,
+              "r1d": 1.12,
+              "r1w": -0.51,
+              "r1m": -0.36,
+              "r3m": 0.96,
+              "r6m": -1.92
+            },
+            {
+              "symbol": "BLS",
+              "price": 235.8,
+              "volume": 599797,
+              "r1d": 0.85,
+              "r1w": 5.32,
+              "r1m": 5.57,
+              "r3m": -1.25,
+              "r6m": -10.0
+            },
+            {
+              "symbol": "EASEMYTRIP",
+              "price": 5.91,
+              "volume": 30644351,
+              "r1d": 0.17,
+              "r1w": -1.34,
+              "r1m": -1.83,
+              "r3m": -1.5,
+              "r6m": -11.79
+            },
+            {
+              "symbol": "INDIGO",
+              "price": 5655.0,
+              "volume": 554137,
+              "r1d": -0.35,
+              "r1w": 3.38,
+              "r1m": 3.27,
+              "r3m": 13.62,
+              "r6m": 29.71
+            },
+            {
+              "symbol": "IRCTC",
+              "price": 442.7,
+              "volume": 572927,
+              "r1d": -0.77,
+              "r1w": -1.07,
+              "r1m": -3.13,
+              "r3m": -7.01,
+              "r6m": -14.22
+            },
+            {
+              "symbol": "THOMASCOOK",
+              "price": 134.23,
+              "volume": 1307179,
+              "r1d": -2.93,
+              "r1w": 1.39,
+              "r1m": 33.86,
+              "r3m": 20.22,
+              "r6m": 28.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EV & Auto Ecosystem",
+      "subtheme_count": 5,
+      "stock_count": 32,
+      "r1d": 0.52,
+      "r1w": 1.41,
+      "r1m": 4.75,
+      "r3m": 2.18,
+      "r6m": 12.52,
+      "advancers": 14,
+      "decliners": 18,
+      "leader": "OLAELEC",
+      "subthemes": [
+        {
+          "name": "EV OEMs & Electric Buses",
+          "count": 4,
+          "r1d": 2.15,
+          "r1w": 4.92,
+          "r1m": 16.2,
+          "r3m": 6.53,
+          "r6m": 3.96,
+          "advancers": 2,
+          "decliners": 2,
+          "leader": "OLAELEC",
+          "stocks": [
+            {
+              "symbol": "OLAELEC",
+              "price": 33.97,
+              "volume": 357362034,
+              "r1d": 8.18,
+              "r1w": 15.23,
+              "r1m": -0.7,
+              "r3m": -11.07,
+              "r6m": -23.54
+            },
+            {
+              "symbol": "GREAVESCOT",
+              "price": 351.6,
+              "volume": 3319979,
+              "r1d": 1.84,
+              "r1w": 1.53,
+              "r1m": 72.08,
+              "r3m": 79.79,
+              "r6m": 85.79
+            },
+            {
+              "symbol": "JBMA",
+              "price": 473.35,
+              "volume": 392808,
+              "r1d": -0.43,
+              "r1w": 1.37,
+              "r1m": -4.49,
+              "r3m": -24.34,
+              "r6m": -27.46
+            },
+            {
+              "symbol": "OLECTRA",
+              "price": 1004.85,
+              "volume": 213409,
+              "r1d": -1.0,
+              "r1w": 1.53,
+              "r1m": -2.09,
+              "r3m": -18.24,
+              "r6m": -18.96
+            }
+          ]
+        },
+        {
+          "name": "EV Batteries & Auto Components",
+          "count": 10,
+          "r1d": 1.11,
+          "r1w": 2.67,
+          "r1m": 7.42,
+          "r3m": 5.31,
+          "r6m": 26.59,
+          "advancers": 6,
+          "decliners": 4,
+          "leader": "ENDURANCE",
+          "stocks": [
+            {
+              "symbol": "ENDURANCE",
+              "price": 2654.1,
+              "volume": 230283,
+              "r1d": 5.08,
+              "r1w": 3.02,
+              "r1m": 6.08,
+              "r3m": -4.62,
+              "r6m": 5.59
+            },
+            {
+              "symbol": "EXIDEIND",
+              "price": 385.7,
+              "volume": 2318499,
+              "r1d": 4.31,
+              "r1w": 1.03,
+              "r1m": 7.93,
+              "r3m": -9.11,
+              "r6m": -0.05
+            },
+            {
+              "symbol": "MOTHERSON",
+              "price": 169.8,
+              "volume": 21246339,
+              "r1d": 2.91,
+              "r1w": 1.37,
+              "r1m": 7.1,
+              "r3m": 5.66,
+              "r6m": 22.15
+            },
+            {
+              "symbol": "ARE&M",
+              "price": 720.3,
+              "volume": 201361,
+              "r1d": 0.79,
+              "r1w": -1.71,
+              "r1m": -1.09,
+              "r3m": -16.65,
+              "r6m": -12.65
+            },
+            {
+              "symbol": "BOSCHLTD",
+              "price": 56900.0,
+              "volume": 48616,
+              "r1d": 0.75,
+              "r1w": 5.74,
+              "r1m": 12.23,
+              "r3m": 21.53,
+              "r6m": 55.42
+            },
+            {
+              "symbol": "SONACOMS",
+              "price": 983.8,
+              "volume": 1350285,
+              "r1d": 0.62,
+              "r1w": 4.75,
+              "r1m": 9.31,
+              "r3m": 24.69,
+              "r6m": 67.24
+            },
+            {
+              "symbol": "CRAFTSMAN",
+              "price": 12554.0,
+              "volume": 22684,
+              "r1d": -0.04,
+              "r1w": 4.07,
+              "r1m": 19.96,
+              "r3m": 10.14,
+              "r6m": 39.86
+            },
+            {
+              "symbol": "UNOMINDA",
+              "price": 1429.7,
+              "volume": 330908,
+              "r1d": -0.23,
+              "r1w": 3.6,
+              "r1m": 7.82,
+              "r3m": 14.4,
+              "r6m": 35.76
+            },
+            {
+              "symbol": "SUPRAJIT",
+              "price": 464.6,
+              "volume": 83384,
+              "r1d": -1.26,
+              "r1w": 2.09,
+              "r1m": -3.59,
+              "r3m": -3.1,
+              "r6m": 0.61
+            },
+            {
+              "symbol": "GABRIEL",
+              "price": 1490.6,
+              "volume": 259117,
+              "r1d": -1.81,
+              "r1w": 2.74,
+              "r1m": 8.42,
+              "r3m": 10.15,
+              "r6m": 51.95
+            }
+          ]
+        },
+        {
+          "name": "Bearings & Tyres",
+          "count": 7,
+          "r1d": 0.45,
+          "r1w": 0.4,
+          "r1m": 1.65,
+          "r3m": -0.82,
+          "r6m": 3.58,
+          "advancers": 3,
+          "decliners": 4,
+          "leader": "APOLLOTYRE",
+          "stocks": [
+            {
+              "symbol": "APOLLOTYRE",
+              "price": 429.85,
+              "volume": 1562090,
+              "r1d": 3.18,
+              "r1w": 4.12,
+              "r1m": 3.34,
+              "r3m": 0.07,
+              "r6m": 11.69
+            },
+            {
+              "symbol": "JKTYRE",
+              "price": 383.25,
+              "volume": 441815,
+              "r1d": 1.58,
+              "r1w": 4.89,
+              "r1m": 6.68,
+              "r3m": 4.33,
+              "r6m": 4.8
+            },
+            {
+              "symbol": "SCHAEFFLER",
+              "price": 3687.8,
+              "volume": 21925,
+              "r1d": 0.02,
+              "r1w": -2.46,
+              "r1m": 4.78,
+              "r3m": -6.79,
+              "r6m": -7.95
+            },
+            {
+              "symbol": "SKFINDIA",
+              "price": 1404.2,
+              "volume": 54402,
+              "r1d": -0.24,
+              "r1w": -1.57,
+              "r1m": -1.5,
+              "r3m": -9.59,
+              "r6m": -12.43
+            },
+            {
+              "symbol": "BALKRISIND",
+              "price": 2334.6,
+              "volume": 161295,
+              "r1d": -0.25,
+              "r1w": 0.29,
+              "r1m": -3.13,
+              "r3m": 2.19,
+              "r6m": 11.46
+            },
+            {
+              "symbol": "MRF",
+              "price": 128070.0,
+              "volume": 2418,
+              "r1d": -0.35,
+              "r1w": -2.01,
+              "r1m": 2.21,
+              "r3m": -1.44,
+              "r6m": 4.27
+            },
+            {
+              "symbol": "CEATLTD",
+              "price": 3517.3,
+              "volume": 22987,
+              "r1d": -0.8,
+              "r1w": -0.49,
+              "r1m": -0.8,
+              "r3m": 5.52,
+              "r6m": 13.24
+            }
+          ]
+        },
+        {
+          "name": "Passenger & 2W OEMs",
+          "count": 7,
+          "r1d": -0.5,
+          "r1w": -0.14,
+          "r1m": -0.3,
+          "r3m": 0.57,
+          "r6m": 12.08,
+          "advancers": 3,
+          "decliners": 4,
+          "leader": "TVSMOTOR",
+          "stocks": [
+            {
+              "symbol": "TVSMOTOR",
+              "price": 4404.1,
+              "volume": 702416,
+              "r1d": 0.61,
+              "r1w": -0.6,
+              "r1m": -1.95,
+              "r3m": 6.56,
+              "r6m": 32.75
+            },
+            {
+              "symbol": "BAJAJ-AUTO",
+              "price": 10304.0,
+              "volume": 320842,
+              "r1d": 0.53,
+              "r1w": 0.11,
+              "r1m": -5.47,
+              "r3m": -13.55,
+              "r6m": 0.71
+            },
+            {
+              "symbol": "HYUNDAI",
+              "price": 1942.2,
+              "volume": 731284,
+              "r1d": 0.11,
+              "r1w": -0.81,
+              "r1m": -8.82,
+              "r3m": -11.92,
+              "r6m": 2.51
+            },
+            {
+              "symbol": "EICHERMOT",
+              "price": 8229.0,
+              "volume": 422789,
+              "r1d": -0.21,
+              "r1w": 1.59,
+              "r1m": 7.3,
+              "r3m": 7.84,
+              "r6m": 16.72
+            },
+            {
+              "symbol": "MARUTI",
+              "price": 13500.0,
+              "volume": 307627,
+              "r1d": -0.92,
+              "r1w": -1.03,
+              "r1m": 5.88,
+              "r3m": 6.35,
+              "r6m": 4.55
+            },
+            {
+              "symbol": "M&M",
+              "price": 3366.0,
+              "volume": 1721345,
+              "r1d": -1.09,
+              "r1w": -1.81,
+              "r1m": 2.4,
+              "r3m": 6.18,
+              "r6m": 13.49
+            },
+            {
+              "symbol": "HEROMOTOCO",
+              "price": 5435.0,
+              "volume": 531010,
+              "r1d": -2.51,
+              "r1w": 1.55,
+              "r1m": -1.41,
+              "r3m": 2.55,
+              "r6m": 13.81
+            }
+          ]
+        },
+        {
+          "name": "Commercial Vehicles & Tractors",
+          "count": 4,
+          "r1d": -0.66,
+          "r1w": -0.76,
+          "r1m": 0.9,
+          "r3m": -1.93,
+          "r6m": 2.34,
+          "advancers": 0,
+          "decliners": 4,
+          "leader": "ESCORTS",
+          "stocks": [
+            {
+              "symbol": "ESCORTS",
+              "price": 2563.8,
+              "volume": 32622,
+              "r1d": -0.14,
+              "r1w": -5.03,
+              "r1m": 4.93,
+              "r3m": -13.64,
+              "r6m": -8.39
+            },
+            {
+              "symbol": "FORCEMOT",
+              "price": 24070.0,
+              "volume": 145359,
+              "r1d": -0.5,
+              "r1w": 5.92,
+              "r1m": 26.9,
+              "r3m": 37.54,
+              "r6m": 39.25
+            },
+            {
+              "symbol": "VSTTILLERS",
+              "price": 3336.4,
+              "volume": 6423,
+              "r1d": -0.76,
+              "r1w": -2.69,
+              "r1m": -15.36,
+              "r3m": -20.33,
+              "r6m": -27.81
+            },
+            {
+              "symbol": "ASHOKLEY",
+              "price": 149.92,
+              "volume": 12398605,
+              "r1d": -1.23,
+              "r1w": -1.23,
+              "r1m": -12.88,
+              "r3m": -11.29,
+              "r6m": 6.31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Industrial Engineering & Services",
+      "subtheme_count": 3,
+      "stock_count": 18,
+      "r1d": 0.46,
+      "r1w": 0.55,
+      "r1m": 0.68,
+      "r3m": -9.52,
+      "r6m": 1.46,
+      "advancers": 12,
+      "decliners": 6,
+      "leader": "CMSINFO",
+      "subthemes": [
+        {
+          "name": "Industrial Consumables & Pumps",
+          "count": 7,
+          "r1d": 0.91,
+          "r1w": 0.1,
+          "r1m": 0.62,
+          "r3m": -12.24,
+          "r6m": -14.45,
+          "advancers": 6,
+          "decliners": 1,
+          "leader": "CARBORUNIV",
+          "stocks": [
+            {
+              "symbol": "CARBORUNIV",
+              "price": 1043.6,
+              "volume": 114403,
+              "r1d": 2.3,
+              "r1w": -0.08,
+              "r1m": 0.22,
+              "r3m": -7.7,
+              "r6m": -1.03
+            },
+            {
+              "symbol": "ELECON",
+              "price": 446.1,
+              "volume": 300722,
+              "r1d": 1.98,
+              "r1w": -0.13,
+              "r1m": 6.48,
+              "r3m": 2.85,
+              "r6m": -14.39
+            },
+            {
+              "symbol": "KSB",
+              "price": 657.5,
+              "volume": 159155,
+              "r1d": 1.61,
+              "r1w": 2.57,
+              "r1m": 4.54,
+              "r3m": -19.18,
+              "r6m": -18.29
+            },
+            {
+              "symbol": "AIAENG",
+              "price": 3242.7,
+              "volume": 97731,
+              "r1d": 0.6,
+              "r1w": -1.72,
+              "r1m": 4.15,
+              "r3m": -23.36,
+              "r6m": -28.66
+            },
+            {
+              "symbol": "VESUVIUS",
+              "price": 361.05,
+              "volume": 1367649,
+              "r1d": 0.32,
+              "r1w": -2.35,
+              "r1m": -0.92,
+              "r3m": -13.86,
+              "r6m": -22.84
+            },
+            {
+              "symbol": "GRINDWELL",
+              "price": 1757.2,
+              "volume": 33288,
+              "r1d": 0.04,
+              "r1w": 0.24,
+              "r1m": -8.44,
+              "r3m": -10.46,
+              "r6m": -10.15
+            },
+            {
+              "symbol": "KIRLOSBROS",
+              "price": 1601.9,
+              "volume": 14789,
+              "r1d": -0.46,
+              "r1w": 2.2,
+              "r1m": -1.72,
+              "r3m": -13.97,
+              "r6m": -5.79
+            }
+          ]
+        },
+        {
+          "name": "B2B Staffing & Business Services",
+          "count": 5,
+          "r1d": 0.86,
+          "r1w": 3.12,
+          "r1m": 0.64,
+          "r3m": -8.44,
+          "r6m": -5.36,
+          "advancers": 4,
+          "decliners": 1,
+          "leader": "CMSINFO",
+          "stocks": [
+            {
+              "symbol": "CMSINFO",
+              "price": 223.62,
+              "volume": 2978407,
+              "r1d": 4.6,
+              "r1w": 7.76,
+              "r1m": 3.53,
+              "r3m": -8.15,
+              "r6m": -25.04
+            },
+            {
+              "symbol": "TEAMLEASE",
+              "price": 1044.0,
+              "volume": 9496,
+              "r1d": 1.75,
+              "r1w": 1.75,
+              "r1m": 3.44,
+              "r3m": -16.52,
+              "r6m": -24.53
+            },
+            {
+              "symbol": "AWFIS",
+              "price": 269.35,
+              "volume": 876171,
+              "r1d": 0.71,
+              "r1w": 3.42,
+              "r1m": -4.13,
+              "r3m": 3.28,
+              "r6m": -9.37
+            },
+            {
+              "symbol": "QUESS",
+              "price": 337.95,
+              "volume": 137538,
+              "r1d": 0.52,
+              "r1w": 5.38,
+              "r1m": 5.58,
+              "r3m": -4.74,
+              "r6m": 43.16
+            },
+            {
+              "symbol": "SIS",
+              "price": 361.8,
+              "volume": 46672,
+              "r1d": -3.27,
+              "r1w": -2.7,
+              "r1m": -5.23,
+              "r3m": -16.05,
+              "r6m": -11.0
+            }
+          ]
+        },
+        {
+          "name": "Packaging & Paper",
+          "count": 6,
+          "r1d": -0.4,
+          "r1w": -1.09,
+          "r1m": 0.78,
+          "r3m": -7.25,
+          "r6m": 25.7,
+          "advancers": 2,
+          "decliners": 4,
+          "leader": "JKPAPER",
+          "stocks": [
+            {
+              "symbol": "JKPAPER",
+              "price": 358.0,
+              "volume": 375983,
+              "r1d": 2.9,
+              "r1w": 1.07,
+              "r1m": -2.72,
+              "r3m": -11.78,
+              "r6m": 2.42
+            },
+            {
+              "symbol": "ANDHRAPAP",
+              "price": 62.31,
+              "volume": 144343,
+              "r1d": 1.3,
+              "r1w": -1.19,
+              "r1m": 1.28,
+              "r3m": -3.32,
+              "r6m": 2.86
+            },
+            {
+              "symbol": "HUHTAMAKI",
+              "price": 226.34,
+              "volume": 37016,
+              "r1d": -1.42,
+              "r1w": -4.73,
+              "r1m": 6.65,
+              "r3m": -11.24,
+              "r6m": 36.44
+            },
+            {
+              "symbol": "TCPLPACK",
+              "price": 4478.4,
+              "volume": 6670,
+              "r1d": -1.47,
+              "r1w": 5.38,
+              "r1m": 1.07,
+              "r3m": 9.45,
+              "r6m": 71.9
+            },
+            {
+              "symbol": "UFLEX",
+              "price": 562.7,
+              "volume": 58175,
+              "r1d": -1.73,
+              "r1w": -3.07,
+              "r1m": -2.19,
+              "r3m": -16.71,
+              "r6m": 33.69
+            },
+            {
+              "symbol": "EPL",
+              "price": 222.66,
+              "volume": 1214235,
+              "r1d": -1.99,
+              "r1w": -3.97,
+              "r1m": 0.61,
+              "r3m": -9.89,
+              "r6m": 6.87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pharma & Life Sciences",
+      "subtheme_count": 3,
+      "stock_count": 23,
+      "r1d": 0.17,
+      "r1w": 2.2,
+      "r1m": 7.11,
+      "r3m": 10.94,
+      "r6m": 24.21,
+      "advancers": 11,
+      "decliners": 12,
+      "leader": "GLENMARK",
+      "subthemes": [
+        {
+          "name": "Large-Cap Formulations",
+          "count": 9,
+          "r1d": 0.49,
+          "r1w": 1.83,
+          "r1m": 4.42,
+          "r3m": 8.86,
+          "r6m": 10.25,
+          "advancers": 5,
+          "decliners": 4,
+          "leader": "TORNTPHARM",
+          "stocks": [
+            {
+              "symbol": "TORNTPHARM",
+              "price": 5030.0,
+              "volume": 315563,
+              "r1d": 2.13,
+              "r1w": -0.89,
+              "r1m": 5.89,
+              "r3m": 3.56,
+              "r6m": 14.05
+            },
+            {
+              "symbol": "ZYDUSLIFE",
+              "price": 1230.0,
+              "volume": 2189579,
+              "r1d": 2.07,
+              "r1w": 2.59,
+              "r1m": 2.68,
+              "r3m": 9.82,
+              "r6m": 13.09
+            },
+            {
+              "symbol": "SUNPHARMA",
+              "price": 1937.1,
+              "volume": 1465737,
+              "r1d": 0.89,
+              "r1w": 2.19,
+              "r1m": 4.15,
+              "r3m": 2.01,
+              "r6m": 8.29
+            },
+            {
+              "symbol": "LUPIN",
+              "price": 2124.0,
+              "volume": 500541,
+              "r1d": 0.88,
+              "r1w": -0.59,
+              "r1m": 6.84,
+              "r3m": 0.66,
+              "r6m": -5.79
+            },
+            {
+              "symbol": "AUROPHARMA",
+              "price": 1900.0,
+              "volume": 1416257,
+              "r1d": 0.49,
+              "r1w": 3.83,
+              "r1m": 5.56,
+              "r3m": 14.94,
+              "r6m": 30.87
+            },
+            {
+              "symbol": "DRREDDY",
+              "price": 1444.0,
+              "volume": 1870943,
+              "r1d": -0.19,
+              "r1w": 5.73,
+              "r1m": 5.17,
+              "r3m": 25.46,
+              "r6m": 13.2
+            },
+            {
+              "symbol": "ALKEM",
+              "price": 5058.0,
+              "volume": 57447,
+              "r1d": -0.51,
+              "r1w": -1.43,
+              "r1m": -4.51,
+              "r3m": -2.54,
+              "r6m": -5.57
+            },
+            {
+              "symbol": "MANKIND",
+              "price": 2758.0,
+              "volume": 225469,
+              "r1d": -0.57,
+              "r1w": 1.28,
+              "r1m": 8.58,
+              "r3m": 18.48,
+              "r6m": 16.99
+            },
+            {
+              "symbol": "CIPLA",
+              "price": 1487.0,
+              "volume": 1314967,
+              "r1d": -0.79,
+              "r1w": 3.75,
+              "r1m": 5.39,
+              "r3m": 7.36,
+              "r6m": 7.14
+            }
+          ]
+        },
+        {
+          "name": "Specialty & Domestic Pharma",
+          "count": 6,
+          "r1d": 0.46,
+          "r1w": 2.28,
+          "r1m": 4.34,
+          "r3m": 1.57,
+          "r6m": 7.91,
+          "advancers": 4,
+          "decliners": 2,
+          "leader": "GLENMARK",
+          "stocks": [
+            {
+              "symbol": "GLENMARK",
+              "price": 3058.0,
+              "volume": 814724,
+              "r1d": 2.45,
+              "r1w": 5.0,
+              "r1m": 18.07,
+              "r3m": 25.47,
+              "r6m": 40.5
+            },
+            {
+              "symbol": "NATCOPHARM",
+              "price": 826.9,
+              "volume": 429545,
+              "r1d": 1.19,
+              "r1w": 2.75,
+              "r1m": 2.47,
+              "r3m": -0.21,
+              "r6m": -4.77
+            },
+            {
+              "symbol": "BIOCON",
+              "price": 394.45,
+              "volume": 5668294,
+              "r1d": 1.19,
+              "r1w": 7.99,
+              "r1m": 8.04,
+              "r3m": -0.74,
+              "r6m": -3.62
+            },
+            {
+              "symbol": "AJANTPHARM",
+              "price": 3265.4,
+              "volume": 193172,
+              "r1d": 0.1,
+              "r1w": -1.93,
+              "r1m": -1.28,
+              "r3m": -5.76,
+              "r6m": 9.99
+            },
+            {
+              "symbol": "ERIS",
+              "price": 1293.6,
+              "volume": 77450,
+              "r1d": -0.99,
+              "r1w": -0.33,
+              "r1m": 4.82,
+              "r3m": -2.13,
+              "r6m": -5.24
+            },
+            {
+              "symbol": "IPCALAB",
+              "price": 1823.8,
+              "volume": 144802,
+              "r1d": -1.17,
+              "r1w": 0.2,
+              "r1m": -6.08,
+              "r3m": -7.2,
+              "r6m": 10.57
+            }
+          ]
+        },
+        {
+          "name": "CDMO CRAMS & APIs",
+          "count": 8,
+          "r1d": -0.4,
+          "r1w": 2.57,
+          "r1m": 12.22,
+          "r3m": 20.31,
+          "r6m": 52.14,
+          "advancers": 2,
+          "decliners": 6,
+          "leader": "GLAND",
+          "stocks": [
+            {
+              "symbol": "GLAND",
+              "price": 3489.9,
+              "volume": 194833,
+              "r1d": 1.93,
+              "r1w": 1.36,
+              "r1m": 10.12,
+              "r3m": 19.01,
+              "r6m": 55.26
+            },
+            {
+              "symbol": "PPLPHARMA",
+              "price": 257.88,
+              "volume": 6175121,
+              "r1d": 1.62,
+              "r1w": 4.21,
+              "r1m": 7.76,
+              "r3m": 20.38,
+              "r6m": 55.97
+            },
+            {
+              "symbol": "DIVISLAB",
+              "price": 12628.0,
+              "volume": 603739,
+              "r1d": -0.61,
+              "r1w": 1.43,
+              "r1m": 22.36,
+              "r3m": 38.77,
+              "r6m": 93.65
+            },
+            {
+              "symbol": "NEULANDLAB",
+              "price": 21620.0,
+              "volume": 18523,
+              "r1d": -0.64,
+              "r1w": 0.46,
+              "r1m": 9.75,
+              "r3m": -4.59,
+              "r6m": 27.45
+            },
+            {
+              "symbol": "GRANULES",
+              "price": 839.9,
+              "volume": 717333,
+              "r1d": -0.84,
+              "r1w": 0.6,
+              "r1m": 5.03,
+              "r3m": -0.99,
+              "r6m": 9.6
+            },
+            {
+              "symbol": "LAURUSLABS",
+              "price": 2715.5,
+              "volume": 3104219,
+              "r1d": -1.25,
+              "r1w": 5.6,
+              "r1m": 16.05,
+              "r3m": 47.58,
+              "r6m": 93.32
+            },
+            {
+              "symbol": "AARTIPHARM",
+              "price": 1098.2,
+              "volume": 364388,
+              "r1d": -1.35,
+              "r1w": 5.7,
+              "r1m": 18.2,
+              "r3m": 27.88,
+              "r6m": 81.12
+            },
+            {
+              "symbol": "SYNGENE",
+              "price": 452.8,
+              "volume": 442684,
+              "r1d": -2.05,
+              "r1w": 1.17,
+              "r1m": 8.51,
+              "r3m": 14.46,
+              "r6m": 0.73
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Infrastructure & EPC",
+      "subtheme_count": 2,
+      "stock_count": 14,
+      "r1d": 0.14,
+      "r1w": -1.21,
+      "r1m": -2.81,
+      "r3m": -14.42,
+      "r6m": -17.26,
+      "advancers": 5,
+      "decliners": 9,
+      "leader": "ENGINERSIN",
+      "subthemes": [
+        {
+          "name": "Heavy EPC & Civil Engineering",
+          "count": 7,
+          "r1d": 0.38,
+          "r1w": -0.51,
+          "r1m": -1.12,
+          "r3m": -10.29,
+          "r6m": -9.46,
+          "advancers": 3,
+          "decliners": 4,
+          "leader": "ENGINERSIN",
+          "stocks": [
+            {
+              "symbol": "ENGINERSIN",
+              "price": 318.15,
+              "volume": 7549514,
+              "r1d": 5.05,
+              "r1w": 3.89,
+              "r1m": 8.69,
+              "r3m": 13.85,
+              "r6m": 32.91
+            },
+            {
+              "symbol": "KEC",
+              "price": 293.5,
+              "volume": 1471554,
+              "r1d": 2.07,
+              "r1w": 0.77,
+              "r1m": -11.95,
+              "r3m": -28.16,
+              "r6m": -39.23
+            },
+            {
+              "symbol": "NCC",
+              "price": 124.21,
+              "volume": 6258017,
+              "r1d": 0.25,
+              "r1w": -2.02,
+              "r1m": 1.12,
+              "r3m": -17.03,
+              "r6m": -13.42
+            },
+            {
+              "symbol": "KPIL",
+              "price": 1321.7,
+              "volume": 54330,
+              "r1d": -0.13,
+              "r1w": -0.01,
+              "r1m": -3.58,
+              "r3m": -6.04,
+              "r6m": 4.33
+            },
+            {
+              "symbol": "LT",
+              "price": 4137.5,
+              "volume": 2054366,
+              "r1d": -0.54,
+              "r1w": 0.67,
+              "r1m": 0.48,
+              "r3m": 4.37,
+              "r6m": 6.76
+            },
+            {
+              "symbol": "NBCC",
+              "price": 73.85,
+              "volume": 4360406,
+              "r1d": -1.01,
+              "r1w": -1.14,
+              "r1m": -5.32,
+              "r3m": -14.72,
+              "r6m": -28.62
+            },
+            {
+              "symbol": "AFCONS",
+              "price": 221.72,
+              "volume": 1194432,
+              "r1d": -3.06,
+              "r1w": -5.76,
+              "r1m": 2.71,
+              "r3m": -24.28,
+              "r6m": -28.98
+            }
+          ]
+        },
+        {
+          "name": "Roads Highways & Urban Infra",
+          "count": 7,
+          "r1d": -0.1,
+          "r1w": -1.91,
+          "r1m": -4.49,
+          "r3m": -18.56,
+          "r6m": -25.05,
+          "advancers": 2,
+          "decliners": 5,
+          "leader": "KNRCON",
+          "stocks": [
+            {
+              "symbol": "KNRCON",
+              "price": 100.59,
+              "volume": 636803,
+              "r1d": 1.77,
+              "r1w": -0.2,
+              "r1m": -8.28,
+              "r3m": -19.31,
+              "r6m": -20.71
+            },
+            {
+              "symbol": "AHLUCONT",
+              "price": 511.0,
+              "volume": 114458,
+              "r1d": 1.7,
+              "r1w": -2.24,
+              "r1m": -3.49,
+              "r3m": -14.7,
+              "r6m": -34.8
+            },
+            {
+              "symbol": "HGINFRA",
+              "price": 379.85,
+              "volume": 356143,
+              "r1d": -0.26,
+              "r1w": -3.8,
+              "r1m": -5.17,
+              "r3m": -21.19,
+              "r6m": -32.68
+            },
+            {
+              "symbol": "GRINFRA",
+              "price": 743.0,
+              "volume": 14259,
+              "r1d": -0.28,
+              "r1w": 0.43,
+              "r1m": -5.42,
+              "r3m": -14.51,
+              "r6m": -14.04
+            },
+            {
+              "symbol": "PNCINFRA",
+              "price": 117.17,
+              "volume": 1495068,
+              "r1d": -0.75,
+              "r1w": -0.64,
+              "r1m": -10.01,
+              "r3m": -36.01,
+              "r6m": -42.73
+            },
+            {
+              "symbol": "ASHOKA",
+              "price": 106.25,
+              "volume": 562911,
+              "r1d": -1.3,
+              "r1w": -4.05,
+              "r1m": 4.11,
+              "r3m": -8.05,
+              "r6m": -10.18
+            },
+            {
+              "symbol": "IRB",
+              "price": 16.48,
+              "volume": 9622436,
+              "r1d": -1.55,
+              "r1w": -2.89,
+              "r1m": -3.17,
+              "r3m": -16.13,
+              "r6m": -20.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India Defence & SpaceTech",
+      "subtheme_count": 4,
+      "stock_count": 19,
+      "r1d": 0.03,
+      "r1w": 1.82,
+      "r1m": 9.61,
+      "r3m": -3.41,
+      "r6m": 1.38,
+      "advancers": 9,
+      "decliners": 10,
+      "leader": "ZENTEC",
+      "subthemes": [
+        {
+          "name": "SpaceTech & Satellites",
+          "count": 4,
+          "r1d": 0.7,
+          "r1w": 1.87,
+          "r1m": 9.61,
+          "r3m": -1.02,
+          "r6m": -4.85,
+          "advancers": 3,
+          "decliners": 1,
+          "leader": "APOLLO",
+          "stocks": [
+            {
+              "symbol": "APOLLO",
+              "price": 452.2,
+              "volume": 11844776,
+              "r1d": 2.49,
+              "r1w": 2.9,
+              "r1m": 9.32,
+              "r3m": 16.28,
+              "r6m": 11.11
+            },
+            {
+              "symbol": "MTARTECH",
+              "price": 7102.0,
+              "volume": 258821,
+              "r1d": 1.07,
+              "r1w": 0.92,
+              "r1m": 30.35,
+              "r3m": -0.82,
+              "r6m": 0.71
+            },
+            {
+              "symbol": "MIDHANI",
+              "price": 391.9,
+              "volume": 1251889,
+              "r1d": 0.17,
+              "r1w": 2.0,
+              "r1m": 3.29,
+              "r3m": -6.42,
+              "r6m": -6.88
+            },
+            {
+              "symbol": "WALCHANNAG",
+              "price": 181.25,
+              "volume": 513555,
+              "r1d": -0.92,
+              "r1w": 1.65,
+              "r1m": -4.52,
+              "r3m": -13.12,
+              "r6m": -24.35
+            }
+          ]
+        },
+        {
+          "name": "Naval Shipbuilding",
+          "count": 3,
+          "r1d": 0.69,
+          "r1w": 2.17,
+          "r1m": 1.68,
+          "r3m": -18.7,
+          "r6m": -16.97,
+          "advancers": 2,
+          "decliners": 1,
+          "leader": "GRSE",
+          "stocks": [
+            {
+              "symbol": "GRSE",
+              "price": 2249.0,
+              "volume": 1100968,
+              "r1d": 1.82,
+              "r1w": 3.24,
+              "r1m": 5.31,
+              "r3m": -11.22,
+              "r6m": -13.86
+            },
+            {
+              "symbol": "COCHINSHIP",
+              "price": 1148.9,
+              "volume": 2015472,
+              "r1d": 0.52,
+              "r1w": 1.4,
+              "r1m": -5.83,
+              "r3m": -23.36,
+              "r6m": -18.35
+            },
+            {
+              "symbol": "MAZDOCK",
+              "price": 1942.5,
+              "volume": 1405915,
+              "r1d": -0.28,
+              "r1w": 1.86,
+              "r1m": 5.57,
+              "r3m": -21.52,
+              "r6m": -18.69
+            }
+          ]
+        },
+        {
+          "name": "Aerospace & Defence Electronics",
+          "count": 7,
+          "r1d": 0.2,
+          "r1w": 2.4,
+          "r1m": 11.58,
+          "r3m": 1.74,
+          "r6m": 9.83,
+          "advancers": 3,
+          "decliners": 4,
+          "leader": "ZENTEC",
+          "stocks": [
+            {
+              "symbol": "ZENTEC",
+              "price": 2016.6,
+              "volume": 7300445,
+              "r1d": 6.35,
+              "r1w": 4.2,
+              "r1m": 17.19,
+              "r3m": 11.95,
+              "r6m": 15.03
+            },
+            {
+              "symbol": "PARAS",
+              "price": 1524.4,
+              "volume": 3349074,
+              "r1d": 2.65,
+              "r1w": 6.85,
+              "r1m": 22.61,
+              "r3m": 7.74,
+              "r6m": 58.01
+            },
+            {
+              "symbol": "BEL",
+              "price": 411.7,
+              "volume": 10907194,
+              "r1d": 0.6,
+              "r1w": -1.39,
+              "r1m": 3.96,
+              "r3m": 1.57,
+              "r6m": -0.3
+            },
+            {
+              "symbol": "DCXINDIA",
+              "price": 153.34,
+              "volume": 512519,
+              "r1d": -0.75,
+              "r1w": 1.52,
+              "r1m": 10.36,
+              "r3m": -9.17,
+              "r6m": -16.44
+            },
+            {
+              "symbol": "HAL",
+              "price": 5438.0,
+              "volume": 563752,
+              "r1d": -1.22,
+              "r1w": -0.4,
+              "r1m": 9.2,
+              "r3m": 11.99,
+              "r6m": 28.32
+            },
+            {
+              "symbol": "ASTRAZEN",
+              "price": 6081.0,
+              "volume": 40078,
+              "r1d": -2.05,
+              "r1w": 0.53,
+              "r1m": -4.59,
+              "r3m": -12.43,
+              "r6m": -27.12
+            },
+            {
+              "symbol": "DATAPATTNS",
+              "price": 4609.9,
+              "volume": 2201679,
+              "r1d": -4.2,
+              "r1w": 5.49,
+              "r1m": 22.35,
+              "r3m": 0.54,
+              "r6m": 11.32
+            }
+          ]
+        },
+        {
+          "name": "Missiles & Ammunition",
+          "count": 5,
+          "r1d": -1.13,
+          "r1w": 0.76,
+          "r1m": 11.59,
+          "r3m": -3.34,
+          "r6m": 5.52,
+          "advancers": 1,
+          "decliners": 4,
+          "leader": "BDL",
+          "stocks": [
+            {
+              "symbol": "BDL",
+              "price": 1127.4,
+              "volume": 2116965,
+              "r1d": 0.08,
+              "r1w": 0.04,
+              "r1m": 6.36,
+              "r3m": -10.17,
+              "r6m": -5.02
+            },
+            {
+              "symbol": "SOLARINDS",
+              "price": 20200.0,
+              "volume": 108957,
+              "r1d": -0.25,
+              "r1w": -0.49,
+              "r1m": 8.56,
+              "r3m": -5.81,
+              "r6m": 11.52
+            },
+            {
+              "symbol": "PREMEXPLN",
+              "price": 557.45,
+              "volume": 82174,
+              "r1d": -0.54,
+              "r1w": -3.76,
+              "r1m": 9.37,
+              "r3m": -16.05,
+              "r6m": -18.98
+            },
+            {
+              "symbol": "BEML",
+              "price": 2443.9,
+              "volume": 841450,
+              "r1d": -0.96,
+              "r1w": 2.65,
+              "r1m": 25.12,
+              "r3m": 18.76,
+              "r6m": 40.34
+            },
+            {
+              "symbol": "BHARATFORG",
+              "price": 1888.5,
+              "volume": 2633854,
+              "r1d": -4.0,
+              "r1w": 5.36,
+              "r1m": 8.53,
+              "r3m": -3.45,
+              "r6m": -0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oil Gas & Petrochemicals",
+      "subtheme_count": 2,
+      "stock_count": 13,
+      "r1d": -0.07,
+      "r1w": 0.9,
+      "r1m": -1.75,
+      "r3m": -0.92,
+      "r6m": 1.56,
+      "advancers": 6,
+      "decliners": 7,
+      "leader": "PETRONET",
+      "subthemes": [
+        {
+          "name": "Gas Transmission & City Gas",
+          "count": 5,
+          "r1d": 0.1,
+          "r1w": 0.96,
+          "r1m": 2.0,
+          "r3m": 3.0,
+          "r6m": 2.4,
+          "advancers": 2,
+          "decliners": 3,
+          "leader": "PETRONET",
+          "stocks": [
+            {
+              "symbol": "PETRONET",
+              "price": 346.65,
+              "volume": 2847386,
+              "r1d": 2.08,
+              "r1w": 4.6,
+              "r1m": 9.35,
+              "r3m": 20.32,
+              "r6m": 29.66
+            },
+            {
+              "symbol": "IGL",
+              "price": 150.33,
+              "volume": 1298796,
+              "r1d": 0.89,
+              "r1w": -1.41,
+              "r1m": 5.89,
+              "r3m": -4.88,
+              "r6m": -8.12
+            },
+            {
+              "symbol": "ATGL",
+              "price": 543.55,
+              "volume": 254385,
+              "r1d": -0.17,
+              "r1w": -0.49,
+              "r1m": -5.54,
+              "r3m": -11.24,
+              "r6m": -25.97
+            },
+            {
+              "symbol": "MGL",
+              "price": 1056.0,
+              "volume": 136546,
+              "r1d": -1.07,
+              "r1w": -2.69,
+              "r1m": -6.52,
+              "r3m": -3.7,
+              "r6m": -1.28
+            },
+            {
+              "symbol": "GAIL",
+              "price": 198.5,
+              "volume": 8920315,
+              "r1d": -1.24,
+              "r1w": 4.78,
+              "r1m": 6.84,
+              "r3m": 14.48,
+              "r6m": 17.73
+            }
+          ]
+        },
+        {
+          "name": "Upstream & Refining",
+          "count": 8,
+          "r1d": -0.17,
+          "r1w": 0.86,
+          "r1m": -4.09,
+          "r3m": -3.36,
+          "r6m": 1.03,
+          "advancers": 4,
+          "decliners": 4,
+          "leader": "IOC",
+          "stocks": [
+            {
+              "symbol": "IOC",
+              "price": 148.76,
+              "volume": 7481457,
+              "r1d": 0.72,
+              "r1w": 5.4,
+              "r1m": 1.72,
+              "r3m": 8.11,
+              "r6m": 9.71
+            },
+            {
+              "symbol": "HINDPETRO",
+              "price": 389.85,
+              "volume": 1775541,
+              "r1d": 0.48,
+              "r1w": 4.94,
+              "r1m": 0.7,
+              "r3m": 9.35,
+              "r6m": 4.59
+            },
+            {
+              "symbol": "CHENNPETRO",
+              "price": 1235.2,
+              "volume": 312937,
+              "r1d": 0.14,
+              "r1w": -2.81,
+              "r1m": -14.33,
+              "r3m": -14.94,
+              "r6m": 3.69
+            },
+            {
+              "symbol": "OIL",
+              "price": 436.0,
+              "volume": 1828696,
+              "r1d": 0.1,
+              "r1w": -0.21,
+              "r1m": -1.78,
+              "r3m": -10.71,
+              "r6m": -9.36
+            },
+            {
+              "symbol": "RELIANCE",
+              "price": 1324.9,
+              "volume": 22520783,
+              "r1d": -0.17,
+              "r1w": -1.79,
+              "r1m": 0.37,
+              "r3m": 0.22,
+              "r6m": 4.88
+            },
+            {
+              "symbol": "MRPL",
+              "price": 161.79,
+              "volume": 1761246,
+              "r1d": -0.36,
+              "r1w": -1.08,
+              "r1m": -7.9,
+              "r3m": -7.46,
+              "r6m": 6.76
+            },
+            {
+              "symbol": "BPCL",
+              "price": 297.15,
+              "volume": 2427773,
+              "r1d": -0.78,
+              "r1w": 2.13,
+              "r1m": -7.11,
+              "r3m": -5.88,
+              "r6m": 4.21
+            },
+            {
+              "symbol": "ONGC",
+              "price": 221.59,
+              "volume": 18154055,
+              "r1d": -1.52,
+              "r1w": 0.27,
+              "r1m": -4.39,
+              "r3m": -5.57,
+              "r6m": -16.27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Semiconductors & Electronics",
+      "subtheme_count": 3,
+      "stock_count": 17,
+      "r1d": -0.13,
+      "r1w": 3.79,
+      "r1m": 8.07,
+      "r3m": -1.31,
+      "r6m": 9.94,
+      "advancers": 7,
+      "decliners": 10,
       "leader": "TATAELXSI",
       "subthemes": [
         {
           "name": "Semiconductor Design & Embedded IP",
-          "count": 2,
-          "r1d": 6.12,
-          "r1w": 11.53,
-          "r1m": 8.62,
-          "r3m": 9.83,
-          "r6m": -11.96,
-          "advancers": 2,
-          "decliners": 0,
+          "count": 5,
+          "r1d": 2.53,
+          "r1w": 12.04,
+          "r1m": 18.32,
+          "r3m": 17.12,
+          "r6m": 16.36,
+          "advancers": 4,
+          "decliners": 1,
           "leader": "TATAELXSI",
           "stocks": [
             {
@@ -54,19 +3345,49 @@
               "r1m": 8.8,
               "r3m": 2.18,
               "r6m": -22.15
+            },
+            {
+              "symbol": "SASKEN",
+              "price": 2178.4,
+              "volume": 83367,
+              "r1d": 3.36,
+              "r1w": 12.36,
+              "r1m": 33.73,
+              "r3m": 15.79,
+              "r6m": 2.2
+            },
+            {
+              "symbol": "CYIENT",
+              "price": 1462.1,
+              "volume": 965405,
+              "r1d": 2.88,
+              "r1w": 19.28,
+              "r1m": 31.92,
+              "r3m": 32.7,
+              "r6m": 69.56
+            },
+            {
+              "symbol": "CENTUM",
+              "price": 4424.1,
+              "volume": 285948,
+              "r1d": -5.84,
+              "r1w": 5.52,
+              "r1m": 8.72,
+              "r3m": 17.43,
+              "r6m": 33.94
             }
           ]
         },
         {
           "name": "OSAT & Chip Packaging",
-          "count": 4,
-          "r1d": -0.59,
-          "r1w": -0.98,
-          "r1m": 0.04,
-          "r3m": -10.57,
-          "r6m": -0.87,
+          "count": 5,
+          "r1d": -0.86,
+          "r1w": -1.16,
+          "r1m": -1.95,
+          "r3m": -12.78,
+          "r6m": -4.46,
           "advancers": 1,
-          "decliners": 3,
+          "decliners": 4,
           "leader": "CGPOWER",
           "stocks": [
             {
@@ -108,6 +3429,2265 @@
               "r1m": -16.02,
               "r3m": -24.54,
               "r6m": -10.32
+            },
+            {
+              "symbol": "RIR",
+              "price": 133.08,
+              "volume": 170739,
+              "r1d": -1.94,
+              "r1w": -1.87,
+              "r1m": -9.9,
+              "r3m": -21.65,
+              "r6m": -18.82
+            }
+          ]
+        },
+        {
+          "name": "EMS & Contract Manufacturing",
+          "count": 7,
+          "r1d": -1.51,
+          "r1w": 1.44,
+          "r1m": 7.9,
+          "r3m": -6.28,
+          "r6m": 15.64,
+          "advancers": 2,
+          "decliners": 5,
+          "leader": "ELIN",
+          "stocks": [
+            {
+              "symbol": "ELIN",
+              "price": 90.41,
+              "volume": 131877,
+              "r1d": 4.75,
+              "r1w": -1.73,
+              "r1m": 19.86,
+              "r3m": -5.23,
+              "r6m": -14.11
+            },
+            {
+              "symbol": "CYIENTDLM",
+              "price": 877.25,
+              "volume": 127303,
+              "r1d": 0.03,
+              "r1w": 1.93,
+              "r1m": 13.59,
+              "r3m": 2.37,
+              "r6m": 101.57
+            },
+            {
+              "symbol": "AMBER",
+              "price": 6970.0,
+              "volume": 423937,
+              "r1d": -1.83,
+              "r1w": 3.57,
+              "r1m": 8.86,
+              "r3m": -6.74,
+              "r6m": -10.06
+            },
+            {
+              "symbol": "EPACK",
+              "price": 146.36,
+              "volume": 244540,
+              "r1d": -1.91,
+              "r1w": 0.39,
+              "r1m": -5.62,
+              "r3m": -22.67,
+              "r6m": -34.57
+            },
+            {
+              "symbol": "AVALON",
+              "price": 2167.2,
+              "volume": 239372,
+              "r1d": -2.29,
+              "r1w": 11.1,
+              "r1m": 14.45,
+              "r3m": -1.34,
+              "r6m": 35.02
+            },
+            {
+              "symbol": "PGEL",
+              "price": 557.2,
+              "volume": 1199158,
+              "r1d": -3.68,
+              "r1w": -2.96,
+              "r1m": 2.02,
+              "r3m": -0.91,
+              "r6m": 18.45
+            },
+            {
+              "symbol": "DIXON",
+              "price": 12895.0,
+              "volume": 808369,
+              "r1d": -5.64,
+              "r1w": -2.21,
+              "r1m": 2.14,
+              "r3m": -9.45,
+              "r6m": 13.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hospitals & Diagnostics",
+      "subtheme_count": 2,
+      "stock_count": 15,
+      "r1d": -0.15,
+      "r1w": 2.94,
+      "r1m": 8.02,
+      "r3m": 1.85,
+      "r6m": 10.4,
+      "advancers": 7,
+      "decliners": 8,
+      "leader": "ASTERDM",
+      "subthemes": [
+        {
+          "name": "Multi-Specialty Hospital Chains",
+          "count": 10,
+          "r1d": 0.14,
+          "r1w": 3.59,
+          "r1m": 9.5,
+          "r3m": 2.3,
+          "r6m": 7.36,
+          "advancers": 6,
+          "decliners": 4,
+          "leader": "ASTERDM",
+          "stocks": [
+            {
+              "symbol": "ASTERDM",
+              "price": 791.45,
+              "volume": 1457069,
+              "r1d": 2.29,
+              "r1w": 6.89,
+              "r1m": 10.98,
+              "r3m": 0.73,
+              "r6m": 3.3
+            },
+            {
+              "symbol": "MAXHEALTH",
+              "price": 1079.5,
+              "volume": 1322991,
+              "r1d": 0.68,
+              "r1w": 3.01,
+              "r1m": 15.58,
+              "r3m": 9.62,
+              "r6m": 7.15
+            },
+            {
+              "symbol": "MEDANTA",
+              "price": 1509.9,
+              "volume": 202672,
+              "r1d": 0.62,
+              "r1w": 4.46,
+              "r1m": 8.81,
+              "r3m": 2.73,
+              "r6m": 24.74
+            },
+            {
+              "symbol": "RAINBOW",
+              "price": 1342.3,
+              "volume": 186387,
+              "r1d": 0.38,
+              "r1w": 5.51,
+              "r1m": 7.87,
+              "r3m": -7.25,
+              "r6m": -0.07
+            },
+            {
+              "symbol": "NH",
+              "price": 2063.7,
+              "volume": 170413,
+              "r1d": 0.32,
+              "r1w": 4.14,
+              "r1m": 8.44,
+              "r3m": 11.04,
+              "r6m": 7.41
+            },
+            {
+              "symbol": "APOLLOHOSP",
+              "price": 9360.0,
+              "volume": 314303,
+              "r1d": 0.11,
+              "r1w": 2.77,
+              "r1m": 10.82,
+              "r3m": 8.21,
+              "r6m": 11.98
+            },
+            {
+              "symbol": "YATHARTH",
+              "price": 1091.0,
+              "volume": 125971,
+              "r1d": -0.46,
+              "r1w": -0.21,
+              "r1m": 6.24,
+              "r3m": 10.08,
+              "r6m": 33.54
+            },
+            {
+              "symbol": "HCG",
+              "price": 638.35,
+              "volume": 28642,
+              "r1d": -0.66,
+              "r1w": 1.92,
+              "r1m": 6.35,
+              "r3m": -8.83,
+              "r6m": 1.66
+            },
+            {
+              "symbol": "FORTIS",
+              "price": 879.25,
+              "volume": 1486703,
+              "r1d": -0.74,
+              "r1w": 9.09,
+              "r1m": 14.65,
+              "r3m": -2.85,
+              "r6m": -11.11
+            },
+            {
+              "symbol": "KIMS",
+              "price": 760.8,
+              "volume": 99025,
+              "r1d": -1.19,
+              "r1w": -1.72,
+              "r1m": 5.23,
+              "r3m": -0.43,
+              "r6m": -5.04
+            }
+          ]
+        },
+        {
+          "name": "Diagnostic Labs & MedTech",
+          "count": 5,
+          "r1d": -0.73,
+          "r1w": 1.66,
+          "r1m": 5.06,
+          "r3m": 0.93,
+          "r6m": 16.48,
+          "advancers": 1,
+          "decliners": 4,
+          "leader": "LALPATHLAB",
+          "stocks": [
+            {
+              "symbol": "LALPATHLAB",
+              "price": 2045.9,
+              "volume": 521030,
+              "r1d": 1.55,
+              "r1w": 2.77,
+              "r1m": 3.85,
+              "r3m": 8.97,
+              "r6m": 32.34
+            },
+            {
+              "symbol": "METROPOLIS",
+              "price": 625.25,
+              "volume": 174429,
+              "r1d": -0.03,
+              "r1w": 1.67,
+              "r1m": 9.93,
+              "r3m": 6.21,
+              "r6m": 18.05
+            },
+            {
+              "symbol": "POLYMED",
+              "price": 1590.4,
+              "volume": 35500,
+              "r1d": -0.44,
+              "r1w": 1.38,
+              "r1m": -1.36,
+              "r3m": -6.58,
+              "r6m": 15.01
+            },
+            {
+              "symbol": "THYROCARE",
+              "price": 512.85,
+              "volume": 644799,
+              "r1d": -2.25,
+              "r1w": 0.31,
+              "r1m": 4.01,
+              "r3m": -10.99,
+              "r6m": -5.26
+            },
+            {
+              "symbol": "VIJAYA",
+              "price": 1598.6,
+              "volume": 83419,
+              "r1d": -2.49,
+              "r1w": 2.17,
+              "r1m": 8.85,
+              "r3m": 7.06,
+              "r6m": 22.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consumer Discretionary & Retail",
+      "subtheme_count": 4,
+      "stock_count": 25,
+      "r1d": -0.15,
+      "r1w": -0.46,
+      "r1m": 1.74,
+      "r3m": -4.67,
+      "r6m": 2.37,
+      "advancers": 9,
+      "decliners": 15,
+      "leader": "SHOPERSTOP",
+      "subthemes": [
+        {
+          "name": "Apparel & Value Retail",
+          "count": 6,
+          "r1d": 0.9,
+          "r1w": -1.76,
+          "r1m": 3.97,
+          "r3m": -6.58,
+          "r6m": -2.64,
+          "advancers": 4,
+          "decliners": 2,
+          "leader": "SHOPERSTOP",
+          "stocks": [
+            {
+              "symbol": "SHOPERSTOP",
+              "price": 395.1,
+              "volume": 268827,
+              "r1d": 3.23,
+              "r1w": 0.83,
+              "r1m": 7.98,
+              "r3m": 3.5,
+              "r6m": 13.94
+            },
+            {
+              "symbol": "DMART",
+              "price": 3585.0,
+              "volume": 870322,
+              "r1d": 2.63,
+              "r1w": 0.84,
+              "r1m": 4.67,
+              "r3m": -4.91,
+              "r6m": -11.77
+            },
+            {
+              "symbol": "ARVINDFASN",
+              "price": 352.2,
+              "volume": 155333,
+              "r1d": 0.18,
+              "r1w": -1.61,
+              "r1m": 2.73,
+              "r3m": -21.12,
+              "r6m": -24.07
+            },
+            {
+              "symbol": "VMART",
+              "price": 790.9,
+              "volume": 55558,
+              "r1d": 0.09,
+              "r1w": -3.09,
+              "r1m": 4.18,
+              "r3m": -4.04,
+              "r6m": 21.14
+            },
+            {
+              "symbol": "TRENT",
+              "price": 3295.0,
+              "volume": 535284,
+              "r1d": -0.21,
+              "r1w": -4.49,
+              "r1m": 7.02,
+              "r3m": 15.49,
+              "r6m": 20.96
+            },
+            {
+              "symbol": "ABFRL",
+              "price": 37.93,
+              "volume": 3138300,
+              "r1d": -0.5,
+              "r1w": -3.02,
+              "r1m": -2.79,
+              "r3m": -28.39,
+              "r6m": -36.03
+            }
+          ]
+        },
+        {
+          "name": "Jewellery & Luxury",
+          "count": 5,
+          "r1d": -0.38,
+          "r1w": 2.32,
+          "r1m": 1.94,
+          "r3m": 5.22,
+          "r6m": 38.69,
+          "advancers": 2,
+          "decliners": 3,
+          "leader": "ETHOSLTD",
+          "stocks": [
+            {
+              "symbol": "ETHOSLTD",
+              "price": 2768.4,
+              "volume": 14294,
+              "r1d": 1.17,
+              "r1w": -0.94,
+              "r1m": 3.24,
+              "r3m": -0.87,
+              "r6m": 17.75
+            },
+            {
+              "symbol": "KALYANKJIL",
+              "price": 709.1,
+              "volume": 8425697,
+              "r1d": 0.45,
+              "r1w": -0.26,
+              "r1m": 20.03,
+              "r3m": 18.42,
+              "r6m": 100.2
+            },
+            {
+              "symbol": "SENCO",
+              "price": 297.7,
+              "volume": 350055,
+              "r1d": -0.53,
+              "r1w": -0.17,
+              "r1m": -7.13,
+              "r3m": -16.99,
+              "r6m": -13.23
+            },
+            {
+              "symbol": "TITAN",
+              "price": 4765.8,
+              "volume": 1508631,
+              "r1d": -1.3,
+              "r1w": 3.59,
+              "r1m": -4.68,
+              "r3m": -5.06,
+              "r6m": 13.68
+            },
+            {
+              "symbol": "PCJEWELLER",
+              "price": 15.49,
+              "volume": 274169310,
+              "r1d": -1.71,
+              "r1w": 9.39,
+              "r1m": -1.78,
+              "r3m": 30.61,
+              "r6m": 75.03
+            }
+          ]
+        },
+        {
+          "name": "Home Appliances & FMEG",
+          "count": 8,
+          "r1d": -0.45,
+          "r1w": -0.96,
+          "r1m": -0.1,
+          "r3m": -3.3,
+          "r6m": -4.58,
+          "advancers": 1,
+          "decliners": 6,
+          "leader": "VGUARD",
+          "stocks": [
+            {
+              "symbol": "VGUARD",
+              "price": 300.0,
+              "volume": 238466,
+              "r1d": 1.04,
+              "r1w": -1.98,
+              "r1m": 2.65,
+              "r3m": -10.55,
+              "r6m": -0.25
+            },
+            {
+              "symbol": "HAVELLS",
+              "price": 1115.0,
+              "volume": 561136,
+              "r1d": 0.0,
+              "r1w": -0.18,
+              "r1m": -1.15,
+              "r3m": -3.38,
+              "r6m": -2.22
+            },
+            {
+              "symbol": "CROMPTON",
+              "price": 193.93,
+              "volume": 3750880,
+              "r1d": -0.29,
+              "r1w": -8.44,
+              "r1m": -10.08,
+              "r3m": -16.55,
+              "r6m": -24.51
+            },
+            {
+              "symbol": "WHIRLPOOL",
+              "price": 806.2,
+              "volume": 62550,
+              "r1d": -0.31,
+              "r1w": -0.11,
+              "r1m": -2.48,
+              "r3m": -1.19,
+              "r6m": 3.42
+            },
+            {
+              "symbol": "TTKPRESTIG",
+              "price": 509.85,
+              "volume": 226064,
+              "r1d": -0.45,
+              "r1w": -1.27,
+              "r1m": -16.25,
+              "r3m": -9.4,
+              "r6m": -1.67
+            },
+            {
+              "symbol": "SYMPHONY",
+              "price": 520.3,
+              "volume": 22947,
+              "r1d": -0.86,
+              "r1w": -1.83,
+              "r1m": 1.57,
+              "r3m": -10.35,
+              "r6m": -22.41
+            },
+            {
+              "symbol": "VOLTAS",
+              "price": 1237.4,
+              "volume": 1021263,
+              "r1d": -1.09,
+              "r1w": 4.21,
+              "r1m": 12.59,
+              "r3m": 5.76,
+              "r6m": -3.04
+            },
+            {
+              "symbol": "BLUESTARCO",
+              "price": 1770.0,
+              "volume": 244746,
+              "r1d": -1.67,
+              "r1w": 1.9,
+              "r1m": 12.38,
+              "r3m": 19.27,
+              "r6m": 14.03
+            }
+          ]
+        },
+        {
+          "name": "Footwear & Luggage",
+          "count": 6,
+          "r1d": -0.61,
+          "r1w": -0.81,
+          "r1m": 1.8,
+          "r3m": -12.83,
+          "r6m": -13.63,
+          "advancers": 2,
+          "decliners": 4,
+          "leader": "CAMPUS",
+          "stocks": [
+            {
+              "symbol": "CAMPUS",
+              "price": 208.98,
+              "volume": 287475,
+              "r1d": 0.68,
+              "r1w": 3.79,
+              "r1m": 5.55,
+              "r3m": -6.39,
+              "r6m": -12.12
+            },
+            {
+              "symbol": "METROBRAND",
+              "price": 827.95,
+              "volume": 9864,
+              "r1d": 0.24,
+              "r1w": 0.32,
+              "r1m": 0.41,
+              "r3m": -10.89,
+              "r6m": -16.45
+            },
+            {
+              "symbol": "BATAINDIA",
+              "price": 602.05,
+              "volume": 68582,
+              "r1d": -0.28,
+              "r1w": -2.53,
+              "r1m": -5.64,
+              "r3m": -10.51,
+              "r6m": -8.58
+            },
+            {
+              "symbol": "VIPIND",
+              "price": 231.27,
+              "volume": 329105,
+              "r1d": -1.1,
+              "r1w": -4.09,
+              "r1m": -3.46,
+              "r3m": -26.36,
+              "r6m": -26.76
+            },
+            {
+              "symbol": "SAFARI",
+              "price": 1566.9,
+              "volume": 55309,
+              "r1d": -1.55,
+              "r1w": 0.92,
+              "r1m": 24.91,
+              "r3m": 1.72,
+              "r6m": 0.67
+            },
+            {
+              "symbol": "RELAXO",
+              "price": 260.05,
+              "volume": 266731,
+              "r1d": -1.65,
+              "r1w": -3.27,
+              "r1m": -10.97,
+              "r3m": -24.57,
+              "r6m": -18.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NBFCs & Microfinance",
+      "subtheme_count": 4,
+      "stock_count": 26,
+      "r1d": -0.21,
+      "r1w": -0.75,
+      "r1m": -3.15,
+      "r3m": -13.02,
+      "r6m": -3.3,
+      "advancers": 11,
+      "decliners": 15,
+      "leader": "HUDCO",
+      "subthemes": [
+        {
+          "name": "Microfinance",
+          "count": 4,
+          "r1d": 0.68,
+          "r1w": -0.23,
+          "r1m": -5.26,
+          "r3m": -27.84,
+          "r6m": -13.91,
+          "advancers": 3,
+          "decliners": 1,
+          "leader": "CREDITACC",
+          "stocks": [
+            {
+              "symbol": "CREDITACC",
+              "price": 953.9,
+              "volume": 1112567,
+              "r1d": 1.78,
+              "r1w": -1.9,
+              "r1m": -11.93,
+              "r3m": -33.9,
+              "r6m": -23.27
+            },
+            {
+              "symbol": "ARMANFIN",
+              "price": 1614.3,
+              "volume": 16413,
+              "r1d": 0.72,
+              "r1w": 2.65,
+              "r1m": 0.89,
+              "r3m": -21.99,
+              "r6m": 3.83
+            },
+            {
+              "symbol": "FUSION",
+              "price": 151.05,
+              "volume": 371458,
+              "r1d": 0.65,
+              "r1w": -0.95,
+              "r1m": -2.23,
+              "r3m": -25.66,
+              "r6m": -8.34
+            },
+            {
+              "symbol": "SPANDANA",
+              "price": 168.34,
+              "volume": 225233,
+              "r1d": -0.42,
+              "r1w": -0.74,
+              "r1m": -7.77,
+              "r3m": -29.8,
+              "r6m": -27.86
+            }
+          ]
+        },
+        {
+          "name": "PSU Infra Financiers",
+          "count": 4,
+          "r1d": -0.06,
+          "r1w": -0.6,
+          "r1m": -0.01,
+          "r3m": -6.79,
+          "r6m": -16.16,
+          "advancers": 1,
+          "decliners": 3,
+          "leader": "HUDCO",
+          "stocks": [
+            {
+              "symbol": "HUDCO",
+              "price": 152.78,
+              "volume": 8294269,
+              "r1d": 2.13,
+              "r1w": 1.04,
+              "r1m": -4.49,
+              "r3m": -15.37,
+              "r6m": -25.15
+            },
+            {
+              "symbol": "PFC",
+              "price": 320.55,
+              "volume": 5619958,
+              "r1d": -0.17,
+              "r1w": -0.45,
+              "r1m": -2.51,
+              "r3m": -9.86,
+              "r6m": -25.18
+            },
+            {
+              "symbol": "IREDA",
+              "price": 121.33,
+              "volume": 2544187,
+              "r1d": -0.92,
+              "r1w": -1.63,
+              "r1m": 8.86,
+              "r3m": 6.77,
+              "r6m": 0.97
+            },
+            {
+              "symbol": "RECLTD",
+              "price": 291.0,
+              "volume": 2378575,
+              "r1d": -1.27,
+              "r1w": -1.36,
+              "r1m": -1.9,
+              "r3m": -8.69,
+              "r6m": -15.26
+            }
+          ]
+        },
+        {
+          "name": "Consumer & Diversified NBFCs",
+          "count": 9,
+          "r1d": -0.08,
+          "r1w": -0.93,
+          "r1m": -1.82,
+          "r3m": -8.48,
+          "r6m": 9.38,
+          "advancers": 5,
+          "decliners": 4,
+          "leader": "BAJFINANCE",
+          "stocks": [
+            {
+              "symbol": "BAJFINANCE",
+              "price": 1090.9,
+              "volume": 6421878,
+              "r1d": 0.96,
+              "r1w": 0.56,
+              "r1m": 0.29,
+              "r3m": 2.87,
+              "r6m": 25.23
+            },
+            {
+              "symbol": "JIOFIN",
+              "price": 215.7,
+              "volume": 10780348,
+              "r1d": 0.65,
+              "r1w": -1.64,
+              "r1m": -6.7,
+              "r3m": -9.94,
+              "r6m": -5.75
+            },
+            {
+              "symbol": "CHOLAFIN",
+              "price": 1767.7,
+              "volume": 1965212,
+              "r1d": 0.47,
+              "r1w": -0.58,
+              "r1m": -0.97,
+              "r3m": -3.88,
+              "r6m": 21.41
+            },
+            {
+              "symbol": "LTF",
+              "price": 269.1,
+              "volume": 1985512,
+              "r1d": 0.19,
+              "r1w": -1.25,
+              "r1m": -3.03,
+              "r3m": -14.3,
+              "r6m": 2.83
+            },
+            {
+              "symbol": "SHRIRAMFIN",
+              "price": 914.5,
+              "volume": 5670575,
+              "r1d": 0.07,
+              "r1w": -0.69,
+              "r1m": -4.85,
+              "r3m": -12.15,
+              "r6m": 1.99
+            },
+            {
+              "symbol": "BAJAJFINSV",
+              "price": 1831.0,
+              "volume": 834618,
+              "r1d": -0.18,
+              "r1w": 0.99,
+              "r1m": -1.81,
+              "r3m": -7.06,
+              "r6m": 9.34
+            },
+            {
+              "symbol": "M&MFIN",
+              "price": 274.25,
+              "volume": 766205,
+              "r1d": -0.62,
+              "r1w": -3.19,
+              "r1m": -2.0,
+              "r3m": -26.6,
+              "r6m": -2.32
+            },
+            {
+              "symbol": "SUNDARMFIN",
+              "price": 4117.3,
+              "volume": 41767,
+              "r1d": -0.77,
+              "r1w": -1.26,
+              "r1m": -2.31,
+              "r3m": -11.43,
+              "r6m": 1.18
+            },
+            {
+              "symbol": "POONAWALLA",
+              "price": 497.45,
+              "volume": 2727171,
+              "r1d": -1.49,
+              "r1w": -1.28,
+              "r1m": 4.97,
+              "r3m": 6.19,
+              "r6m": 30.55
+            }
+          ]
+        },
+        {
+          "name": "Gold & Housing Finance",
+          "count": 9,
+          "r1d": -0.8,
+          "r1w": -0.86,
+          "r1m": -4.92,
+          "r3m": -13.74,
+          "r6m": -5.56,
+          "advancers": 2,
+          "decliners": 7,
+          "leader": "AAVAS",
+          "stocks": [
+            {
+              "symbol": "AAVAS",
+              "price": 1057.6,
+              "volume": 140301,
+              "r1d": 0.66,
+              "r1w": -2.76,
+              "r1m": -7.04,
+              "r3m": -18.91,
+              "r6m": -16.02
+            },
+            {
+              "symbol": "IIFL",
+              "price": 536.25,
+              "volume": 1900915,
+              "r1d": 0.51,
+              "r1w": -3.1,
+              "r1m": -14.3,
+              "r3m": -17.65,
+              "r6m": 9.03
+            },
+            {
+              "symbol": "MUTHOOTFIN",
+              "price": 2619.6,
+              "volume": 985133,
+              "r1d": -0.02,
+              "r1w": 5.37,
+              "r1m": -8.69,
+              "r3m": -10.1,
+              "r6m": -11.64
+            },
+            {
+              "symbol": "PNBHOUSING",
+              "price": 1140.0,
+              "volume": 574190,
+              "r1d": -0.22,
+              "r1w": -1.72,
+              "r1m": 3.62,
+              "r3m": -2.23,
+              "r6m": 17.51
+            },
+            {
+              "symbol": "CANFINHOME",
+              "price": 774.45,
+              "volume": 100685,
+              "r1d": -0.97,
+              "r1w": -1.04,
+              "r1m": 3.4,
+              "r3m": -4.08,
+              "r6m": -5.87
+            },
+            {
+              "symbol": "APTUS",
+              "price": 174.81,
+              "volume": 1622516,
+              "r1d": -1.34,
+              "r1w": -3.7,
+              "r1m": -0.04,
+              "r3m": -32.47,
+              "r6m": -31.71
+            },
+            {
+              "symbol": "MANAPPURAM",
+              "price": 271.3,
+              "volume": 5556509,
+              "r1d": -1.65,
+              "r1w": 4.25,
+              "r1m": -16.63,
+              "r3m": -20.14,
+              "r6m": -9.32
+            },
+            {
+              "symbol": "HOMEFIRST",
+              "price": 930.15,
+              "volume": 212968,
+              "r1d": -1.91,
+              "r1w": -3.11,
+              "r1m": -14.74,
+              "r3m": -23.13,
+              "r6m": -11.13
+            },
+            {
+              "symbol": "LICHSGFIN",
+              "price": 590.3,
+              "volume": 3622939,
+              "r1d": -2.23,
+              "r1w": -1.93,
+              "r1m": 10.13,
+              "r3m": 5.03,
+              "r6m": 9.11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Metals Mining & Pipes",
+      "subtheme_count": 3,
+      "stock_count": 22,
+      "r1d": -0.25,
+      "r1w": 0.26,
+      "r1m": -3.49,
+      "r3m": -10.47,
+      "r6m": -5.64,
+      "advancers": 9,
+      "decliners": 13,
+      "leader": "APLAPOLLO",
+      "subthemes": [
+        {
+          "name": "Steel & Plastic Pipes",
+          "count": 8,
+          "r1d": 0.19,
+          "r1w": -1.01,
+          "r1m": -5.57,
+          "r3m": -14.62,
+          "r6m": 1.55,
+          "advancers": 4,
+          "decliners": 4,
+          "leader": "APLAPOLLO",
+          "stocks": [
+            {
+              "symbol": "APLAPOLLO",
+              "price": 1615.2,
+              "volume": 6038914,
+              "r1d": 3.0,
+              "r1w": -0.3,
+              "r1m": -26.09,
+              "r3m": -28.21,
+              "r6m": -11.14
+            },
+            {
+              "symbol": "JINDALSAW",
+              "price": 240.16,
+              "volume": 517469,
+              "r1d": 1.93,
+              "r1w": 1.47,
+              "r1m": -4.32,
+              "r3m": -21.34,
+              "r6m": 1.72
+            },
+            {
+              "symbol": "ASTRAL",
+              "price": 1248.9,
+              "volume": 262941,
+              "r1d": 0.53,
+              "r1w": -0.49,
+              "r1m": -0.37,
+              "r3m": -16.34,
+              "r6m": -17.36
+            },
+            {
+              "symbol": "WELCORP",
+              "price": 2374.3,
+              "volume": 321524,
+              "r1d": 0.28,
+              "r1w": 0.43,
+              "r1m": 7.68,
+              "r3m": -8.35,
+              "r6m": 76.32
+            },
+            {
+              "symbol": "FINPIPE",
+              "price": 142.63,
+              "volume": 189739,
+              "r1d": -0.2,
+              "r1w": -0.3,
+              "r1m": 0.48,
+              "r3m": -10.09,
+              "r6m": -15.55
+            },
+            {
+              "symbol": "PRINCEPIPE",
+              "price": 272.25,
+              "volume": 112948,
+              "r1d": -0.49,
+              "r1w": -2.35,
+              "r1m": -11.17,
+              "r3m": -3.8,
+              "r6m": 2.12
+            },
+            {
+              "symbol": "SUPREMEIND",
+              "price": 3125.0,
+              "volume": 145188,
+              "r1d": -0.93,
+              "r1w": -3.67,
+              "r1m": -1.01,
+              "r3m": -10.07,
+              "r6m": -10.49
+            },
+            {
+              "symbol": "RATNAMANI",
+              "price": 2215.1,
+              "volume": 19754,
+              "r1d": -2.61,
+              "r1w": -2.86,
+              "r1m": -9.8,
+              "r3m": -18.77,
+              "r6m": -13.19
+            }
+          ]
+        },
+        {
+          "name": "Ferrous Steel",
+          "count": 7,
+          "r1d": -0.49,
+          "r1w": 0.96,
+          "r1m": -1.78,
+          "r3m": -2.72,
+          "r6m": -0.48,
+          "advancers": 3,
+          "decliners": 4,
+          "leader": "GPIL",
+          "stocks": [
+            {
+              "symbol": "GPIL",
+              "price": 213.94,
+              "volume": 654373,
+              "r1d": 0.44,
+              "r1w": 3.65,
+              "r1m": 2.39,
+              "r3m": -11.11,
+              "r6m": -23.24
+            },
+            {
+              "symbol": "SAIL",
+              "price": 162.25,
+              "volume": 4954038,
+              "r1d": 0.43,
+              "r1w": 0.37,
+              "r1m": -5.45,
+              "r3m": -17.56,
+              "r6m": -11.72
+            },
+            {
+              "symbol": "JSWSTEEL",
+              "price": 1358.6,
+              "volume": 2208517,
+              "r1d": 0.39,
+              "r1w": 2.73,
+              "r1m": 0.11,
+              "r3m": 2.54,
+              "r6m": 7.77
+            },
+            {
+              "symbol": "JINDALSTEL",
+              "price": 1148.5,
+              "volume": 417012,
+              "r1d": -0.3,
+              "r1w": 1.25,
+              "r1m": -1.42,
+              "r3m": -1.42,
+              "r6m": -0.67
+            },
+            {
+              "symbol": "SHYAMMETL",
+              "price": 1359.0,
+              "volume": 220800,
+              "r1d": -0.9,
+              "r1w": -0.1,
+              "r1m": 4.49,
+              "r3m": 27.57,
+              "r6m": 39.26
+            },
+            {
+              "symbol": "TATASTEEL",
+              "price": 163.75,
+              "volume": 21278605,
+              "r1d": -1.12,
+              "r1w": 1.46,
+              "r1m": -12.1,
+              "r3m": -13.26,
+              "r6m": -19.22
+            },
+            {
+              "symbol": "JSL",
+              "price": 695.3,
+              "volume": 461830,
+              "r1d": -2.38,
+              "r1w": -2.61,
+              "r1m": -0.5,
+              "r3m": -5.77,
+              "r6m": 4.45
+            }
+          ]
+        },
+        {
+          "name": "Non-Ferrous & Mining",
+          "count": 7,
+          "r1d": -0.51,
+          "r1w": 1.02,
+          "r1m": -2.82,
+          "r3m": -13.47,
+          "r6m": -19.03,
+          "advancers": 2,
+          "decliners": 5,
+          "leader": "HINDALCO",
+          "stocks": [
+            {
+              "symbol": "HINDALCO",
+              "price": 928.25,
+              "volume": 6158701,
+              "r1d": 0.38,
+              "r1w": 0.74,
+              "r1m": -3.15,
+              "r3m": -8.18,
+              "r6m": -12.63
+            },
+            {
+              "symbol": "VEDL",
+              "price": 243.0,
+              "volume": 7911571,
+              "r1d": 0.27,
+              "r1w": 1.72,
+              "r1m": -7.16,
+              "r3m": -10.69,
+              "r6m": -20.13
+            },
+            {
+              "symbol": "NMDC",
+              "price": 67.5,
+              "volume": 8009162,
+              "r1d": -0.34,
+              "r1w": -1.1,
+              "r1m": -4.12,
+              "r3m": -20.31,
+              "r6m": -24.66
+            },
+            {
+              "symbol": "HINDCOPPER",
+              "price": 402.6,
+              "volume": 2027025,
+              "r1d": -0.4,
+              "r1w": -0.69,
+              "r1m": -4.4,
+              "r3m": -22.82,
+              "r6m": -20.46
+            },
+            {
+              "symbol": "COALINDIA",
+              "price": 389.2,
+              "volume": 8789504,
+              "r1d": -0.49,
+              "r1w": -0.74,
+              "r1m": -2.7,
+              "r3m": -6.3,
+              "r6m": -16.28
+            },
+            {
+              "symbol": "NATIONALUM",
+              "price": 307.45,
+              "volume": 5150688,
+              "r1d": -1.46,
+              "r1w": 0.95,
+              "r1m": -5.62,
+              "r3m": -17.82,
+              "r6m": -18.71
+            },
+            {
+              "symbol": "MOIL",
+              "price": 231.64,
+              "volume": 479671,
+              "r1d": -1.53,
+              "r1w": 6.25,
+              "r1m": 7.38,
+              "r3m": -8.19,
+              "r6m": -20.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Railways & Urban Metro",
+      "subtheme_count": 2,
+      "stock_count": 12,
+      "r1d": -0.28,
+      "r1w": -0.77,
+      "r1m": 1.42,
+      "r3m": -6.26,
+      "r6m": -8.67,
+      "advancers": 5,
+      "decliners": 7,
+      "leader": "RAILTEL",
+      "subthemes": [
+        {
+          "name": "Rail EPC Signalling & Finance",
+          "count": 7,
+          "r1d": -0.03,
+          "r1w": -0.09,
+          "r1m": -4.25,
+          "r3m": -8.51,
+          "r6m": -14.91,
+          "advancers": 4,
+          "decliners": 3,
+          "leader": "RAILTEL",
+          "stocks": [
+            {
+              "symbol": "RAILTEL",
+              "price": 245.69,
+              "volume": 977928,
+              "r1d": 2.38,
+              "r1w": 1.64,
+              "r1m": 1.92,
+              "r3m": -9.36,
+              "r6m": -19.07
+            },
+            {
+              "symbol": "IRCON",
+              "price": 107.8,
+              "volume": 1782510,
+              "r1d": 0.79,
+              "r1w": 0.32,
+              "r1m": -0.34,
+              "r3m": -9.6,
+              "r6m": -19.28
+            },
+            {
+              "symbol": "RVNL",
+              "price": 188.34,
+              "volume": 4866544,
+              "r1d": 0.26,
+              "r1w": 0.5,
+              "r1m": -2.59,
+              "r3m": -11.37,
+              "r6m": -17.48
+            },
+            {
+              "symbol": "HBLENGINE",
+              "price": 736.15,
+              "volume": 802152,
+              "r1d": 0.2,
+              "r1w": -0.16,
+              "r1m": -12.28,
+              "r3m": 5.81,
+              "r6m": -3.96
+            },
+            {
+              "symbol": "IRFC",
+              "price": 79.6,
+              "volume": 7741025,
+              "r1d": -0.44,
+              "r1w": -0.8,
+              "r1m": -1.03,
+              "r3m": -4.56,
+              "r6m": -15.95
+            },
+            {
+              "symbol": "RITES",
+              "price": 181.93,
+              "volume": 605718,
+              "r1d": -0.56,
+              "r1w": -1.81,
+              "r1m": -6.57,
+              "r3m": -15.7,
+              "r6m": -10.67
+            },
+            {
+              "symbol": "KERNEX",
+              "price": 1547.8,
+              "volume": 76278,
+              "r1d": -2.86,
+              "r1w": -0.35,
+              "r1m": -8.87,
+              "r3m": -14.82,
+              "r6m": -17.98
+            }
+          ]
+        },
+        {
+          "name": "Rolling Stock & Wagons",
+          "count": 5,
+          "r1d": -0.62,
+          "r1w": -1.71,
+          "r1m": 9.36,
+          "r3m": -3.1,
+          "r6m": 0.07,
+          "advancers": 1,
+          "decliners": 4,
+          "leader": "TIMKEN",
+          "stocks": [
+            {
+              "symbol": "TIMKEN",
+              "price": 2983.5,
+              "volume": 24332,
+              "r1d": 0.47,
+              "r1w": -3.12,
+              "r1m": -2.43,
+              "r3m": -4.54,
+              "r6m": -16.54
+            },
+            {
+              "symbol": "JWL",
+              "price": 207.14,
+              "volume": 1515581,
+              "r1d": -0.33,
+              "r1w": 0.57,
+              "r1m": 4.65,
+              "r3m": -14.84,
+              "r6m": -24.85
+            },
+            {
+              "symbol": "TITAGARH",
+              "price": 716.6,
+              "volume": 428834,
+              "r1d": -0.93,
+              "r1w": -5.6,
+              "r1m": 5.72,
+              "r3m": -17.81,
+              "r6m": -14.5
+            },
+            {
+              "symbol": "BEML",
+              "price": 2443.9,
+              "volume": 841450,
+              "r1d": -0.96,
+              "r1w": 2.65,
+              "r1m": 25.12,
+              "r3m": 18.76,
+              "r6m": 40.34
+            },
+            {
+              "symbol": "TEXRAIL",
+              "price": 119.4,
+              "volume": 1252603,
+              "r1d": -1.33,
+              "r1w": -3.03,
+              "r1m": 13.76,
+              "r3m": 2.94,
+              "r6m": 15.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Insurance",
+      "subtheme_count": 2,
+      "stock_count": 8,
+      "r1d": -0.31,
+      "r1w": 0.75,
+      "r1m": 1.2,
+      "r3m": -2.27,
+      "r6m": -1.07,
+      "advancers": 3,
+      "decliners": 5,
+      "leader": "GODIGIT",
+      "subthemes": [
+        {
+          "name": "Life Insurance",
+          "count": 3,
+          "r1d": -0.27,
+          "r1w": -0.55,
+          "r1m": 2.79,
+          "r3m": 2.35,
+          "r6m": 3.08,
+          "advancers": 1,
+          "decliners": 2,
+          "leader": "LICI",
+          "stocks": [
+            {
+              "symbol": "LICI",
+              "price": 411.5,
+              "volume": 5911996,
+              "r1d": 0.37,
+              "r1w": 1.17,
+              "r1m": 4.44,
+              "r3m": -0.93,
+              "r6m": 4.05
+            },
+            {
+              "symbol": "SBILIFE",
+              "price": 1817.4,
+              "volume": 1358873,
+              "r1d": -0.2,
+              "r1w": -1.36,
+              "r1m": 1.87,
+              "r3m": 2.39,
+              "r6m": 3.0
+            },
+            {
+              "symbol": "HDFCLIFE",
+              "price": 576.95,
+              "volume": 3554716,
+              "r1d": -0.99,
+              "r1w": -1.45,
+              "r1m": 2.06,
+              "r3m": 5.59,
+              "r6m": 2.2
+            }
+          ]
+        },
+        {
+          "name": "General & Health Insurance",
+          "count": 5,
+          "r1d": -0.32,
+          "r1w": 1.53,
+          "r1m": 0.25,
+          "r3m": -5.04,
+          "r6m": -3.56,
+          "advancers": 2,
+          "decliners": 3,
+          "leader": "GODIGIT",
+          "stocks": [
+            {
+              "symbol": "GODIGIT",
+              "price": 243.05,
+              "volume": 548612,
+              "r1d": 1.91,
+              "r1w": 0.41,
+              "r1m": -2.43,
+              "r3m": -5.9,
+              "r6m": -20.01
+            },
+            {
+              "symbol": "GICRE",
+              "price": 335.75,
+              "volume": 353107,
+              "r1d": 0.57,
+              "r1w": -0.75,
+              "r1m": -1.91,
+              "r3m": -6.33,
+              "r6m": -12.78
+            },
+            {
+              "symbol": "STARHEALTH",
+              "price": 623.7,
+              "volume": 752442,
+              "r1d": -1.05,
+              "r1w": 8.18,
+              "r1m": 10.44,
+              "r3m": 11.9,
+              "r6m": 20.23
+            },
+            {
+              "symbol": "NIACL",
+              "price": 146.55,
+              "volume": 353075,
+              "r1d": -1.31,
+              "r1w": 0.27,
+              "r1m": -6.85,
+              "r3m": -36.26,
+              "r6m": -2.0
+            },
+            {
+              "symbol": "ICICIGI",
+              "price": 1681.9,
+              "volume": 340002,
+              "r1d": -1.74,
+              "r1w": -0.46,
+              "r1m": 2.0,
+              "r3m": 11.38,
+              "r6m": -3.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chemicals & Agrochemicals",
+      "subtheme_count": 2,
+      "stock_count": 23,
+      "r1d": -0.36,
+      "r1w": 1.67,
+      "r1m": 5.76,
+      "r3m": -5.97,
+      "r6m": -0.7,
+      "advancers": 8,
+      "decliners": 15,
+      "leader": "FLUOROCHEM",
+      "subthemes": [
+        {
+          "name": "Specialty & Fluorochemicals",
+          "count": 12,
+          "r1d": 0.01,
+          "r1w": 3.64,
+          "r1m": 8.25,
+          "r3m": -0.95,
+          "r6m": 12.42,
+          "advancers": 6,
+          "decliners": 6,
+          "leader": "FLUOROCHEM",
+          "stocks": [
+            {
+              "symbol": "FLUOROCHEM",
+              "price": 5579.6,
+              "volume": 332797,
+              "r1d": 3.11,
+              "r1w": 14.52,
+              "r1m": 19.59,
+              "r3m": 22.52,
+              "r6m": 59.75
+            },
+            {
+              "symbol": "FINEORG",
+              "price": 6589.5,
+              "volume": 52584,
+              "r1d": 1.81,
+              "r1w": 14.83,
+              "r1m": 29.83,
+              "r3m": 27.9,
+              "r6m": 40.41
+            },
+            {
+              "symbol": "NAVINFLUOR",
+              "price": 11508.0,
+              "volume": 368057,
+              "r1d": 0.86,
+              "r1w": 5.48,
+              "r1m": 27.72,
+              "r3m": 34.48,
+              "r6m": 67.67
+            },
+            {
+              "symbol": "DEEPAKNTR",
+              "price": 1635.6,
+              "volume": 169959,
+              "r1d": 0.49,
+              "r1w": 4.7,
+              "r1m": 6.65,
+              "r3m": -4.48,
+              "r6m": -1.75
+            },
+            {
+              "symbol": "AARTIIND",
+              "price": 455.15,
+              "volume": 638973,
+              "r1d": 0.17,
+              "r1w": 2.1,
+              "r1m": 2.5,
+              "r3m": -7.5,
+              "r6m": 5.22
+            },
+            {
+              "symbol": "CLEAN",
+              "price": 679.4,
+              "volume": 92917,
+              "r1d": 0.16,
+              "r1w": 1.68,
+              "r1m": 1.56,
+              "r3m": -18.75,
+              "r6m": -11.63
+            },
+            {
+              "symbol": "BALAMINES",
+              "price": 1872.1,
+              "volume": 48390,
+              "r1d": -0.72,
+              "r1w": -2.78,
+              "r1m": 6.28,
+              "r3m": -25.86,
+              "r6m": -10.46
+            },
+            {
+              "symbol": "PIDILITIND",
+              "price": 1560.0,
+              "volume": 762419,
+              "r1d": -0.73,
+              "r1w": -1.98,
+              "r1m": -1.2,
+              "r3m": -4.27,
+              "r6m": 6.86
+            },
+            {
+              "symbol": "GALAXYSURF",
+              "price": 2294.9,
+              "volume": 29315,
+              "r1d": -0.85,
+              "r1w": 5.28,
+              "r1m": 5.31,
+              "r3m": 6.0,
+              "r6m": 32.35
+            },
+            {
+              "symbol": "SRF",
+              "price": 2697.3,
+              "volume": 217264,
+              "r1d": -0.92,
+              "r1w": 3.27,
+              "r1m": 9.63,
+              "r3m": 5.9,
+              "r6m": 0.86
+            },
+            {
+              "symbol": "ALKYLAMINE",
+              "price": 1496.6,
+              "volume": 26155,
+              "r1d": -1.57,
+              "r1w": -2.53,
+              "r1m": -4.84,
+              "r3m": -25.94,
+              "r6m": -16.33
+            },
+            {
+              "symbol": "ATUL",
+              "price": 5020.5,
+              "volume": 128570,
+              "r1d": -1.66,
+              "r1w": -0.84,
+              "r1m": -4.05,
+              "r3m": -21.38,
+              "r6m": -23.85
+            }
+          ]
+        },
+        {
+          "name": "Agrochemicals & Fertilizers",
+          "count": 11,
+          "r1d": -0.76,
+          "r1w": -0.49,
+          "r1m": 3.05,
+          "r3m": -11.45,
+          "r6m": -15.02,
+          "advancers": 2,
+          "decliners": 9,
+          "leader": "CHAMBLFERT",
+          "stocks": [
+            {
+              "symbol": "CHAMBLFERT",
+              "price": 359.0,
+              "volume": 780568,
+              "r1d": 2.76,
+              "r1w": 0.96,
+              "r1m": -6.68,
+              "r3m": -14.33,
+              "r6m": -19.99
+            },
+            {
+              "symbol": "BAYERCROP",
+              "price": 3354.6,
+              "volume": 30243,
+              "r1d": 0.61,
+              "r1w": -0.97,
+              "r1m": 1.15,
+              "r3m": -15.92,
+              "r6m": -21.71
+            },
+            {
+              "symbol": "RCF",
+              "price": 101.19,
+              "volume": 454844,
+              "r1d": -0.33,
+              "r1w": -1.48,
+              "r1m": 0.07,
+              "r3m": -11.95,
+              "r6m": -17.77
+            },
+            {
+              "symbol": "RALLIS",
+              "price": 179.43,
+              "volume": 428650,
+              "r1d": -0.65,
+              "r1w": -3.6,
+              "r1m": -5.29,
+              "r3m": -14.07,
+              "r6m": -20.84
+            },
+            {
+              "symbol": "DHANUKA",
+              "price": 912.0,
+              "volume": 41375,
+              "r1d": -0.69,
+              "r1w": 0.7,
+              "r1m": 0.26,
+              "r3m": -9.76,
+              "r6m": -15.33
+            },
+            {
+              "symbol": "COROMANDEL",
+              "price": 1985.6,
+              "volume": 115497,
+              "r1d": -0.72,
+              "r1w": 2.56,
+              "r1m": 8.86,
+              "r3m": 2.41,
+              "r6m": 13.39
+            },
+            {
+              "symbol": "SUMICHEM",
+              "price": 352.5,
+              "volume": 233001,
+              "r1d": -1.04,
+              "r1w": 1.61,
+              "r1m": 7.16,
+              "r3m": -28.56,
+              "r6m": -23.39
+            },
+            {
+              "symbol": "FACT",
+              "price": 781.45,
+              "volume": 31698,
+              "r1d": -1.06,
+              "r1w": -0.03,
+              "r1m": 4.16,
+              "r3m": -2.49,
+              "r6m": -9.8
+            },
+            {
+              "symbol": "DEEPAKFERT",
+              "price": 1482.5,
+              "volume": 189046,
+              "r1d": -1.8,
+              "r1w": -2.79,
+              "r1m": 28.32,
+              "r3m": 8.84,
+              "r6m": 2.13
+            },
+            {
+              "symbol": "UPL",
+              "price": 551.8,
+              "volume": 5784757,
+              "r1d": -2.34,
+              "r1w": -1.31,
+              "r1m": 3.16,
+              "r3m": -5.21,
+              "r6m": -11.7
+            },
+            {
+              "symbol": "PIIND",
+              "price": 1603.2,
+              "volume": 1964108,
+              "r1d": -3.07,
+              "r1w": -1.07,
+              "r1m": -7.6,
+              "r3m": -34.96,
+              "r6m": -40.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Media Gaming & Entertainment",
+      "subtheme_count": 2,
+      "stock_count": 9,
+      "r1d": -0.37,
+      "r1w": 0.49,
+      "r1m": -0.22,
+      "r3m": 8.79,
+      "r6m": 11.74,
+      "advancers": 4,
+      "decliners": 5,
+      "leader": "PVRINOX",
+      "subthemes": [
+        {
+          "name": "Broadcasters Multiplexes & Music",
+          "count": 5,
+          "r1d": 0.45,
+          "r1w": -0.23,
+          "r1m": 1.76,
+          "r3m": 10.78,
+          "r6m": 13.62,
+          "advancers": 4,
+          "decliners": 1,
+          "leader": "PVRINOX",
+          "stocks": [
+            {
+              "symbol": "PVRINOX",
+              "price": 1699.3,
+              "volume": 475015,
+              "r1d": 1.76,
+              "r1w": 1.76,
+              "r1m": 8.54,
+              "r3m": 38.47,
+              "r6m": 75.84
+            },
+            {
+              "symbol": "SUNTV",
+              "price": 641.85,
+              "volume": 306746,
+              "r1d": 1.04,
+              "r1w": -2.01,
+              "r1m": 7.79,
+              "r3m": 36.3,
+              "r6m": 26.47
+            },
+            {
+              "symbol": "ZEEL",
+              "price": 69.0,
+              "volume": 3592657,
+              "r1d": 0.36,
+              "r1w": 3.09,
+              "r1m": 7.86,
+              "r3m": -24.68,
+              "r6m": -37.89
+            },
+            {
+              "symbol": "NETWORK18",
+              "price": 24.37,
+              "volume": 1421122,
+              "r1d": 0.29,
+              "r1w": -0.2,
+              "r1m": -9.17,
+              "r3m": -14.13,
+              "r6m": -23.53
+            },
+            {
+              "symbol": "SAREGAMA",
+              "price": 581.25,
+              "volume": 265666,
+              "r1d": -1.21,
+              "r1w": -3.77,
+              "r1m": -6.2,
+              "r3m": 17.96,
+              "r6m": 27.22
+            }
+          ]
+        },
+        {
+          "name": "Gaming & Digital Media",
+          "count": 4,
+          "r1d": -1.39,
+          "r1w": 1.39,
+          "r1m": -2.7,
+          "r3m": 6.29,
+          "r6m": 9.38,
+          "advancers": 0,
+          "decliners": 4,
+          "leader": "DBCORP",
+          "stocks": [
+            {
+              "symbol": "DBCORP",
+              "price": 140.79,
+              "volume": 86072,
+              "r1d": -0.05,
+              "r1w": -2.16,
+              "r1m": -9.1,
+              "r3m": -28.04,
+              "r6m": -30.24
+            },
+            {
+              "symbol": "JAGRAN",
+              "price": 65.53,
+              "volume": 444632,
+              "r1d": -0.55,
+              "r1w": 4.16,
+              "r1m": -0.53,
+              "r3m": 7.46,
+              "r6m": 3.38
+            },
+            {
+              "symbol": "NAZARA",
+              "price": 381.6,
+              "volume": 1331631,
+              "r1d": -1.06,
+              "r1w": -1.67,
+              "r1m": -7.4,
+              "r3m": 3.51,
+              "r6m": 42.36
+            },
+            {
+              "symbol": "DELTACORP",
+              "price": 79.83,
+              "volume": 4795744,
+              "r1d": -3.89,
+              "r1w": 5.21,
+              "r1m": 6.24,
+              "r3m": 42.25,
+              "r6m": 22.01
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Power Grid & Smart Meters",
+      "subtheme_count": 4,
+      "stock_count": 28,
+      "r1d": -0.56,
+      "r1w": -0.9,
+      "r1m": -1.48,
+      "r3m": -9.74,
+      "r6m": -11.03,
+      "advancers": 10,
+      "decliners": 18,
+      "leader": "SCHNEIDER",
+      "subthemes": [
+        {
+          "name": "Smart Meters & Power Exchanges",
+          "count": 4,
+          "r1d": -0.05,
+          "r1w": -1.46,
+          "r1m": -6.73,
+          "r3m": -17.37,
+          "r6m": -21.6,
+          "advancers": 2,
+          "decliners": 2,
+          "leader": "IEX",
+          "stocks": [
+            {
+              "symbol": "IEX",
+              "price": 110.69,
+              "volume": 2117606,
+              "r1d": 1.95,
+              "r1w": 0.58,
+              "r1m": 1.09,
+              "r3m": -6.91,
+              "r6m": -6.95
+            },
+            {
+              "symbol": "HPL",
+              "price": 240.34,
+              "volume": 47552,
+              "r1d": 0.12,
+              "r1w": -0.21,
+              "r1m": -9.63,
+              "r3m": -20.98,
+              "r6m": -30.12
+            },
+            {
+              "symbol": "PTC",
+              "price": 135.69,
+              "volume": 474800,
+              "r1d": -0.29,
+              "r1w": -0.92,
+              "r1m": -2.7,
+              "r3m": -13.18,
+              "r6m": -29.72
+            },
+            {
+              "symbol": "GENUSPOWER",
+              "price": 241.85,
+              "volume": 1280698,
+              "r1d": -1.97,
+              "r1w": -5.31,
+              "r1m": -15.66,
+              "r3m": -28.4,
+              "r6m": -19.6
+            }
+          ]
+        },
+        {
+          "name": "Transformers & HV T&D",
+          "count": 8,
+          "r1d": -0.28,
+          "r1w": -1.04,
+          "r1m": 4.75,
+          "r3m": -4.21,
+          "r6m": -0.62,
+          "advancers": 3,
+          "decliners": 5,
+          "leader": "SCHNEIDER",
+          "stocks": [
+            {
+              "symbol": "SCHNEIDER",
+              "price": 1171.4,
+              "volume": 310924,
+              "r1d": 3.14,
+              "r1w": 5.22,
+              "r1m": 10.16,
+              "r3m": -4.95,
+              "r6m": 2.49
+            },
+            {
+              "symbol": "GVT&D",
+              "price": 4339.0,
+              "volume": 850406,
+              "r1d": 1.5,
+              "r1w": -0.02,
+              "r1m": 7.99,
+              "r3m": 0.76,
+              "r6m": -8.54
+            },
+            {
+              "symbol": "VOLTAMP",
+              "price": 9593.5,
+              "volume": 7619,
+              "r1d": 1.4,
+              "r1w": -0.13,
+              "r1m": -1.41,
+              "r3m": -15.98,
+              "r6m": -0.21
+            },
+            {
+              "symbol": "SIEMENS",
+              "price": 3680.0,
+              "volume": 125817,
+              "r1d": -0.44,
+              "r1w": -1.85,
+              "r1m": 3.37,
+              "r3m": -7.47,
+              "r6m": 1.55
+            },
+            {
+              "symbol": "TARIL",
+              "price": 294.45,
+              "volume": 946878,
+              "r1d": -0.99,
+              "r1w": -1.83,
+              "r1m": -3.95,
+              "r3m": -2.16,
+              "r6m": -4.89
+            },
+            {
+              "symbol": "BHEL",
+              "price": 428.75,
+              "volume": 5963153,
+              "r1d": -1.84,
+              "r1w": -3.98,
+              "r1m": 2.38,
+              "r3m": -0.55,
+              "r6m": 10.99
+            },
+            {
+              "symbol": "POWERINDIA",
+              "price": 31100.0,
+              "volume": 86760,
+              "r1d": -2.14,
+              "r1w": -3.63,
+              "r1m": 11.87,
+              "r3m": -1.74,
+              "r6m": -11.17
+            },
+            {
+              "symbol": "ABB",
+              "price": 7291.0,
+              "volume": 224811,
+              "r1d": -2.91,
+              "r1w": -2.13,
+              "r1m": 7.63,
+              "r3m": -1.61,
+              "r6m": 4.79
+            }
+          ]
+        },
+        {
+          "name": "Cables & Conductors",
+          "count": 5,
+          "r1d": -0.8,
+          "r1w": 1.31,
+          "r1m": 0.78,
+          "r3m": -14.14,
+          "r6m": -5.84,
+          "advancers": 2,
+          "decliners": 3,
+          "leader": "FINCABLES",
+          "stocks": [
+            {
+              "symbol": "FINCABLES",
+              "price": 1198.4,
+              "volume": 1814990,
+              "r1d": 1.61,
+              "r1w": -1.93,
+              "r1m": 9.84,
+              "r3m": -1.79,
+              "r6m": 17.54
+            },
+            {
+              "symbol": "APARINDS",
+              "price": 15817.0,
+              "volume": 171522,
+              "r1d": 1.0,
+              "r1w": 5.38,
+              "r1m": 12.13,
+              "r3m": -9.21,
+              "r6m": 19.14
+            },
+            {
+              "symbol": "POLYCAB",
+              "price": 7539.5,
+              "volume": 273733,
+              "r1d": -1.42,
+              "r1w": -0.07,
+              "r1m": -4.21,
+              "r3m": -9.16,
+              "r6m": -20.6
+            },
+            {
+              "symbol": "KEI",
+              "price": 3827.1,
+              "volume": 335353,
+              "r1d": -1.74,
+              "r1w": 1.7,
+              "r1m": -4.03,
+              "r3m": -21.09,
+              "r6m": -25.66
+            },
+            {
+              "symbol": "RRKABEL",
+              "price": 1731.8,
+              "volume": 487477,
+              "r1d": -3.44,
+              "r1w": 1.48,
+              "r1m": -9.84,
+              "r3m": -29.43,
+              "r6m": -19.62
+            }
+          ]
+        },
+        {
+          "name": "Power Generation & Utilities",
+          "count": 11,
+          "r1d": -0.83,
+          "r1w": -1.6,
+          "r1m": -5.15,
+          "r3m": -9.0,
+          "r6m": -17.11,
+          "advancers": 3,
+          "decliners": 8,
+          "leader": "POWERGRID",
+          "stocks": [
+            {
+              "symbol": "POWERGRID",
+              "price": 269.0,
+              "volume": 11823351,
+              "r1d": 2.44,
+              "r1w": 1.13,
+              "r1m": 3.5,
+              "r3m": 1.13,
+              "r6m": -7.34
+            },
+            {
+              "symbol": "SJVN",
+              "price": 54.08,
+              "volume": 1759979,
+              "r1d": 0.48,
+              "r1w": -0.24,
+              "r1m": -5.37,
+              "r3m": -17.09,
+              "r6m": -25.19
+            },
+            {
+              "symbol": "NLCINDIA",
+              "price": 230.27,
+              "volume": 1526748,
+              "r1d": 0.37,
+              "r1w": -0.2,
+              "r1m": -3.09,
+              "r3m": -15.67,
+              "r6m": -31.42
+            },
+            {
+              "symbol": "ADANIPOWER",
+              "price": 185.7,
+              "volume": 132790049,
+              "r1d": -0.66,
+              "r1w": -6.43,
+              "r1m": -9.1,
+              "r3m": -10.38,
+              "r6m": -17.78
+            },
+            {
+              "symbol": "CESC",
+              "price": 124.13,
+              "volume": 1461936,
+              "r1d": -0.8,
+              "r1w": -1.16,
+              "r1m": -1.68,
+              "r3m": -15.27,
+              "r6m": -28.86
+            },
+            {
+              "symbol": "TATAPOWER",
+              "price": 324.75,
+              "volume": 5738564,
+              "r1d": -0.9,
+              "r1w": -0.57,
+              "r1m": -7.87,
+              "r3m": -11.75,
+              "r6m": -19.66
+            },
+            {
+              "symbol": "JSWENERGY",
+              "price": 485.35,
+              "volume": 1209707,
+              "r1d": -1.2,
+              "r1w": -2.44,
+              "r1m": -7.54,
+              "r3m": -10.1,
+              "r6m": -14.99
+            },
+            {
+              "symbol": "NTPC",
+              "price": 317.8,
+              "volume": 11260877,
+              "r1d": -1.46,
+              "r1w": -2.22,
+              "r1m": -1.75,
+              "r3m": -4.42,
+              "r6m": -12.31
+            },
+            {
+              "symbol": "NHPC",
+              "price": 78.28,
+              "volume": 6201394,
+              "r1d": -1.66,
+              "r1w": 0.17,
+              "r1m": -4.63,
+              "r3m": 2.66,
+              "r6m": 6.49
+            },
+            {
+              "symbol": "TORNTPOWER",
+              "price": 1174.6,
+              "volume": 123307,
+              "r1d": -1.67,
+              "r1w": -0.56,
+              "r1m": -7.59,
+              "r3m": -9.58,
+              "r6m": -19.24
+            },
+            {
+              "symbol": "ADANIENSOL",
+              "price": 1290.0,
+              "volume": 5875272,
+              "r1d": -4.03,
+              "r1w": -5.1,
+              "r1m": -11.49,
+              "r3m": -8.48,
+              "r6m": -17.86
             }
           ]
         }
@@ -115,29 +5695,113 @@
     },
     {
       "name": "Renewables & Clean Energy",
-      "subtheme_count": 2,
-      "stock_count": 4,
-      "r1d": -0.99,
-      "r1w": 1.37,
-      "r1m": 0.24,
-      "r3m": -12.2,
-      "r6m": -23.65,
-      "advancers": 1,
-      "decliners": 3,
-      "leader": "SHAKTIPUMP",
+      "subtheme_count": 3,
+      "stock_count": 14,
+      "r1d": -0.58,
+      "r1w": 0.23,
+      "r1m": -1.92,
+      "r3m": -15.27,
+      "r6m": -21.37,
+      "advancers": 4,
+      "decliners": 10,
+      "leader": "INOXGREEN",
       "subthemes": [
         {
-          "name": "Solar Pumps & EPC",
-          "count": 2,
-          "r1d": -0.2,
-          "r1w": 1.31,
-          "r1m": 4.8,
-          "r3m": -11.18,
-          "r6m": -25.15,
+          "name": "Wind Energy & Green Hydrogen",
+          "count": 5,
+          "r1d": -0.01,
+          "r1w": -1.32,
+          "r1m": -6.08,
+          "r3m": -24.96,
+          "r6m": -26.83,
           "advancers": 1,
-          "decliners": 1,
-          "leader": "SHAKTIPUMP",
+          "decliners": 4,
+          "leader": "INOXGREEN",
           "stocks": [
+            {
+              "symbol": "INOXGREEN",
+              "price": 117.46,
+              "volume": 1872016,
+              "r1d": 3.23,
+              "r1w": 7.01,
+              "r1m": -2.81,
+              "r3m": -32.92,
+              "r6m": -31.28
+            },
+            {
+              "symbol": "INOXWIND",
+              "price": 51.31,
+              "volume": 12861633,
+              "r1d": -0.06,
+              "r1w": -3.73,
+              "r1m": -20.82,
+              "r3m": -31.03,
+              "r6m": -39.29
+            },
+            {
+              "symbol": "SANGHVIMOV",
+              "price": 385.0,
+              "volume": 73529,
+              "r1d": -1.02,
+              "r1w": -5.97,
+              "r1m": 3.12,
+              "r3m": -12.34,
+              "r6m": 2.38
+            },
+            {
+              "symbol": "SUZLON",
+              "price": 34.52,
+              "volume": 43580831,
+              "r1d": -1.03,
+              "r1w": -3.12,
+              "r1m": -11.03,
+              "r3m": -23.88,
+              "r6m": -36.58
+            },
+            {
+              "symbol": "PRAJIND",
+              "price": 252.91,
+              "volume": 723343,
+              "r1d": -1.17,
+              "r1w": -0.77,
+              "r1m": 1.12,
+              "r3m": -24.63,
+              "r6m": -29.37
+            }
+          ]
+        },
+        {
+          "name": "Solar Pumps & EPC",
+          "count": 5,
+          "r1d": -0.14,
+          "r1w": -1.01,
+          "r1m": 1.32,
+          "r3m": -9.05,
+          "r6m": -14.26,
+          "advancers": 3,
+          "decliners": 2,
+          "leader": "ACMESOLAR",
+          "stocks": [
+            {
+              "symbol": "ACMESOLAR",
+              "price": 407.0,
+              "volume": 688733,
+              "r1d": 1.12,
+              "r1w": -1.33,
+              "r1m": 3.05,
+              "r3m": -2.63,
+              "r6m": 15.54
+            },
+            {
+              "symbol": "SWSOLAR",
+              "price": 165.03,
+              "volume": 592741,
+              "r1d": 0.59,
+              "r1w": -3.56,
+              "r1m": 10.66,
+              "r3m": -11.38,
+              "r6m": -16.09
+            },
             {
               "symbol": "SHAKTIPUMP",
               "price": 367.25,
@@ -157,19 +5821,29 @@
               "r1m": 4.28,
               "r3m": 0.0,
               "r6m": -21.23
+            },
+            {
+              "symbol": "ADANIGREEN",
+              "price": 1186.0,
+              "volume": 3061472,
+              "r1d": -2.02,
+              "r1w": -2.79,
+              "r1m": -16.72,
+              "r3m": -8.86,
+              "r6m": -20.43
             }
           ]
         },
         {
           "name": "Solar Modules Cells & Glass",
-          "count": 2,
-          "r1d": -1.79,
-          "r1w": 1.43,
-          "r1m": -4.33,
-          "r3m": -13.22,
-          "r6m": -22.14,
+          "count": 4,
+          "r1d": -1.82,
+          "r1w": 3.71,
+          "r1m": -0.76,
+          "r3m": -10.94,
+          "r6m": -23.43,
           "advancers": 0,
-          "decliners": 2,
+          "decliners": 4,
           "leader": "PREMIERENE",
           "stocks": [
             {
@@ -181,6 +5855,26 @@
               "r1m": -6.29,
               "r3m": -16.77,
               "r6m": -23.52
+            },
+            {
+              "symbol": "WEBELSOLAR",
+              "price": 76.04,
+              "volume": 5225002,
+              "r1d": -1.22,
+              "r1w": 12.97,
+              "r1m": 5.77,
+              "r3m": 2.03,
+              "r6m": -27.79
+            },
+            {
+              "symbol": "BORORENEW",
+              "price": 402.65,
+              "volume": 315076,
+              "r1d": -2.51,
+              "r1w": -1.0,
+              "r1m": -0.14,
+              "r3m": -19.33,
+              "r6m": -21.63
             },
             {
               "symbol": "WAAREEENER",
@@ -197,186 +5891,772 @@
       ]
     },
     {
-      "name": "India Defence & SpaceTech",
-      "subtheme_count": 3,
-      "stock_count": 8,
-      "r1d": -1.36,
-      "r1w": 1.54,
-      "r1m": 5.97,
-      "r3m": -6.56,
-      "r6m": -1.69,
+      "name": "Water Recycling & ESG",
+      "subtheme_count": 2,
+      "stock_count": 7,
+      "r1d": -0.75,
+      "r1w": 0.42,
+      "r1m": -4.39,
+      "r3m": -15.71,
+      "r6m": -8.63,
       "advancers": 2,
-      "decliners": 6,
-      "leader": "BEL",
+      "decliners": 5,
+      "leader": "TINNARUBR",
       "subthemes": [
         {
-          "name": "Naval Shipbuilding",
-          "count": 2,
-          "r1d": 0.12,
-          "r1w": 1.63,
-          "r1m": -0.13,
-          "r3m": -22.44,
-          "r6m": -18.52,
-          "advancers": 1,
+          "name": "Recycling & Waste Management",
+          "count": 3,
+          "r1d": 0.14,
+          "r1w": -0.08,
+          "r1m": -0.11,
+          "r3m": -15.15,
+          "r6m": -21.35,
+          "advancers": 2,
           "decliners": 1,
-          "leader": "COCHINSHIP",
+          "leader": "TINNARUBR",
           "stocks": [
             {
-              "symbol": "COCHINSHIP",
-              "price": 1148.9,
-              "volume": 2015472,
-              "r1d": 0.52,
-              "r1w": 1.4,
-              "r1m": -5.83,
-              "r3m": -23.36,
-              "r6m": -18.35
+              "symbol": "TINNARUBR",
+              "price": 936.95,
+              "volume": 34961,
+              "r1d": 0.61,
+              "r1w": 5.42,
+              "r1m": 10.07,
+              "r3m": -8.87,
+              "r6m": 10.88
             },
             {
-              "symbol": "MAZDOCK",
-              "price": 1942.5,
-              "volume": 1405915,
-              "r1d": -0.28,
-              "r1w": 1.86,
-              "r1m": 5.57,
-              "r3m": -21.52,
-              "r6m": -18.69
+              "symbol": "GRAVITA",
+              "price": 1489.0,
+              "volume": 103897,
+              "r1d": 0.11,
+              "r1w": -0.38,
+              "r1m": -0.33,
+              "r3m": -10.39,
+              "r6m": -3.59
+            },
+            {
+              "symbol": "POCL",
+              "price": 352.6,
+              "volume": 430615,
+              "r1d": -0.31,
+              "r1w": -5.27,
+              "r1m": -10.07,
+              "r3m": -26.2,
+              "r6m": -71.33
             }
           ]
         },
         {
-          "name": "Aerospace & Defence Electronics",
+          "name": "Water Treatment & Desalination",
           "count": 4,
-          "r1d": -1.72,
-          "r1w": 1.06,
-          "r1m": 7.73,
-          "r3m": 0.42,
-          "r6m": 3.05,
-          "advancers": 1,
-          "decliners": 3,
-          "leader": "BEL",
-          "stocks": [
-            {
-              "symbol": "BEL",
-              "price": 411.7,
-              "volume": 10907194,
-              "r1d": 0.6,
-              "r1w": -1.39,
-              "r1m": 3.96,
-              "r3m": 1.57,
-              "r6m": -0.3
-            },
-            {
-              "symbol": "HAL",
-              "price": 5438.0,
-              "volume": 563752,
-              "r1d": -1.22,
-              "r1w": -0.4,
-              "r1m": 9.2,
-              "r3m": 11.99,
-              "r6m": 28.32
-            },
-            {
-              "symbol": "ASTRAZEN",
-              "price": 6081.0,
-              "volume": 40078,
-              "r1d": -2.05,
-              "r1w": 0.53,
-              "r1m": -4.59,
-              "r3m": -12.43,
-              "r6m": -27.12
-            },
-            {
-              "symbol": "DATAPATTNS",
-              "price": 4609.9,
-              "volume": 2201679,
-              "r1d": -4.2,
-              "r1w": 5.49,
-              "r1m": 22.35,
-              "r3m": 0.54,
-              "r6m": 11.32
-            }
-          ]
-        },
-        {
-          "name": "Missiles & Ammunition",
-          "count": 2,
-          "r1d": -2.12,
-          "r1w": 2.44,
-          "r1m": 8.54,
-          "r3m": -4.63,
-          "r6m": 5.64,
+          "r1d": -1.41,
+          "r1w": 0.79,
+          "r1m": -7.6,
+          "r3m": -16.13,
+          "r6m": 0.9,
           "advancers": 0,
-          "decliners": 2,
-          "leader": "SOLARINDS",
+          "decliners": 4,
+          "leader": "WABAG",
           "stocks": [
             {
-              "symbol": "SOLARINDS",
-              "price": 20200.0,
-              "volume": 108957,
-              "r1d": -0.25,
-              "r1w": -0.49,
-              "r1m": 8.56,
-              "r3m": -5.81,
-              "r6m": 11.52
+              "symbol": "WABAG",
+              "price": 1859.6,
+              "volume": 153862,
+              "r1d": -0.49,
+              "r1w": 3.93,
+              "r1m": -6.47,
+              "r3m": -7.27,
+              "r6m": 20.42
             },
             {
-              "symbol": "BHARATFORG",
-              "price": 1888.5,
-              "volume": 2633854,
-              "r1d": -4.0,
-              "r1w": 5.36,
-              "r1m": 8.53,
-              "r3m": -3.45,
-              "r6m": -0.24
+              "symbol": "JASH",
+              "price": 530.9,
+              "volume": 71486,
+              "r1d": -1.12,
+              "r1w": 1.98,
+              "r1m": -1.83,
+              "r3m": 10.95,
+              "r6m": 22.52
+            },
+            {
+              "symbol": "VPRPL",
+              "price": 24.87,
+              "volume": 115913,
+              "r1d": -1.97,
+              "r1w": 0.44,
+              "r1m": -7.37,
+              "r3m": -31.45,
+              "r6m": -15.29
+            },
+            {
+              "symbol": "IONEXCHANG",
+              "price": 258.85,
+              "volume": 263876,
+              "r1d": -2.06,
+              "r1w": -3.2,
+              "r1m": -14.74,
+              "r3m": -36.74,
+              "r6m": -24.05
             }
           ]
         }
       ]
     },
     {
-      "name": "Power Grid & Smart Meters",
-      "subtheme_count": 1,
-      "stock_count": 2,
-      "r1d": -1.68,
-      "r1w": -1.99,
-      "r1m": 5.5,
-      "r3m": -4.54,
-      "r6m": 3.17,
-      "advancers": 0,
-      "decliners": 2,
-      "leader": "SIEMENS",
+      "name": "Cement & Building Materials",
+      "subtheme_count": 2,
+      "stock_count": 17,
+      "r1d": -0.87,
+      "r1w": -2.71,
+      "r1m": -2.83,
+      "r3m": -8.08,
+      "r6m": -5.32,
+      "advancers": 3,
+      "decliners": 14,
+      "leader": "GRASIM",
       "subthemes": [
         {
-          "name": "Transformers & HV T&D",
-          "count": 2,
-          "r1d": -1.68,
-          "r1w": -1.99,
-          "r1m": 5.5,
-          "r3m": -4.54,
-          "r6m": 3.17,
-          "advancers": 0,
-          "decliners": 2,
-          "leader": "SIEMENS",
+          "name": "Cement Manufacturers",
+          "count": 11,
+          "r1d": -0.7,
+          "r1w": -3.01,
+          "r1m": -4.15,
+          "r3m": -6.69,
+          "r6m": -4.0,
+          "advancers": 3,
+          "decliners": 8,
+          "leader": "GRASIM",
           "stocks": [
             {
-              "symbol": "SIEMENS",
-              "price": 3680.0,
-              "volume": 125817,
-              "r1d": -0.44,
-              "r1w": -1.85,
-              "r1m": 3.37,
-              "r3m": -7.47,
-              "r6m": 1.55
+              "symbol": "GRASIM",
+              "price": 3139.2,
+              "volume": 568958,
+              "r1d": 0.64,
+              "r1w": 0.87,
+              "r1m": -2.72,
+              "r3m": -5.5,
+              "r6m": 2.92
             },
             {
-              "symbol": "ABB",
-              "price": 7291.0,
-              "volume": 224811,
-              "r1d": -2.91,
-              "r1w": -2.13,
-              "r1m": 7.63,
-              "r3m": -1.61,
-              "r6m": 4.79
+              "symbol": "NUVOCO",
+              "price": 353.3,
+              "volume": 112420,
+              "r1d": 0.51,
+              "r1w": -1.23,
+              "r1m": 3.0,
+              "r3m": 0.33,
+              "r6m": 13.69
+            },
+            {
+              "symbol": "BIRLACORPN",
+              "price": 822.35,
+              "volume": 36162,
+              "r1d": 0.25,
+              "r1w": 2.21,
+              "r1m": -0.41,
+              "r3m": -7.33,
+              "r6m": -14.14
+            },
+            {
+              "symbol": "DALBHARAT",
+              "price": 1419.0,
+              "volume": 251819,
+              "r1d": -0.55,
+              "r1w": -3.96,
+              "r1m": -3.49,
+              "r3m": -18.88,
+              "r6m": -14.72
+            },
+            {
+              "symbol": "ULTRACEMCO",
+              "price": 12235.0,
+              "volume": 220291,
+              "r1d": -0.59,
+              "r1w": -1.33,
+              "r1m": -1.73,
+              "r3m": 7.25,
+              "r6m": 13.34
+            },
+            {
+              "symbol": "SHREECEM",
+              "price": 23870.0,
+              "volume": 16013,
+              "r1d": -0.65,
+              "r1w": -4.67,
+              "r1m": -4.9,
+              "r3m": 0.06,
+              "r6m": 1.42
+            },
+            {
+              "symbol": "INDIACEM",
+              "price": 287.25,
+              "volume": 278988,
+              "r1d": -0.67,
+              "r1w": -9.17,
+              "r1m": -17.75,
+              "r3m": -20.76,
+              "r6m": -22.74
+            },
+            {
+              "symbol": "JKCEMENT",
+              "price": 5112.0,
+              "volume": 20809,
+              "r1d": -0.82,
+              "r1w": -6.18,
+              "r1m": -2.44,
+              "r3m": 0.56,
+              "r6m": 7.24
+            },
+            {
+              "symbol": "ACC",
+              "price": 1182.4,
+              "volume": 80447,
+              "r1d": -1.44,
+              "r1w": -2.8,
+              "r1m": -4.35,
+              "r3m": -7.9,
+              "r6m": -10.4
+            },
+            {
+              "symbol": "AMBUJACEM",
+              "price": 366.9,
+              "volume": 1985220,
+              "r1d": -1.74,
+              "r1w": -3.17,
+              "r1m": -6.07,
+              "r3m": -9.41,
+              "r6m": -11.65
+            },
+            {
+              "symbol": "RAMCOCEM",
+              "price": 778.55,
+              "volume": 83566,
+              "r1d": -2.6,
+              "r1w": -3.64,
+              "r1m": -4.75,
+              "r3m": -11.98,
+              "r6m": -8.94
+            }
+          ]
+        },
+        {
+          "name": "Tiles Sanitaryware & Plywood",
+          "count": 6,
+          "r1d": -1.19,
+          "r1w": -2.18,
+          "r1m": -0.41,
+          "r3m": -10.63,
+          "r6m": -7.75,
+          "advancers": 0,
+          "decliners": 6,
+          "leader": "CENTURYPLY",
+          "stocks": [
+            {
+              "symbol": "CENTURYPLY",
+              "price": 615.75,
+              "volume": 71098,
+              "r1d": -0.7,
+              "r1w": -2.15,
+              "r1m": -3.68,
+              "r3m": -17.73,
+              "r6m": -17.94
+            },
+            {
+              "symbol": "GREENPANEL",
+              "price": 156.1,
+              "volume": 105738,
+              "r1d": -0.71,
+              "r1w": 3.58,
+              "r1m": 9.64,
+              "r3m": -1.4,
+              "r6m": -20.01
+            },
+            {
+              "symbol": "CERA",
+              "price": 4938.5,
+              "volume": 5549,
+              "r1d": -1.22,
+              "r1w": -2.62,
+              "r1m": 2.91,
+              "r3m": -14.67,
+              "r6m": -9.77
+            },
+            {
+              "symbol": "SOMANYCERA",
+              "price": 516.35,
+              "volume": 127141,
+              "r1d": -1.36,
+              "r1w": -2.55,
+              "r1m": -5.43,
+              "r3m": -7.36,
+              "r6m": 4.19
+            },
+            {
+              "symbol": "KAJARIACER",
+              "price": 1166.7,
+              "volume": 161844,
+              "r1d": -1.49,
+              "r1w": -5.74,
+              "r1m": -1.19,
+              "r3m": -5.88,
+              "r6m": 8.55
+            },
+            {
+              "symbol": "GREENPLY",
+              "price": 253.75,
+              "volume": 83432,
+              "r1d": -1.65,
+              "r1w": -3.57,
+              "r1m": -4.71,
+              "r3m": -16.72,
+              "r6m": -11.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FMCG Staples & Beverages",
+      "subtheme_count": 3,
+      "stock_count": 25,
+      "r1d": -1.08,
+      "r1w": 0.42,
+      "r1m": 3.87,
+      "r3m": 1.64,
+      "r6m": 1.27,
+      "advancers": 3,
+      "decliners": 21,
+      "leader": "BRITANNIA",
+      "subthemes": [
+        {
+          "name": "Personal Care & Staples",
+          "count": 10,
+          "r1d": -0.92,
+          "r1w": -0.34,
+          "r1m": 4.48,
+          "r3m": 4.95,
+          "r6m": -1.61,
+          "advancers": 1,
+          "decliners": 8,
+          "leader": "JYOTHYLAB",
+          "stocks": [
+            {
+              "symbol": "JYOTHYLAB",
+              "price": 205.55,
+              "volume": 754380,
+              "r1d": 0.1,
+              "r1w": 4.33,
+              "r1m": 3.45,
+              "r3m": 1.99,
+              "r6m": 3.59
+            },
+            {
+              "symbol": "COLPAL",
+              "price": 1730.0,
+              "volume": 303393,
+              "r1d": 0.0,
+              "r1w": -1.7,
+              "r1m": 3.04,
+              "r3m": -5.42,
+              "r6m": -13.74
+            },
+            {
+              "symbol": "GODREJCP",
+              "price": 898.3,
+              "volume": 1584220,
+              "r1d": -0.04,
+              "r1w": -3.82,
+              "r1m": 5.56,
+              "r3m": 2.31,
+              "r6m": -9.9
+            },
+            {
+              "symbol": "ITC",
+              "price": 300.5,
+              "volume": 10331124,
+              "r1d": -0.43,
+              "r1w": -0.99,
+              "r1m": 6.13,
+              "r3m": 13.78,
+              "r6m": 7.53
+            },
+            {
+              "symbol": "GILLETTE",
+              "price": 7477.5,
+              "volume": 7966,
+              "r1d": -0.54,
+              "r1w": 2.24,
+              "r1m": 0.96,
+              "r3m": 2.26,
+              "r6m": -1.89
+            },
+            {
+              "symbol": "HINDUNILVR",
+              "price": 2233.6,
+              "volume": 2690533,
+              "r1d": -0.87,
+              "r1w": 3.87,
+              "r1m": 11.77,
+              "r3m": 13.19,
+              "r6m": 5.85
+            },
+            {
+              "symbol": "DABUR",
+              "price": 402.4,
+              "volume": 2548287,
+              "r1d": -1.35,
+              "r1w": -2.09,
+              "r1m": 5.8,
+              "r3m": 5.64,
+              "r6m": -4.13
+            },
+            {
+              "symbol": "MARICO",
+              "price": 928.0,
+              "volume": 1923842,
+              "r1d": -1.59,
+              "r1w": 0.32,
+              "r1m": 3.37,
+              "r3m": 13.84,
+              "r6m": 14.71
+            },
+            {
+              "symbol": "PGHH",
+              "price": 6941.0,
+              "volume": 14630,
+              "r1d": -1.67,
+              "r1w": -1.95,
+              "r1m": -0.59,
+              "r3m": -9.48,
+              "r6m": -24.02
+            },
+            {
+              "symbol": "EMAMILTD",
+              "price": 407.65,
+              "volume": 607850,
+              "r1d": -2.85,
+              "r1w": -3.66,
+              "r1m": 5.28,
+              "r3m": 11.36,
+              "r6m": 5.88
+            }
+          ]
+        },
+        {
+          "name": "Packaged Foods & Dairy",
+          "count": 10,
+          "r1d": -0.97,
+          "r1w": 0.66,
+          "r1m": 2.29,
+          "r3m": -0.85,
+          "r6m": -2.07,
+          "advancers": 2,
+          "decliners": 8,
+          "leader": "BRITANNIA",
+          "stocks": [
+            {
+              "symbol": "BRITANNIA",
+              "price": 4944.0,
+              "volume": 346703,
+              "r1d": 0.81,
+              "r1w": 1.52,
+              "r1m": 3.32,
+              "r3m": -3.09,
+              "r6m": -2.65
+            },
+            {
+              "symbol": "AWL",
+              "price": 163.76,
+              "volume": 963165,
+              "r1d": 0.17,
+              "r1w": -1.18,
+              "r1m": -1.94,
+              "r3m": -12.56,
+              "r6m": -11.82
+            },
+            {
+              "symbol": "BIKAJI",
+              "price": 499.85,
+              "volume": 153859,
+              "r1d": -0.14,
+              "r1w": -2.19,
+              "r1m": 4.93,
+              "r3m": -14.44,
+              "r6m": -23.53
+            },
+            {
+              "symbol": "DODLA",
+              "price": 1077.5,
+              "volume": 53044,
+              "r1d": -0.29,
+              "r1w": 2.36,
+              "r1m": 9.88,
+              "r3m": 1.0,
+              "r6m": -0.03
+            },
+            {
+              "symbol": "PATANJALI",
+              "price": 397.1,
+              "volume": 3570266,
+              "r1d": -0.51,
+              "r1w": -0.23,
+              "r1m": -3.5,
+              "r3m": 15.94,
+              "r6m": -5.44
+            },
+            {
+              "symbol": "NESTLEIND",
+              "price": 1297.0,
+              "volume": 1121488,
+              "r1d": -0.69,
+              "r1w": 0.81,
+              "r1m": 1.16,
+              "r3m": -8.05,
+              "r6m": -7.28
+            },
+            {
+              "symbol": "TATACONSUM",
+              "price": 1145.5,
+              "volume": 1272266,
+              "r1d": -0.81,
+              "r1w": 3.01,
+              "r1m": 5.45,
+              "r3m": 13.42,
+              "r6m": 3.48
+            },
+            {
+              "symbol": "HERITGFOOD",
+              "price": 366.1,
+              "volume": 158770,
+              "r1d": -2.45,
+              "r1w": -1.74,
+              "r1m": -1.77,
+              "r3m": -4.25,
+              "r6m": 16.15
+            },
+            {
+              "symbol": "HATSUN",
+              "price": 1137.4,
+              "volume": 26534,
+              "r1d": -2.64,
+              "r1w": 2.47,
+              "r1m": 6.49,
+              "r3m": -2.69,
+              "r6m": 27.54
+            },
+            {
+              "symbol": "VBL",
+              "price": 433.0,
+              "volume": 5412976,
+              "r1d": -3.11,
+              "r1w": 1.75,
+              "r1m": -1.14,
+              "r3m": 6.23,
+              "r6m": -17.07
+            }
+          ]
+        },
+        {
+          "name": "Alcoholic Beverages",
+          "count": 5,
+          "r1d": -1.61,
+          "r1w": 1.48,
+          "r1m": 5.83,
+          "r3m": -0.0,
+          "r6m": 13.7,
+          "advancers": 0,
+          "decliners": 5,
+          "leader": "SULA",
+          "stocks": [
+            {
+              "symbol": "SULA",
+              "price": 137.39,
+              "volume": 522535,
+              "r1d": -0.25,
+              "r1w": 0.93,
+              "r1m": -0.29,
+              "r3m": -7.79,
+              "r6m": -10.94
+            },
+            {
+              "symbol": "UBL",
+              "price": 1273.5,
+              "volume": 239256,
+              "r1d": -0.36,
+              "r1w": 0.25,
+              "r1m": 7.04,
+              "r3m": -0.46,
+              "r6m": -3.1
+            },
+            {
+              "symbol": "UNITDSPR",
+              "price": 1450.0,
+              "volume": 704415,
+              "r1d": -1.95,
+              "r1w": 0.03,
+              "r1m": 2.26,
+              "r3m": -1.47,
+              "r6m": 17.08
+            },
+            {
+              "symbol": "RADICO",
+              "price": 4624.4,
+              "volume": 324688,
+              "r1d": -1.98,
+              "r1w": 0.75,
+              "r1m": 2.42,
+              "r3m": 2.9,
+              "r6m": 32.7
+            },
+            {
+              "symbol": "TI",
+              "price": 571.5,
+              "volume": 905650,
+              "r1d": -3.5,
+              "r1w": 5.42,
+              "r1m": 17.71,
+              "r3m": 6.8,
+              "r6m": 32.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Real Estate & REITs",
+      "subtheme_count": 1,
+      "stock_count": 11,
+      "r1d": -1.22,
+      "r1w": -1.75,
+      "r1m": 5.79,
+      "r3m": 2.42,
+      "r6m": 16.55,
+      "advancers": 0,
+      "decliners": 11,
+      "leader": "SOBHA",
+      "subthemes": [
+        {
+          "name": "Residential & Commercial Developers",
+          "count": 11,
+          "r1d": -1.22,
+          "r1w": -1.75,
+          "r1m": 5.79,
+          "r3m": 2.42,
+          "r6m": 16.55,
+          "advancers": 0,
+          "decliners": 11,
+          "leader": "SOBHA",
+          "stocks": [
+            {
+              "symbol": "SOBHA",
+              "price": 1306.5,
+              "volume": 53941,
+              "r1d": -0.13,
+              "r1w": -2.88,
+              "r1m": 2.44,
+              "r3m": 3.38,
+              "r6m": 1.07
+            },
+            {
+              "symbol": "PHOENIXLTD",
+              "price": 2257.7,
+              "volume": 422643,
+              "r1d": -0.67,
+              "r1w": 0.12,
+              "r1m": 4.77,
+              "r3m": 16.26,
+              "r6m": 29.64
+            },
+            {
+              "symbol": "PRESTIGE",
+              "price": 1774.0,
+              "volume": 212613,
+              "r1d": -0.84,
+              "r1w": -0.89,
+              "r1m": 8.9,
+              "r3m": 11.78,
+              "r6m": 33.62
+            },
+            {
+              "symbol": "MAHLIFE",
+              "price": 294.45,
+              "volume": 67759,
+              "r1d": -0.86,
+              "r1w": -3.11,
+              "r1m": -5.52,
+              "r3m": -18.75,
+              "r6m": -11.96
+            },
+            {
+              "symbol": "LODHA",
+              "price": 1187.5,
+              "volume": 717766,
+              "r1d": -0.88,
+              "r1w": -4.88,
+              "r1m": 0.72,
+              "r3m": -2.82,
+              "r6m": 36.35
+            },
+            {
+              "symbol": "GODREJPROP",
+              "price": 1856.1,
+              "volume": 1575558,
+              "r1d": -0.91,
+              "r1w": -1.2,
+              "r1m": 2.59,
+              "r3m": -6.35,
+              "r6m": 12.18
+            },
+            {
+              "symbol": "SIGNATURE",
+              "price": 891.9,
+              "volume": 223742,
+              "r1d": -1.17,
+              "r1w": 2.84,
+              "r1m": 19.26,
+              "r3m": 11.97,
+              "r6m": 10.64
+            },
+            {
+              "symbol": "OBEROIRLTY",
+              "price": 1894.0,
+              "volume": 554666,
+              "r1d": -1.6,
+              "r1w": -3.14,
+              "r1m": 8.91,
+              "r3m": 0.98,
+              "r6m": 18.35
+            },
+            {
+              "symbol": "DLF",
+              "price": 788.0,
+              "volume": 2988182,
+              "r1d": -1.94,
+              "r1w": -0.87,
+              "r1m": 4.66,
+              "r3m": 15.56,
+              "r6m": 40.39
+            },
+            {
+              "symbol": "SUNTECK",
+              "price": 318.15,
+              "volume": 755550,
+              "r1d": -1.99,
+              "r1w": -5.45,
+              "r1m": 6.64,
+              "r3m": 6.23,
+              "r6m": 16.05
+            },
+            {
+              "symbol": "BRIGADE",
+              "price": 615.5,
+              "volume": 381190,
+              "r1d": -2.39,
+              "r1w": 0.26,
+              "r1m": 10.28,
+              "r3m": -11.58,
+              "r6m": -4.3
             }
           ]
         }
