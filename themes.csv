@@ -1,4 +1,17 @@
 Theme,SubTheme,Symbol
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,QUICKHEAL
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,SAKSOFT
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,SUBEXLTD
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,TAC
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,TECHD
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,EXPLEOSOL
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,SECURKLOUD
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,CYBERTECH
+Cybersecurity & Digital Trust,Cybersecurity Software & Managed Security,IVALUE
+Cybersecurity & Digital Trust,Digital Identity PKI & e-Governance,EMUDHRA
+Cybersecurity & Digital Trust,Digital Identity PKI & e-Governance,PROTEAN
+Cybersecurity & Digital Trust,Digital Identity PKI & e-Governance,RSSOFTWARE
+Cybersecurity & Digital Trust,Digital Identity PKI & e-Governance,BLSE
 Semiconductors & Electronics,OSAT & Chip Packaging,KAYNES
 Semiconductors & Electronics,OSAT & Chip Packaging,CGPOWER
 Semiconductors & Electronics,OSAT & Chip Packaging,SYRMA
@@ -35,20 +48,13 @@ AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,NEWGEN
 AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,TANLA
 AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,ROUTE
 AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,AFFLE
-AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,ZAGGLE
-AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,INFIBEAM
 AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,DATAMATICS
-AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,SAKSOFT
 AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,NUCLEUS
 India Defence & SpaceTech,Aerospace & Defence Electronics,HAL
 India Defence & SpaceTech,Aerospace & Defence Electronics,BEL
 India Defence & SpaceTech,Aerospace & Defence Electronics,DATAPATTNS
 India Defence & SpaceTech,Aerospace & Defence Electronics,ASTRAZEN
-India Defence & SpaceTech,Aerospace & Defence Electronics,PARAS
-India Defence & SpaceTech,Aerospace & Defence Electronics,ZENTEC
 India Defence & SpaceTech,Aerospace & Defence Electronics,DCXINDIA
-India Defence & SpaceTech,Aerospace & Defence Electronics,IDEAFORGE
-India Defence & SpaceTech,Aerospace & Defence Electronics,DYNAMATECH
 India Defence & SpaceTech,Aerospace & Defence Electronics,PTCIL
 India Defence & SpaceTech,Aerospace & Defence Electronics,AVANTEL
 India Defence & SpaceTech,Naval Shipbuilding,MAZDOCK
@@ -65,8 +71,17 @@ India Defence & SpaceTech,SpaceTech & Satellites,WALCHANNAG
 India Defence & SpaceTech,SpaceTech & Satellites,APOLLO
 India Defence & SpaceTech,SpaceTech & Satellites,MIDHANI
 India Defence & SpaceTech,SpaceTech & Satellites,NELCO
-Power Grid & Smart Meters,Transformers & HV T&D,SIEMENS
-Power Grid & Smart Meters,Transformers & HV T&D,ABB
+Drones Robotics & Automation,Drones & Unmanned Systems,IDEAFORGE
+Drones Robotics & Automation,Drones & Unmanned Systems,ZENTEC
+Drones Robotics & Automation,Drones & Unmanned Systems,DRONE
+Drones Robotics & Automation,Drones & Unmanned Systems,PARAS
+Drones Robotics & Automation,Industrial Automation & Robotics,ABB
+Drones Robotics & Automation,Industrial Automation & Robotics,SIEMENS
+Drones Robotics & Automation,Industrial Automation & Robotics,HONAUT
+Drones Robotics & Automation,Industrial Automation & Robotics,DYNAMATECH
+Drones Robotics & Automation,Industrial Automation & Robotics,UNIMECH
+Drones Robotics & Automation,Industrial Automation & Robotics,ELECON
+Drones Robotics & Automation,Industrial Automation & Robotics,SCHAEFFLER
 Power Grid & Smart Meters,Transformers & HV T&D,POWERINDIA
 Power Grid & Smart Meters,Transformers & HV T&D,GVT&D
 Power Grid & Smart Meters,Transformers & HV T&D,TARIL
@@ -176,7 +191,6 @@ EV & Auto Ecosystem,EV Batteries & Auto Components,SUBROS
 EV & Auto Ecosystem,EV Batteries & Auto Components,LUMAXTECH
 EV & Auto Ecosystem,EV Batteries & Auto Components,JAMNAAUTO
 EV & Auto Ecosystem,EV Batteries & Auto Components,SHARDAMOTR
-EV & Auto Ecosystem,Bearings & Tyres,SCHAEFFLER
 EV & Auto Ecosystem,Bearings & Tyres,SKFINDIA
 EV & Auto Ecosystem,Bearings & Tyres,NRBBEARING
 EV & Auto Ecosystem,Bearings & Tyres,ROLEXRINGS
@@ -205,6 +219,8 @@ IT Services & ER&D,Mid-Cap IT & ER&D,ECLERX
 IT Services & ER&D,Mid-Cap IT & ER&D,FSL
 IT Services & ER&D,Mid-Cap IT & ER&D,REDINGTON
 IT Services & ER&D,Mid-Cap IT & ER&D,ACCELYA
+IT Services & ER&D,Mid-Cap IT & ER&D,SAGILITY
+IT Services & ER&D,Mid-Cap IT & ER&D,IKS
 Pharma & Life Sciences,Large-Cap Formulations,SUNPHARMA
 Pharma & Life Sciences,Large-Cap Formulations,CIPLA
 Pharma & Life Sciences,Large-Cap Formulations,DRREDDY
@@ -318,7 +334,6 @@ NBFCs & Microfinance,Consumer & Diversified NBFCs,CHOLAHLDNG
 NBFCs & Microfinance,Consumer & Diversified NBFCs,SBFC
 NBFCs & Microfinance,Consumer & Diversified NBFCs,FEDFINA
 NBFCs & Microfinance,Consumer & Diversified NBFCs,CAPRIGLOBA
-NBFCs & Microfinance,Consumer & Diversified NBFCs,UGROCAP
 NBFCs & Microfinance,Consumer & Diversified NBFCs,MASFIN
 NBFCs & Microfinance,Consumer & Diversified NBFCs,JMFINANCIL
 NBFCs & Microfinance,Consumer & Diversified NBFCs,EDELWEISS
@@ -342,11 +357,20 @@ NBFCs & Microfinance,Microfinance,CREDITACC
 NBFCs & Microfinance,Microfinance,SPANDANA
 NBFCs & Microfinance,Microfinance,FUSION
 NBFCs & Microfinance,Microfinance,ARMANFIN
+Fintech & Digital Payments,Digital Payments & Merchant Tech,PAYTM
+Fintech & Digital Payments,Digital Payments & Merchant Tech,MOBIKWIK
+Fintech & Digital Payments,Digital Payments & Merchant Tech,ZAGGLE
+Fintech & Digital Payments,Digital Payments & Merchant Tech,INFIBEAM
+Fintech & Digital Payments,Digital Payments & Merchant Tech,CMSINFO
+Fintech & Digital Payments,Digital Payments & Merchant Tech,FINOPB
+Fintech & Digital Payments,InsurTech LendingTech & Wealth Infra,POLICYBZR
+Fintech & Digital Payments,InsurTech LendingTech & Wealth Infra,CAMS
+Fintech & Digital Payments,InsurTech LendingTech & Wealth Infra,KFINTECH
+Fintech & Digital Payments,InsurTech LendingTech & Wealth Infra,UGROCAP
+Fintech & Digital Payments,InsurTech LendingTech & Wealth Infra,PAISALO
 Capital Markets & WealthTech,Exchanges & Depositories,BSE
 Capital Markets & WealthTech,Exchanges & Depositories,MCX
 Capital Markets & WealthTech,Exchanges & Depositories,CDSL
-Capital Markets & WealthTech,Exchanges & Depositories,CAMS
-Capital Markets & WealthTech,Exchanges & Depositories,KFINTECH
 Capital Markets & WealthTech,Exchanges & Depositories,CRISIL
 Capital Markets & WealthTech,Exchanges & Depositories,ICRA
 Capital Markets & WealthTech,Exchanges & Depositories,CARERATING
@@ -363,6 +387,7 @@ Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,CHOICEIN
 Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,PRUDENT
 Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,SHAREINDIA
 Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,GEOJITFSL
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,DAMCAPITAL
 Insurance,Life Insurance,SBILIFE
 Insurance,Life Insurance,HDFCLIFE
 Insurance,Life Insurance,ICICIPRULI
@@ -371,6 +396,7 @@ Insurance,Life Insurance,MAXFSL
 Insurance,General & Health Insurance,ICICIGI
 Insurance,General & Health Insurance,STARHEALTH
 Insurance,General & Health Insurance,GODIGIT
+Insurance,General & Health Insurance,NIVABUPA
 Insurance,General & Health Insurance,GICRE
 Insurance,General & Health Insurance,NIACL
 Insurance,General & Health Insurance,MEDIASSIST
@@ -378,7 +404,6 @@ Chemicals & Agrochemicals,Specialty & Fluorochemicals,SRF
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,DEEPAKNTR
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,NAVINFLUOR
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,FLUOROCHEM
-Chemicals & Agrochemicals,Specialty & Fluorochemicals,PIDILITIND
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,ATUL
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,CLEAN
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,FINEORG
@@ -399,22 +424,31 @@ Chemicals & Agrochemicals,Specialty & Fluorochemicals,ROSSARI
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,NEOGEN
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,NOCIL
 Chemicals & Agrochemicals,Specialty & Fluorochemicals,GHCL
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,PIIND
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,UPL
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,COROMANDEL
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,SUMICHEM
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,BAYERCROP
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,RALLIS
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,DHANUKA
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,SHARDACROP
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,CHAMBLFERT
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,DEEPAKFERT
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,FACT
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,RCF
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,GNFC
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,GSFC
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,NFL
-Chemicals & Agrochemicals,Agrochemicals & Fertilizers,PARADEEP
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,PIIND
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,UPL
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,COROMANDEL
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,SUMICHEM
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,BAYERCROP
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,RALLIS
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,DHANUKA
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,SHARDACROP
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,KSCL
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,CHAMBLFERT
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,DEEPAKFERT
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,FACT
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,RCF
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,GNFC
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,GSFC
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,NFL
+Agri-Inputs Seeds & Aquaculture,Agrochemicals Seeds & Fertilizers,PARADEEP
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,AVANTIFEED
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,APEX
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,WATERBASE
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,GODREJAGRO
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,VENKEYS
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,KRBL
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,LTFOODS
+Agri-Inputs Seeds & Aquaculture,Aquaculture Poultry & Agri-Processing,CCL
 Metals Mining & Pipes,Ferrous Steel,TATASTEEL
 Metals Mining & Pipes,Ferrous Steel,JSWSTEEL
 Metals Mining & Pipes,Ferrous Steel,JINDALSTEL
@@ -533,19 +567,21 @@ Cement & Building Materials,Cement Manufacturers,HEIDELBERG
 Cement & Building Materials,Cement Manufacturers,PRSMJOHNSN
 Cement & Building Materials,Cement Manufacturers,ORIENTCEM
 Cement & Building Materials,Cement Manufacturers,SAGCEM
-Cement & Building Materials,Tiles Sanitaryware & Plywood,KAJARIACER
-Cement & Building Materials,Tiles Sanitaryware & Plywood,SOMANYCERA
-Cement & Building Materials,Tiles Sanitaryware & Plywood,CERA
-Cement & Building Materials,Tiles Sanitaryware & Plywood,CENTURYPLY
-Cement & Building Materials,Tiles Sanitaryware & Plywood,GREENPANEL
-Cement & Building Materials,Tiles Sanitaryware & Plywood,GREENPLY
-Cement & Building Materials,Paints & Adhesives,ASIANPAINT
-Cement & Building Materials,Paints & Adhesives,BERGEPAINT
-Cement & Building Materials,Paints & Adhesives,KANSAINER
-Cement & Building Materials,Paints & Adhesives,AKZOINDIA
-Cement & Building Materials,Paints & Adhesives,INDIGOPNTS
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,ASIANPAINT
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,BERGEPAINT
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,KANSAINER
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,AKZOINDIA
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,INDIGOPNTS
+Paints Tiles & Home Decor,Paints Coatings & Adhesives,PIDILITIND
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,KAJARIACER
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,SOMANYCERA
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,CERA
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,CENTURYPLY
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,GREENPANEL
+Paints Tiles & Home Decor,Tiles Sanitaryware & Wood Panels,GREENPLY
 Consumer Discretionary & Retail,Apparel & Value Retail,TRENT
 Consumer Discretionary & Retail,Apparel & Value Retail,DMART
+Consumer Discretionary & Retail,Apparel & Value Retail,VMM
 Consumer Discretionary & Retail,Apparel & Value Retail,ABFRL
 Consumer Discretionary & Retail,Apparel & Value Retail,VMART
 Consumer Discretionary & Retail,Apparel & Value Retail,SHOPERSTOP
@@ -561,6 +597,8 @@ Consumer Discretionary & Retail,Jewellery & Luxury,PCJEWELLER
 Consumer Discretionary & Retail,Jewellery & Luxury,ETHOSLTD
 Consumer Discretionary & Retail,Jewellery & Luxury,PNGJL
 Consumer Discretionary & Retail,Jewellery & Luxury,THANGAMAYL
+Consumer Discretionary & Retail,Jewellery & Luxury,IGIL
+Consumer Discretionary & Retail,Jewellery & Luxury,VAIBHAVGBL
 Consumer Discretionary & Retail,Footwear & Luggage,BATAINDIA
 Consumer Discretionary & Retail,Footwear & Luggage,METROBRAND
 Consumer Discretionary & Retail,Footwear & Luggage,RELAXO
@@ -585,8 +623,6 @@ Consumer Internet & QSR,Quick Commerce & Consumer Tech,SWIGGY
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,NYKAA
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,BRAINBEES
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,HONASA
-Consumer Internet & QSR,Quick Commerce & Consumer Tech,POLICYBZR
-Consumer Internet & QSR,Quick Commerce & Consumer Tech,PAYTM
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,INDIAMART
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,JUSTDIAL
 Consumer Internet & QSR,Quick Commerce & Consumer Tech,CARTRADE
@@ -618,13 +654,10 @@ FMCG Staples & Beverages,Packaged Foods & Dairy,BIKAJI
 FMCG Staples & Beverages,Packaged Foods & Dairy,BECTORFOOD
 FMCG Staples & Beverages,Packaged Foods & Dairy,AWL
 FMCG Staples & Beverages,Packaged Foods & Dairy,PATANJALI
-FMCG Staples & Beverages,Packaged Foods & Dairy,KRBL
-FMCG Staples & Beverages,Packaged Foods & Dairy,LTFOODS
-FMCG Staples & Beverages,Packaged Foods & Dairy,CCL
-FMCG Staples & Beverages,Packaged Foods & Dairy,AVANTIFEED
 FMCG Staples & Beverages,Packaged Foods & Dairy,HATSUN
 FMCG Staples & Beverages,Packaged Foods & Dairy,DODLA
 FMCG Staples & Beverages,Packaged Foods & Dairy,HERITGFOOD
+FMCG Staples & Beverages,Packaged Foods & Dairy,PARAGMILK
 FMCG Staples & Beverages,Alcoholic Beverages,UNITDSPR
 FMCG Staples & Beverages,Alcoholic Beverages,UBL
 FMCG Staples & Beverages,Alcoholic Beverages,RADICO
@@ -673,6 +706,7 @@ Logistics Ports & Shipping,Rail Road & Express Logistics,GATEWAY
 Logistics Ports & Shipping,Rail Road & Express Logistics,TVSSCS
 Logistics Ports & Shipping,Rail Road & Express Logistics,SNOWMAN
 Logistics Ports & Shipping,Rail Road & Express Logistics,NAVKARCORP
+Logistics Ports & Shipping,Rail Road & Express Logistics,ZINKA
 Telecom & Connectivity,Telecom Operators & Towers,BHARTIARTL
 Telecom & Connectivity,Telecom Operators & Towers,INDUSTOWER
 Telecom & Connectivity,Telecom Operators & Towers,IDEA
@@ -739,11 +773,22 @@ Media Gaming & Entertainment,Gaming & Digital Media,NAZARA
 Media Gaming & Entertainment,Gaming & Digital Media,DELTACORP
 Media Gaming & Entertainment,Gaming & Digital Media,DBCORP
 Media Gaming & Entertainment,Gaming & Digital Media,JAGRAN
+Packaging & Paper,Flexible Packaging & Specialty Films,EPL
+Packaging & Paper,Flexible Packaging & Specialty Films,UFLEX
+Packaging & Paper,Flexible Packaging & Specialty Films,TCPLPACK
+Packaging & Paper,Flexible Packaging & Specialty Films,HUHTAMAKI
+Packaging & Paper,Flexible Packaging & Specialty Films,COSMOFIRST
+Packaging & Paper,Flexible Packaging & Specialty Films,POLYPLEX
+Packaging & Paper,Flexible Packaging & Specialty Films,GRWRHITECH
+Packaging & Paper,Paper & Forest Products,JKPAPER
+Packaging & Paper,Paper & Forest Products,WESTCSTPAP
+Packaging & Paper,Paper & Forest Products,ANDHRAPAP
+Packaging & Paper,Paper & Forest Products,TNPL
+Packaging & Paper,Paper & Forest Products,SATIA
 Industrial Engineering & Services,Industrial Consumables & Pumps,GRINDWELL
 Industrial Engineering & Services,Industrial Consumables & Pumps,CARBORUNIV
 Industrial Engineering & Services,Industrial Consumables & Pumps,AIAENG
 Industrial Engineering & Services,Industrial Consumables & Pumps,VESUVIUS
-Industrial Engineering & Services,Industrial Consumables & Pumps,ELECON
 Industrial Engineering & Services,Industrial Consumables & Pumps,KIRLOSBROS
 Industrial Engineering & Services,Industrial Consumables & Pumps,KSB
 Industrial Engineering & Services,Industrial Consumables & Pumps,TRITURBINE
@@ -755,22 +800,9 @@ Industrial Engineering & Services,Industrial Consumables & Pumps,GMMPFAUDLR
 Industrial Engineering & Services,Industrial Consumables & Pumps,HLEGLAS
 Industrial Engineering & Services,Industrial Consumables & Pumps,ANUP
 Industrial Engineering & Services,Industrial Consumables & Pumps,WPIL
-Industrial Engineering & Services,Packaging & Paper,EPL
-Industrial Engineering & Services,Packaging & Paper,UFLEX
-Industrial Engineering & Services,Packaging & Paper,TCPLPACK
-Industrial Engineering & Services,Packaging & Paper,HUHTAMAKI
-Industrial Engineering & Services,Packaging & Paper,COSMOFIRST
-Industrial Engineering & Services,Packaging & Paper,POLYPLEX
-Industrial Engineering & Services,Packaging & Paper,GRWRHITECH
-Industrial Engineering & Services,Packaging & Paper,JKPAPER
-Industrial Engineering & Services,Packaging & Paper,WESTCSTPAP
-Industrial Engineering & Services,Packaging & Paper,ANDHRAPAP
-Industrial Engineering & Services,Packaging & Paper,TNPL
-Industrial Engineering & Services,Packaging & Paper,SATIA
 Industrial Engineering & Services,B2B Staffing & Business Services,QUESS
 Industrial Engineering & Services,B2B Staffing & Business Services,TEAMLEASE
 Industrial Engineering & Services,B2B Staffing & Business Services,SIS
-Industrial Engineering & Services,B2B Staffing & Business Services,CMSINFO
 Industrial Engineering & Services,B2B Staffing & Business Services,AWFIS
 Industrial Engineering & Services,B2B Staffing & Business Services,UDS
 Industrial Engineering & Services,B2B Staffing & Business Services,RADIANTCMS
@@ -783,7 +815,7 @@ Education & EdTech,EdTech & Test Prep Platforms,CLEDUCATE
 Education & EdTech,EdTech & Test Prep Platforms,ADDICTIVE
 Education & EdTech,EdTech & Test Prep Platforms,GTECJAINX
 Education & EdTech,EdTech & Test Prep Platforms,ARIHANTACA
-Education & EdTech,Corporate Skilling Schools & Publishing,NIITMTS
+Education & Digital Learning,Corporate Skilling Schools & Publishing,NIITMTS
 Education & EdTech,Corporate Skilling Schools & Publishing,NIITLTD
 Education & EdTech,Corporate Skilling Schools & Publishing,APTECHT
 Education & EdTech,Corporate Skilling Schools & Publishing,GLOBAL
@@ -791,17 +823,3 @@ Education & EdTech,Corporate Skilling Schools & Publishing,MPSLTD
 Education & EdTech,Corporate Skilling Schools & Publishing,NAVNETEDUL
 Education & EdTech,Corporate Skilling Schools & Publishing,SCHAND
 Education & EdTech,Corporate Skilling Schools & Publishing,ZEELEARN
-Consumer Internet & QSR,Quick Commerce & Consumer Tech,SWIGGY
-Consumer Internet & QSR,Quick Commerce & Consumer Tech,MOBIKWIK
-EV & Auto Ecosystem,Passenger & 2W OEMs,HYUNDAI
-Renewables & Clean Energy,Solar Pumps & EPC,NTPCGREEN
-Renewables & Clean Energy,Solar Pumps & EPC,ACMESOLAR
-Consumer Discretionary & Retail,Apparel & Value Retail,VMM
-Consumer Discretionary & Retail,Jewellery & Luxury,IGIL
-IT Services & ER&D,Mid-Cap IT & ER&D,SAGILITY
-IT Services & ER&D,Mid-Cap IT & ER&D,IKS
-Logistics Ports & Shipping,Rail Road & Express Logistics,ZINKA
-Insurance,General & Health Insurance,NIVABUPA
-Infrastructure & EPC,Heavy EPC & Civil Engineering,AFCONS
-Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,DAMCAPITAL
-India Defence & SpaceTech,Aerospace & Defence Electronics,UNIMECH
