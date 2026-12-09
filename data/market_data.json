@@ -1,5 +1,5 @@
 {
-  "updated_at": "09 Dec 2026, 07:27 PM IST",
+  "updated_at": "09 Dec 2026, 07:41 PM IST",
   "source": "NSE EOD Bhavcopy (2026-12-09)",
   "market_status": "Closed (EOD)",
   "summary": {
@@ -11,7 +11,7 @@
   },
   "themes": [
     {
-      "name": "Semiconductors",
+      "name": "Semiconductors & Electronics",
       "subtheme_count": 2,
       "stock_count": 6,
       "r1d": 1.65,
@@ -24,7 +24,7 @@
       "leader": "TATAELXSI",
       "subthemes": [
         {
-          "name": "Design & Fab IP",
+          "name": "Semiconductor Design & Embedded IP",
           "count": 2,
           "r1d": 6.12,
           "r1w": 11.53,
@@ -58,7 +58,7 @@
           ]
         },
         {
-          "name": "OSAT & Packaging",
+          "name": "OSAT & Chip Packaging",
           "count": 4,
           "r1d": -0.59,
           "r1w": -0.98,
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Renewables & Solar",
+      "name": "Renewables & Clean Energy",
       "subtheme_count": 2,
       "stock_count": 4,
       "r1d": -0.99,
@@ -127,7 +127,7 @@
       "leader": "SHAKTIPUMP",
       "subthemes": [
         {
-          "name": "Solar EPC & Pumps",
+          "name": "Solar Pumps & EPC",
           "count": 2,
           "r1d": -0.2,
           "r1w": 1.31,
@@ -161,7 +161,7 @@
           ]
         },
         {
-          "name": "Solar Modules & Cells",
+          "name": "Solar Modules Cells & Glass",
           "count": 2,
           "r1d": -1.79,
           "r1w": 1.43,
@@ -197,7 +197,7 @@
       ]
     },
     {
-      "name": "Defence",
+      "name": "India Defence & SpaceTech",
       "subtheme_count": 3,
       "stock_count": 8,
       "r1d": -1.36,
@@ -210,7 +210,7 @@
       "leader": "BEL",
       "subthemes": [
         {
-          "name": "Shipbuilding",
+          "name": "Naval Shipbuilding",
           "count": 2,
           "r1d": 0.12,
           "r1w": 1.63,
@@ -244,7 +244,7 @@
           ]
         },
         {
-          "name": "Aerospace & Electronics",
+          "name": "Aerospace & Defence Electronics",
           "count": 4,
           "r1d": -1.72,
           "r1w": 1.06,
@@ -298,7 +298,7 @@
           ]
         },
         {
-          "name": "Ammunition & Systems",
+          "name": "Missiles & Ammunition",
           "count": 2,
           "r1d": -2.12,
           "r1w": 2.44,
@@ -334,7 +334,7 @@
       ]
     },
     {
-      "name": "Power & Grid",
+      "name": "Power Grid & Smart Meters",
       "subtheme_count": 1,
       "stock_count": 2,
       "r1d": -1.68,
@@ -347,7 +347,7 @@
       "leader": "SIEMENS",
       "subthemes": [
         {
-          "name": "Transformers & T&D",
+          "name": "Transformers & HV T&D",
           "count": 2,
           "r1d": -1.68,
           "r1w": -1.99,
