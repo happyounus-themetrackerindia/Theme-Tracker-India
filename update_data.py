@@ -9,6 +9,7 @@ import requests
 IST = timezone(timedelta(hours=5, minutes=30))
 DATA_DIR = "data"
 HISTORY_FILE = os.path.join(DATA_DIR, "history.json")
+SYMBOLS_CACHE_FILE = os.path.join(DATA_DIR, "symbols_cache.json")
 OUTPUT_FILE = os.path.join(DATA_DIR, "market_data.json")
 THEMES_FILE = "themes.csv"
 
@@ -33,6 +34,19 @@ def save_history(history):
     with open(HISTORY_FILE, "w") as f:
         json.dump(trimmed, f)
     return trimmed
+
+
+def load_cached_symbols():
+    if os.path.exists(SYMBOLS_CACHE_FILE):
+        with open(SYMBOLS_CACHE_FILE, "r") as f:
+            return set(json.load(f))
+    return set()
+
+
+def save_cached_symbols(symbols: set):
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(SYMBOLS_CACHE_FILE, "w") as f:
+        json.dump(sorted(list(symbols)), f)
 
 
 def fetch_nse_bhavcopy_for_date(dt: datetime, valid_symbols: set):
@@ -76,29 +90,38 @@ def fetch_nse_bhavcopy_for_date(dt: datetime, valid_symbols: set):
 
 
 def backfill_history(history: dict, symbols: set, days_back: int = 195):
-    """Seeds historical EOD closes & volumes from NSE Bhavcopy."""
+    """Seeds historical EOD closes & volumes, including any newly added symbols in themes.csv."""
     now_ist = datetime.now(IST)
-    existing_dates = set(history.keys())
-    print("Checking historical NSE Bhavcopy cache...")
+    previously_cached = load_cached_symbols()
+    newly_added_symbols = symbols - previously_cached
+
+    if newly_added_symbols:
+        print(f"Detected {len(newly_added_symbols)} new symbols in themes.csv. Backfilling...")
 
     for i in range(days_back, -1, -1):
         dt = now_ist - timedelta(days=i)
         if dt.weekday() >= 5:
             continue
         iso_guess = dt.strftime("%Y-%m-%d")
-        if iso_guess in existing_dates:
-            continue
         if i == 0 and now_ist.hour < 18:
             continue
 
-        res = fetch_nse_bhavcopy_for_date(dt, symbols)
+        # Skip date if already in history and no new symbols were added to themes.csv
+        if iso_guess in history and not newly_added_symbols:
+            continue
+
+        target_syms = newly_added_symbols if (iso_guess in history and newly_added_symbols) else symbols
+        res = fetch_nse_bhavcopy_for_date(dt, target_syms)
         if res:
             actual_date, records = res
-            history[actual_date] = {
-                s: {"c": r["close"], "v": r["volume"]} for s, r in records.items()
-            }
+            if actual_date not in history:
+                history[actual_date] = {}
+            for s, r in records.items():
+                history[actual_date][s] = {"c": r["close"], "v": r["volume"]}
             print(f"Cached EOD Bhavcopy for {actual_date} ({len(records)} symbols)")
-            time.sleep(0.5)
+            time.sleep(0.4)
+
+    save_cached_symbols(symbols)
     return save_history(history)
 
 
@@ -343,7 +366,7 @@ def build_dashboard_json():
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(OUTPUT_FILE, "w") as f:
         json.dump(payload, f, indent=2)
-    print(f"Successfully wrote {OUTPUT_FILE} ({len(themes_output)} themes)")
+    print(f"Successfully wrote {OUTPUT_FILE} ({len(themes_output)} themes, {len(all_unique_loaded)} stocks)")
 
 
 if __name__ == "__main__":
