@@ -1,23 +1,534 @@
 Theme,SubTheme,Symbol
-Defence,Aerospace & Electronics,HAL
-Defence,Aerospace & Electronics,BEL
-Defence,Aerospace & Electronics,DATAPATTNS
-Defence,Aerospace & Electronics,ASTRAZEN
-Defence,Shipbuilding,MAZDOCK
-Defence,Shipbuilding,COCHINSHIP
-Defence,Ammunition & Systems,SOLARINDS
-Defence,Ammunition & Systems,BHARATFORG
-Semiconductors,OSAT & Packaging,KAYNES
-Semiconductors,OSAT & Packaging,CGPOWER
-Semiconductors,OSAT & Packaging,SYRMA
-Semiconductors,OSAT & Packaging,MOSCHIP
-Semiconductors,Design & Fab IP,TATAELXSI
-Semiconductors,Design & Fab IP,KPITTECH
-Renewables & Solar,Solar Modules & Cells,WAAREEENER
-Renewables & Solar,Solar Modules & Cells,PREMIERENE
-Renewables & Solar,Solar EPC & Pumps,SHAKTIPUMP
-Renewables & Solar,Solar EPC & Pumps,KPIGREEN
-Power & Grid,Transformers & T&D,GVTD
-Power & Grid,Transformers & T&D,TRIL
-Power & Grid,Transformers & T&D,SIEMENS
-Power & Grid,Transformers & T&D,ABB
+Semiconductors & Electronics,OSAT & Chip Packaging,KAYNES
+Semiconductors & Electronics,OSAT & Chip Packaging,CGPOWER
+Semiconductors & Electronics,OSAT & Chip Packaging,SYRMA
+Semiconductors & Electronics,OSAT & Chip Packaging,MOSCHIP
+Semiconductors & Electronics,OSAT & Chip Packaging,RIR
+Semiconductors & Electronics,OSAT & Chip Packaging,SPEL
+Semiconductors & Electronics,Semiconductor Design & Embedded IP,TATAELXSI
+Semiconductors & Electronics,Semiconductor Design & Embedded IP,KPITTECH
+Semiconductors & Electronics,Semiconductor Design & Embedded IP,CYIENT
+Semiconductors & Electronics,Semiconductor Design & Embedded IP,SASKEN
+Semiconductors & Electronics,Semiconductor Design & Embedded IP,CENTUM
+Semiconductors & Electronics,EMS & Contract Manufacturing,DIXON
+Semiconductors & Electronics,EMS & Contract Manufacturing,AMBER
+Semiconductors & Electronics,EMS & Contract Manufacturing,PGEL
+Semiconductors & Electronics,EMS & Contract Manufacturing,EPACK
+Semiconductors & Electronics,EMS & Contract Manufacturing,AVALON
+Semiconductors & Electronics,EMS & Contract Manufacturing,CYIENTDLM
+Semiconductors & Electronics,EMS & Contract Manufacturing,ELIN
+AI Cloud & Data Centers,AI Servers & Cloud Infra,NETWEB
+AI Cloud & Data Centers,AI Servers & Cloud Infra,E2E
+AI Cloud & Data Centers,AI Servers & Cloud Infra,TATACOMM
+AI Cloud & Data Centers,AI Servers & Cloud Infra,ANANTRAJ
+AI Cloud & Data Centers,AI Servers & Cloud Infra,AURIONPRO
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,NAUKRI
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,RATEGAIN
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,INTELLECT
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,NEWGEN
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,TANLA
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,ROUTE
+AI Cloud & Data Centers,Digital Platforms & Enterprise SaaS,AFFLE
+India Defence & SpaceTech,Aerospace & Defence Electronics,HAL
+India Defence & SpaceTech,Aerospace & Defence Electronics,BEL
+India Defence & SpaceTech,Aerospace & Defence Electronics,DATAPATTNS
+India Defence & SpaceTech,Aerospace & Defence Electronics,ASTRAZEN
+India Defence & SpaceTech,Aerospace & Defence Electronics,PARAS
+India Defence & SpaceTech,Aerospace & Defence Electronics,ZENTEC
+India Defence & SpaceTech,Aerospace & Defence Electronics,DCXINDIA
+India Defence & SpaceTech,Naval Shipbuilding,MAZDOCK
+India Defence & SpaceTech,Naval Shipbuilding,COCHINSHIP
+India Defence & SpaceTech,Naval Shipbuilding,GRSE
+India Defence & SpaceTech,Naval Shipbuilding,SWANENERGY
+India Defence & SpaceTech,Missiles & Ammunition,BDL
+India Defence & SpaceTech,Missiles & Ammunition,SOLARINDS
+India Defence & SpaceTech,Missiles & Ammunition,BEML
+India Defence & SpaceTech,Missiles & Ammunition,BHARATFORG
+India Defence & SpaceTech,Missiles & Ammunition,PREMEXPLN
+India Defence & SpaceTech,SpaceTech & Satellites,MTARTECH
+India Defence & SpaceTech,SpaceTech & Satellites,WALCHANNAG
+India Defence & SpaceTech,SpaceTech & Satellites,APOLLO
+India Defence & SpaceTech,SpaceTech & Satellites,MIDHANI
+Power Grid & Smart Meters,Transformers & HV T&D,SIEMENS
+Power Grid & Smart Meters,Transformers & HV T&D,ABB
+Power Grid & Smart Meters,Transformers & HV T&D,POWERINDIA
+Power Grid & Smart Meters,Transformers & HV T&D,GVT&D
+Power Grid & Smart Meters,Transformers & HV T&D,TARIL
+Power Grid & Smart Meters,Transformers & HV T&D,VOLTAMP
+Power Grid & Smart Meters,Transformers & HV T&D,SCHNEIDER
+Power Grid & Smart Meters,Transformers & HV T&D,BHEL
+Power Grid & Smart Meters,Smart Meters & Power Exchanges,GENUSPOWER
+Power Grid & Smart Meters,Smart Meters & Power Exchanges,HPL
+Power Grid & Smart Meters,Smart Meters & Power Exchanges,IEX
+Power Grid & Smart Meters,Smart Meters & Power Exchanges,PTC
+Power Grid & Smart Meters,Cables & Conductors,POLYCAB
+Power Grid & Smart Meters,Cables & Conductors,KEI
+Power Grid & Smart Meters,Cables & Conductors,APARINDS
+Power Grid & Smart Meters,Cables & Conductors,RRKABEL
+Power Grid & Smart Meters,Cables & Conductors,FINCABLES
+Power Grid & Smart Meters,Cables & Conductors,PARAMOUNT
+Power Grid & Smart Meters,Power Generation & Utilities,NTPC
+Power Grid & Smart Meters,Power Generation & Utilities,TATAPOWER
+Power Grid & Smart Meters,Power Generation & Utilities,ADANIPOWER
+Power Grid & Smart Meters,Power Generation & Utilities,JSWENERGY
+Power Grid & Smart Meters,Power Generation & Utilities,POWERGRID
+Power Grid & Smart Meters,Power Generation & Utilities,ADANIENSOL
+Power Grid & Smart Meters,Power Generation & Utilities,TORNTPOWER
+Power Grid & Smart Meters,Power Generation & Utilities,NHPC
+Power Grid & Smart Meters,Power Generation & Utilities,SJVN
+Power Grid & Smart Meters,Power Generation & Utilities,CESC
+Power Grid & Smart Meters,Power Generation & Utilities,NLCINDIA
+Renewables & Clean Energy,Solar Modules Cells & Glass,WAAREEENER
+Renewables & Clean Energy,Solar Modules Cells & Glass,PREMIERENE
+Renewables & Clean Energy,Solar Modules Cells & Glass,WEBELSOLAR
+Renewables & Clean Energy,Solar Modules Cells & Glass,BORORENEW
+Renewables & Clean Energy,Solar Pumps & EPC,SHAKTIPUMP
+Renewables & Clean Energy,Solar Pumps & EPC,KPIGREEN
+Renewables & Clean Energy,Solar Pumps & EPC,ADANIGREEN
+Renewables & Clean Energy,Solar Pumps & EPC,SWSOLAR
+Renewables & Clean Energy,Solar Pumps & EPC,ACMESOLAR
+Renewables & Clean Energy,Wind Energy & Green Hydrogen,SUZLON
+Renewables & Clean Energy,Wind Energy & Green Hydrogen,INOXWIND
+Renewables & Clean Energy,Wind Energy & Green Hydrogen,INOXGREEN
+Renewables & Clean Energy,Wind Energy & Green Hydrogen,SANGHVIMOV
+Renewables & Clean Energy,Wind Energy & Green Hydrogen,PRAJIND
+Railways & Urban Metro,Rolling Stock & Wagons,TITAGARH
+Railways & Urban Metro,Rolling Stock & Wagons,TEXRAIL
+Railways & Urban Metro,Rolling Stock & Wagons,JWL
+Railways & Urban Metro,Rolling Stock & Wagons,BEML
+Railways & Urban Metro,Rolling Stock & Wagons,TIMKEN
+Railways & Urban Metro,Rail EPC Signalling & Finance,RVNL
+Railways & Urban Metro,Rail EPC Signalling & Finance,IRCON
+Railways & Urban Metro,Rail EPC Signalling & Finance,IRFC
+Railways & Urban Metro,Rail EPC Signalling & Finance,RAILTEL
+Railways & Urban Metro,Rail EPC Signalling & Finance,RITES
+Railways & Urban Metro,Rail EPC Signalling & Finance,KERNEX
+Railways & Urban Metro,Rail EPC Signalling & Finance,HBLENGINE
+EV & Auto Ecosystem,Passenger & 2W OEMs,M&M
+EV & Auto Ecosystem,Passenger & 2W OEMs,MARUTI
+EV & Auto Ecosystem,Passenger & 2W OEMs,BAJAJ-AUTO
+EV & Auto Ecosystem,Passenger & 2W OEMs,EICHERMOT
+EV & Auto Ecosystem,Passenger & 2W OEMs,TVSMOTOR
+EV & Auto Ecosystem,Passenger & 2W OEMs,HEROMOTOCO
+EV & Auto Ecosystem,Passenger & 2W OEMs,HYUNDAI
+EV & Auto Ecosystem,Commercial Vehicles & Tractors,ASHOKLEY
+EV & Auto Ecosystem,Commercial Vehicles & Tractors,ESCORTS
+EV & Auto Ecosystem,Commercial Vehicles & Tractors,FORCEMOT
+EV & Auto Ecosystem,Commercial Vehicles & Tractors,VSTTILLERS
+EV & Auto Ecosystem,EV OEMs & Electric Buses,OLAELEC
+EV & Auto Ecosystem,EV OEMs & Electric Buses,OLECTRA
+EV & Auto Ecosystem,EV OEMs & Electric Buses,JBMA
+EV & Auto Ecosystem,EV OEMs & Electric Buses,GREAVESCOT
+EV & Auto Ecosystem,EV Batteries & Auto Components,EXIDEIND
+EV & Auto Ecosystem,EV Batteries & Auto Components,ARE&M
+EV & Auto Ecosystem,EV Batteries & Auto Components,MOTHERSON
+EV & Auto Ecosystem,EV Batteries & Auto Components,SONACOMS
+EV & Auto Ecosystem,EV Batteries & Auto Components,UNOMINDA
+EV & Auto Ecosystem,EV Batteries & Auto Components,ENDURANCE
+EV & Auto Ecosystem,EV Batteries & Auto Components,BOSCHLTD
+EV & Auto Ecosystem,EV Batteries & Auto Components,CRAFTSMAN
+EV & Auto Ecosystem,EV Batteries & Auto Components,SUPRAJIT
+EV & Auto Ecosystem,EV Batteries & Auto Components,GABRIEL
+EV & Auto Ecosystem,Bearings & Tyres,SCHAEFFLER
+EV & Auto Ecosystem,Bearings & Tyres,SKFINDIA
+EV & Auto Ecosystem,Bearings & Tyres,MRF
+EV & Auto Ecosystem,Bearings & Tyres,BALKRISIND
+EV & Auto Ecosystem,Bearings & Tyres,APOLLOTYRE
+EV & Auto Ecosystem,Bearings & Tyres,CEATLTD
+EV & Auto Ecosystem,Bearings & Tyres,JKTYRE
+IT Services & ER&D,Tier-1 IT Services,TCS
+IT Services & ER&D,Tier-1 IT Services,INFY
+IT Services & ER&D,Tier-1 IT Services,HCLTECH
+IT Services & ER&D,Tier-1 IT Services,WIPRO
+IT Services & ER&D,Tier-1 IT Services,TECHM
+IT Services & ER&D,Tier-1 IT Services,LTIM
+IT Services & ER&D,Mid-Cap IT & ER&D,PERSISTENT
+IT Services & ER&D,Mid-Cap IT & ER&D,COFORGE
+IT Services & ER&D,Mid-Cap IT & ER&D,MPHASIS
+IT Services & ER&D,Mid-Cap IT & ER&D,LTTS
+IT Services & ER&D,Mid-Cap IT & ER&D,OFSS
+IT Services & ER&D,Mid-Cap IT & ER&D,ZENSARTECH
+IT Services & ER&D,Mid-Cap IT & ER&D,BSOFT
+IT Services & ER&D,Mid-Cap IT & ER&D,SONATSOFTW
+IT Services & ER&D,Mid-Cap IT & ER&D,MASTEK
+Pharma & Life Sciences,Large-Cap Formulations,SUNPHARMA
+Pharma & Life Sciences,Large-Cap Formulations,CIPLA
+Pharma & Life Sciences,Large-Cap Formulations,DRREDDY
+Pharma & Life Sciences,Large-Cap Formulations,TORNTPHARM
+Pharma & Life Sciences,Large-Cap Formulations,LUPIN
+Pharma & Life Sciences,Large-Cap Formulations,AUROPHARMA
+Pharma & Life Sciences,Large-Cap Formulations,ZYDUSLIFE
+Pharma & Life Sciences,Large-Cap Formulations,MANKIND
+Pharma & Life Sciences,Large-Cap Formulations,ALKEM
+Pharma & Life Sciences,CDMO CRAMS & APIs,DIVISLAB
+Pharma & Life Sciences,CDMO CRAMS & APIs,LAURUSLABS
+Pharma & Life Sciences,CDMO CRAMS & APIs,SYNGENE
+Pharma & Life Sciences,CDMO CRAMS & APIs,NEULANDLAB
+Pharma & Life Sciences,CDMO CRAMS & APIs,PPLPHARMA
+Pharma & Life Sciences,CDMO CRAMS & APIs,SUVENPHAR
+Pharma & Life Sciences,CDMO CRAMS & APIs,GLAND
+Pharma & Life Sciences,CDMO CRAMS & APIs,GRANULES
+Pharma & Life Sciences,CDMO CRAMS & APIs,AARTIPHARM
+Pharma & Life Sciences,Specialty & Domestic Pharma,JBCHEPHARM
+Pharma & Life Sciences,Specialty & Domestic Pharma,IPCALAB
+Pharma & Life Sciences,Specialty & Domestic Pharma,AJANTPHARM
+Pharma & Life Sciences,Specialty & Domestic Pharma,ERIS
+Pharma & Life Sciences,Specialty & Domestic Pharma,NATCOPHARM
+Pharma & Life Sciences,Specialty & Domestic Pharma,GLENMARK
+Pharma & Life Sciences,Specialty & Domestic Pharma,BIOCON
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,APOLLOHOSP
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,MAXHEALTH
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,FORTIS
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,MEDANTA
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,NH
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,KIMS
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,ASTERDM
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,YATHARTH
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,RAINBOW
+Hospitals & Diagnostics,Multi-Specialty Hospital Chains,HCG
+Hospitals & Diagnostics,Diagnostic Labs & MedTech,LALPATHLAB
+Hospitals & Diagnostics,Diagnostic Labs & MedTech,METROPOLIS
+Hospitals & Diagnostics,Diagnostic Labs & MedTech,VIJAYA
+Hospitals & Diagnostics,Diagnostic Labs & MedTech,THYROCARE
+Hospitals & Diagnostics,Diagnostic Labs & MedTech,POLYMED
+Banking,Large Private Banks,HDFCBANK
+Banking,Large Private Banks,ICICIBANK
+Banking,Large Private Banks,KOTAKBANK
+Banking,Large Private Banks,AXISBANK
+Banking,Large Private Banks,INDUSINDBK
+Banking,Regional & Mid Private Banks,FEDERALBNK
+Banking,Regional & Mid Private Banks,IDFCFIRSTB
+Banking,Regional & Mid Private Banks,BANDHANBNK
+Banking,Regional & Mid Private Banks,RBLBANK
+Banking,Regional & Mid Private Banks,KARURVYSYA
+Banking,Regional & Mid Private Banks,CUB
+Banking,Regional & Mid Private Banks,CSBBANK
+Banking,Regional & Mid Private Banks,J&KBANK
+Banking,PSU Banks,SBIN
+Banking,PSU Banks,BANKBARODA
+Banking,PSU Banks,PNB
+Banking,PSU Banks,CANBK
+Banking,PSU Banks,UNIONBANK
+Banking,PSU Banks,INDIANB
+Banking,PSU Banks,BANKINDIA
+Banking,PSU Banks,MAHABANK
+Banking,PSU Banks,IOB
+Banking,PSU Banks,CENTRALBK
+Banking,Small Finance Banks,AUBANK
+Banking,Small Finance Banks,EQUITASBNK
+Banking,Small Finance Banks,UJJIVANSFB
+Banking,Small Finance Banks,SURYODAY
+Banking,Small Finance Banks,UTKARSHBNK
+Banking,Small Finance Banks,JSFB
+NBFCs & Microfinance,Consumer & Diversified NBFCs,BAJFINANCE
+NBFCs & Microfinance,Consumer & Diversified NBFCs,BAJAJFINSV
+NBFCs & Microfinance,Consumer & Diversified NBFCs,JIOFIN
+NBFCs & Microfinance,Consumer & Diversified NBFCs,CHOLAFIN
+NBFCs & Microfinance,Consumer & Diversified NBFCs,SHRIRAMFIN
+NBFCs & Microfinance,Consumer & Diversified NBFCs,M&MFIN
+NBFCs & Microfinance,Consumer & Diversified NBFCs,SUNDARMFIN
+NBFCs & Microfinance,Consumer & Diversified NBFCs,LTF
+NBFCs & Microfinance,Consumer & Diversified NBFCs,POONAWALLA
+NBFCs & Microfinance,Gold & Housing Finance,MUTHOOTFIN
+NBFCs & Microfinance,Gold & Housing Finance,MANAPPURAM
+NBFCs & Microfinance,Gold & Housing Finance,IIFL
+NBFCs & Microfinance,Gold & Housing Finance,LICHSGFIN
+NBFCs & Microfinance,Gold & Housing Finance,PNBHOUSING
+NBFCs & Microfinance,Gold & Housing Finance,CANFINHOME
+NBFCs & Microfinance,Gold & Housing Finance,APTUS
+NBFCs & Microfinance,Gold & Housing Finance,HOMEFIRST
+NBFCs & Microfinance,Gold & Housing Finance,AAVAS
+NBFCs & Microfinance,PSU Infra Financiers,PFC
+NBFCs & Microfinance,PSU Infra Financiers,RECLTD
+NBFCs & Microfinance,PSU Infra Financiers,HUDCO
+NBFCs & Microfinance,PSU Infra Financiers,IREDA
+NBFCs & Microfinance,Microfinance,CREDITACC
+NBFCs & Microfinance,Microfinance,SPANDANA
+NBFCs & Microfinance,Microfinance,FUSION
+NBFCs & Microfinance,Microfinance,ARMANFIN
+Capital Markets & WealthTech,Exchanges & Depositories,BSE
+Capital Markets & WealthTech,Exchanges & Depositories,MCX
+Capital Markets & WealthTech,Exchanges & Depositories,CDSL
+Capital Markets & WealthTech,Exchanges & Depositories,CAMS
+Capital Markets & WealthTech,Exchanges & Depositories,KFINTECH
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,ANGELONE
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,MOTILALOFS
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,360ONE
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,NUVAMA
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,ANANDRATHI
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,HDFCAMC
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,NAM-INDIA
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,UTIAMC
+Capital Markets & WealthTech,Brokers AMCs & Wealth Managers,ABSLAMC
+Insurance,Life Insurance,SBILIFE
+Insurance,Life Insurance,HDFCLIFE
+Insurance,Life Insurance,ICICIPRULI
+Insurance,Life Insurance,LICI
+Insurance,Life Insurance,MAXFSL
+Insurance,General & Health Insurance,ICICIGI
+Insurance,General & Health Insurance,STARHEALTH
+Insurance,General & Health Insurance,GODIGIT
+Insurance,General & Health Insurance,GICRE
+Insurance,General & Health Insurance,NIACL
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,SRF
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,DEEPAKNTR
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,NAVINFLUOR
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,FLUOROCHEM
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,PIDILITIND
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,ATUL
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,CLEAN
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,FINEORG
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,AARTIIND
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,ALKYLAMINE
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,BALAMINES
+Chemicals & Agrochemicals,Specialty & Fluorochemicals,GALAXYSURF
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,PIIND
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,UPL
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,COROMANDEL
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,SUMICHEM
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,BAYERCROP
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,RALLIS
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,DHANUKA
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,CHAMBLFERT
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,DEEPAKFERT
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,FACT
+Chemicals & Agrochemicals,Agrochemicals & Fertilizers,RCF
+Metals Mining & Pipes,Ferrous Steel,TATASTEEL
+Metals Mining & Pipes,Ferrous Steel,JSWSTEEL
+Metals Mining & Pipes,Ferrous Steel,JINDALSTEL
+Metals Mining & Pipes,Ferrous Steel,SAIL
+Metals Mining & Pipes,Ferrous Steel,JSL
+Metals Mining & Pipes,Ferrous Steel,GPIL
+Metals Mining & Pipes,Ferrous Steel,SHYAMMETL
+Metals Mining & Pipes,Non-Ferrous & Mining,HINDALCO
+Metals Mining & Pipes,Non-Ferrous & Mining,VEDL
+Metals Mining & Pipes,Non-Ferrous & Mining,NATIONALUM
+Metals Mining & Pipes,Non-Ferrous & Mining,HINDCOPPER
+Metals Mining & Pipes,Non-Ferrous & Mining,NMDC
+Metals Mining & Pipes,Non-Ferrous & Mining,COALINDIA
+Metals Mining & Pipes,Non-Ferrous & Mining,MOIL
+Metals Mining & Pipes,Steel & Plastic Pipes,APLAPOLLO
+Metals Mining & Pipes,Steel & Plastic Pipes,RATNAMANI
+Metals Mining & Pipes,Steel & Plastic Pipes,WELCORP
+Metals Mining & Pipes,Steel & Plastic Pipes,JINDALSAW
+Metals Mining & Pipes,Steel & Plastic Pipes,ASTRAL
+Metals Mining & Pipes,Steel & Plastic Pipes,SUPREMEIND
+Metals Mining & Pipes,Steel & Plastic Pipes,FINPIPE
+Metals Mining & Pipes,Steel & Plastic Pipes,PRINCEPIPE
+Oil Gas & Petrochemicals,Upstream & Refining,RELIANCE
+Oil Gas & Petrochemicals,Upstream & Refining,ONGC
+Oil Gas & Petrochemicals,Upstream & Refining,OIL
+Oil Gas & Petrochemicals,Upstream & Refining,IOC
+Oil Gas & Petrochemicals,Upstream & Refining,BPCL
+Oil Gas & Petrochemicals,Upstream & Refining,HINDPETRO
+Oil Gas & Petrochemicals,Upstream & Refining,MRPL
+Oil Gas & Petrochemicals,Upstream & Refining,CHENNPETRO
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,GAIL
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,PETRONET
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,IGL
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,MGL
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,GUJGASLTD
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,ATGL
+Oil Gas & Petrochemicals,Gas Transmission & City Gas,GSPL
+Infrastructure & EPC,Heavy EPC & Civil Engineering,LT
+Infrastructure & EPC,Heavy EPC & Civil Engineering,NCC
+Infrastructure & EPC,Heavy EPC & Civil Engineering,KPIL
+Infrastructure & EPC,Heavy EPC & Civil Engineering,KEC
+Infrastructure & EPC,Heavy EPC & Civil Engineering,NBCC
+Infrastructure & EPC,Heavy EPC & Civil Engineering,ENGINERSIN
+Infrastructure & EPC,Heavy EPC & Civil Engineering,AFCONS
+Infrastructure & EPC,Heavy EPC & Civil Engineering,ITDCEM
+Infrastructure & EPC,Roads Highways & Urban Infra,IRB
+Infrastructure & EPC,Roads Highways & Urban Infra,PNCINFRA
+Infrastructure & EPC,Roads Highways & Urban Infra,KNRCON
+Infrastructure & EPC,Roads Highways & Urban Infra,HGINFRA
+Infrastructure & EPC,Roads Highways & Urban Infra,AHLUCONT
+Infrastructure & EPC,Roads Highways & Urban Infra,GRINFRA
+Infrastructure & EPC,Roads Highways & Urban Infra,ASHOKA
+Real Estate & REITs,Residential & Commercial Developers,DLF
+Real Estate & REITs,Residential & Commercial Developers,LODHA
+Real Estate & REITs,Residential & Commercial Developers,GODREJPROP
+Real Estate & REITs,Residential & Commercial Developers,OBEROIRLTY
+Real Estate & REITs,Residential & Commercial Developers,PRESTIGE
+Real Estate & REITs,Residential & Commercial Developers,BRIGADE
+Real Estate & REITs,Residential & Commercial Developers,PHOENIXLTD
+Real Estate & REITs,Residential & Commercial Developers,SOBHA
+Real Estate & REITs,Residential & Commercial Developers,SUNTECK
+Real Estate & REITs,Residential & Commercial Developers,MAHLIFE
+Real Estate & REITs,Residential & Commercial Developers,SIGNATURE
+Real Estate & REITs,Listed REITs,EMBASSY
+Real Estate & REITs,Listed REITs,MINDSPACE
+Real Estate & REITs,Listed REITs,BIRET
+Real Estate & REITs,Listed REITs,NXST
+Cement & Building Materials,Cement Manufacturers,ULTRACEMCO
+Cement & Building Materials,Cement Manufacturers,AMBUJACEM
+Cement & Building Materials,Cement Manufacturers,SHREECEM
+Cement & Building Materials,Cement Manufacturers,GRASIM
+Cement & Building Materials,Cement Manufacturers,ACC
+Cement & Building Materials,Cement Manufacturers,DALBHARAT
+Cement & Building Materials,Cement Manufacturers,JKCEMENT
+Cement & Building Materials,Cement Manufacturers,RAMCOCEM
+Cement & Building Materials,Cement Manufacturers,BIRLACORPN
+Cement & Building Materials,Cement Manufacturers,NUVOCO
+Cement & Building Materials,Cement Manufacturers,INDIACEM
+Cement & Building Materials,Tiles Sanitaryware & Plywood,KAJARIACER
+Cement & Building Materials,Tiles Sanitaryware & Plywood,SOMANYCERA
+Cement & Building Materials,Tiles Sanitaryware & Plywood,CERA
+Cement & Building Materials,Tiles Sanitaryware & Plywood,CENTURYPLY
+Cement & Building Materials,Tiles Sanitaryware & Plywood,GREENPANEL
+Cement & Building Materials,Tiles Sanitaryware & Plywood,GREENPLY
+Consumer Discretionary & Retail,Apparel & Value Retail,TRENT
+Consumer Discretionary & Retail,Apparel & Value Retail,DMART
+Consumer Discretionary & Retail,Apparel & Value Retail,ABFRL
+Consumer Discretionary & Retail,Apparel & Value Retail,VMART
+Consumer Discretionary & Retail,Apparel & Value Retail,SHOPERSTOP
+Consumer Discretionary & Retail,Apparel & Value Retail,VEDANTFASH
+Consumer Discretionary & Retail,Apparel & Value Retail,ARVINDFASN
+Consumer Discretionary & Retail,Jewellery & Luxury,TITAN
+Consumer Discretionary & Retail,Jewellery & Luxury,KALYANKJIL
+Consumer Discretionary & Retail,Jewellery & Luxury,SENCO
+Consumer Discretionary & Retail,Jewellery & Luxury,PCJEWELLER
+Consumer Discretionary & Retail,Jewellery & Luxury,ETHOSLTD
+Consumer Discretionary & Retail,Footwear & Luggage,BATAINDIA
+Consumer Discretionary & Retail,Footwear & Luggage,METROBRAND
+Consumer Discretionary & Retail,Footwear & Luggage,RELAXO
+Consumer Discretionary & Retail,Footwear & Luggage,CAMPUS
+Consumer Discretionary & Retail,Footwear & Luggage,VIPIND
+Consumer Discretionary & Retail,Footwear & Luggage,SAFARI
+Consumer Discretionary & Retail,Home Appliances & FMEG,VOLTAS
+Consumer Discretionary & Retail,Home Appliances & FMEG,BLUESTARCO
+Consumer Discretionary & Retail,Home Appliances & FMEG,HAVELLS
+Consumer Discretionary & Retail,Home Appliances & FMEG,CROMPTON
+Consumer Discretionary & Retail,Home Appliances & FMEG,WHIRLPOOL
+Consumer Discretionary & Retail,Home Appliances & FMEG,TTKPRESTIG
+Consumer Discretionary & Retail,Home Appliances & FMEG,VGUARD
+Consumer Discretionary & Retail,Home Appliances & FMEG,SYMPHONY
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,ETERNAL
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,SWIGGY
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,NYKAA
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,POLICYBZR
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,PAYTM
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,INDIAMART
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,JUSTDIAL
+Consumer Internet & QSR,Quick Commerce & Consumer Tech,CARTRADE
+Consumer Internet & QSR,Quick Service Restaurants,JUBLFOOD
+Consumer Internet & QSR,Quick Service Restaurants,DEVYANI
+Consumer Internet & QSR,Quick Service Restaurants,WESTLIFE
+Consumer Internet & QSR,Quick Service Restaurants,SAPPHIRE
+Consumer Internet & QSR,Quick Service Restaurants,RBA
+FMCG Staples & Beverages,Personal Care & Staples,HINDUNILVR
+FMCG Staples & Beverages,Personal Care & Staples,ITC
+FMCG Staples & Beverages,Personal Care & Staples,GODREJCP
+FMCG Staples & Beverages,Personal Care & Staples,DABUR
+FMCG Staples & Beverages,Personal Care & Staples,MARICO
+FMCG Staples & Beverages,Personal Care & Staples,COLPAL
+FMCG Staples & Beverages,Personal Care & Staples,EMAMILTD
+FMCG Staples & Beverages,Personal Care & Staples,PGHH
+FMCG Staples & Beverages,Personal Care & Staples,GILLETTE
+FMCG Staples & Beverages,Personal Care & Staples,JYOTHYLAB
+FMCG Staples & Beverages,Packaged Foods & Dairy,NESTLEIND
+FMCG Staples & Beverages,Packaged Foods & Dairy,BRITANNIA
+FMCG Staples & Beverages,Packaged Foods & Dairy,TATACONSUM
+FMCG Staples & Beverages,Packaged Foods & Dairy,VBL
+FMCG Staples & Beverages,Packaged Foods & Dairy,BIKAJI
+FMCG Staples & Beverages,Packaged Foods & Dairy,AWL
+FMCG Staples & Beverages,Packaged Foods & Dairy,PATANJALI
+FMCG Staples & Beverages,Packaged Foods & Dairy,HATSUN
+FMCG Staples & Beverages,Packaged Foods & Dairy,DODLA
+FMCG Staples & Beverages,Packaged Foods & Dairy,HERITGFOOD
+FMCG Staples & Beverages,Alcoholic Beverages,UNITDSPR
+FMCG Staples & Beverages,Alcoholic Beverages,UBL
+FMCG Staples & Beverages,Alcoholic Beverages,RADICO
+FMCG Staples & Beverages,Alcoholic Beverages,TI
+FMCG Staples & Beverages,Alcoholic Beverages,SULA
+Hotels Aviation & Tourism,Hotels & Hospitality,INDHOTEL
+Hotels Aviation & Tourism,Hotels & Hospitality,EIHOTEL
+Hotels Aviation & Tourism,Hotels & Hospitality,CHALET
+Hotels Aviation & Tourism,Hotels & Hospitality,LEMONTREE
+Hotels Aviation & Tourism,Hotels & Hospitality,SAMHI
+Hotels Aviation & Tourism,Hotels & Hospitality,JUNIPER
+Hotels Aviation & Tourism,Hotels & Hospitality,TAJGVK
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,INDIGO
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,GMRAIRPORT
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,IRCTC
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,IXIGO
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,EASEMYTRIP
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,BLS
+Hotels Aviation & Tourism,Aviation Airports & Travel Tech,THOMASCOOK
+Logistics Ports & Shipping,Ports & Maritime,ADANIPORTS
+Logistics Ports & Shipping,Ports & Maritime,JSWINFRA
+Logistics Ports & Shipping,Ports & Maritime,GPPL
+Logistics Ports & Shipping,Ports & Maritime,SCI
+Logistics Ports & Shipping,Ports & Maritime,GESHIP
+Logistics Ports & Shipping,Ports & Maritime,DREDGECORP
+Logistics Ports & Shipping,Rail Road & Express Logistics,CONCOR
+Logistics Ports & Shipping,Rail Road & Express Logistics,DELHIVERY
+Logistics Ports & Shipping,Rail Road & Express Logistics,BLUEDART
+Logistics Ports & Shipping,Rail Road & Express Logistics,TCI
+Logistics Ports & Shipping,Rail Road & Express Logistics,TCIEXP
+Logistics Ports & Shipping,Rail Road & Express Logistics,VRLLOG
+Logistics Ports & Shipping,Rail Road & Express Logistics,MAHLOG
+Logistics Ports & Shipping,Rail Road & Express Logistics,ALLCARGO
+Logistics Ports & Shipping,Rail Road & Express Logistics,GATEWAY
+Telecom & Connectivity,Telecom Operators & Towers,BHARTIARTL
+Telecom & Connectivity,Telecom Operators & Towers,INDUSTOWER
+Telecom & Connectivity,Telecom Operators & Towers,IDEA
+Telecom & Connectivity,Telecom Operators & Towers,BHARTIHEXA
+Telecom & Connectivity,Telecom Equipment & Optical Fiber,HFCL
+Telecom & Connectivity,Telecom Equipment & Optical Fiber,TEJASNET
+Telecom & Connectivity,Telecom Equipment & Optical Fiber,ITI
+Telecom & Connectivity,Telecom Equipment & Optical Fiber,STLTECH
+Telecom & Connectivity,Telecom Equipment & Optical Fiber,VINDHYATEL
+Textiles & Apparel,Apparel & Garment Exporters,PAGEIND
+Textiles & Apparel,Apparel & Garment Exporters,KPRMILL
+Textiles & Apparel,Apparel & Garment Exporters,GOKEX
+Textiles & Apparel,Apparel & Garment Exporters,RAYMOND
+Textiles & Apparel,Apparel & Garment Exporters,RAYMONDLSL
+Textiles & Apparel,Apparel & Garment Exporters,ARVIND
+Textiles & Apparel,Apparel & Garment Exporters,SPAL
+Textiles & Apparel,Apparel & Garment Exporters,PEARLGLOBL
+Textiles & Apparel,Home & Technical Textiles,TRIDENT
+Textiles & Apparel,Home & Technical Textiles,WELSPUNLIV
+Textiles & Apparel,Home & Technical Textiles,VTL
+Textiles & Apparel,Home & Technical Textiles,KITEX
+Textiles & Apparel,Home & Technical Textiles,GARFIBRES
+Textiles & Apparel,Home & Technical Textiles,INDOCOUNT
+Textiles & Apparel,Home & Technical Textiles,SUTLEJTEX
+Water Recycling & ESG,Water Treatment & Desalination,WABAG
+Water Recycling & ESG,Water Treatment & Desalination,IONEXCHANG
+Water Recycling & ESG,Water Treatment & Desalination,EMS
+Water Recycling & ESG,Water Treatment & Desalination,VPRPL
+Water Recycling & ESG,Water Treatment & Desalination,JASH
+Water Recycling & ESG,Recycling & Waste Management,GRAVITA
+Water Recycling & ESG,Recycling & Waste Management,POCL
+Water Recycling & ESG,Recycling & Waste Management,ANTONY
+Water Recycling & ESG,Recycling & Waste Management,TINNARUBR
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,SUNTV
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,ZEEL
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,PVRINOX
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,NETWORK18
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,SAREGAMA
+Media Gaming & Entertainment,Broadcasters Multiplexes & Music,TIPSINDLTD
+Media Gaming & Entertainment,Gaming & Digital Media,NAZARA
+Media Gaming & Entertainment,Gaming & Digital Media,DELTACORP
+Media Gaming & Entertainment,Gaming & Digital Media,DBCORP
+Media Gaming & Entertainment,Gaming & Digital Media,JAGRAN
+Industrial Engineering & Services,Industrial Consumables & Pumps,GRINDWELL
+Industrial Engineering & Services,Industrial Consumables & Pumps,CARBORUNIV
+Industrial Engineering & Services,Industrial Consumables & Pumps,AIAENG
+Industrial Engineering & Services,Industrial Consumables & Pumps,VESUVIUS
+Industrial Engineering & Services,Industrial Consumables & Pumps,ELECON
+Industrial Engineering & Services,Industrial Consumables & Pumps,KIRLOSBROS
+Industrial Engineering & Services,Industrial Consumables & Pumps,KSB
+Industrial Engineering & Services,Packaging & Paper,EPL
+Industrial Engineering & Services,Packaging & Paper,UFLEX
+Industrial Engineering & Services,Packaging & Paper,TCPLPACK
+Industrial Engineering & Services,Packaging & Paper,HUHTAMAKI
+Industrial Engineering & Services,Packaging & Paper,JKPAPER
+Industrial Engineering & Services,Packaging & Paper,WESTCSTPAP
+Industrial Engineering & Services,Packaging & Paper,ANDHRAPAP
+Industrial Engineering & Services,B2B Staffing & Business Services,QUESS
+Industrial Engineering & Services,B2B Staffing & Business Services,TEAMLEASE
+Industrial Engineering & Services,B2B Staffing & Business Services,SIS
+Industrial Engineering & Services,B2B Staffing & Business Services,CMSINFO
+Industrial Engineering & Services,B2B Staffing & Business Services,AWFIS
