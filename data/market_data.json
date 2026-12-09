@@ -1,0 +1,386 @@
+{
+  "updated_at": "09 Dec 2026, 07:27 PM IST",
+  "source": "NSE EOD Bhavcopy (2026-12-09)",
+  "market_status": "Closed (EOD)",
+  "summary": {
+    "themes": 4,
+    "subthemes": 8,
+    "stocks": 20,
+    "advancers": 6,
+    "decliners": 14
+  },
+  "themes": [
+    {
+      "name": "Semiconductors",
+      "subtheme_count": 2,
+      "stock_count": 6,
+      "r1d": 1.65,
+      "r1w": 3.19,
+      "r1m": 2.9,
+      "r3m": -3.77,
+      "r6m": -4.56,
+      "advancers": 3,
+      "decliners": 3,
+      "leader": "TATAELXSI",
+      "subthemes": [
+        {
+          "name": "Design & Fab IP",
+          "count": 2,
+          "r1d": 6.12,
+          "r1w": 11.53,
+          "r1m": 8.62,
+          "r3m": 9.83,
+          "r6m": -11.96,
+          "advancers": 2,
+          "decliners": 0,
+          "leader": "TATAELXSI",
+          "stocks": [
+            {
+              "symbol": "TATAELXSI",
+              "price": 4180.0,
+              "volume": 2020950,
+              "r1d": 6.44,
+              "r1w": 9.0,
+              "r1m": 8.43,
+              "r3m": 17.48,
+              "r6m": -1.77
+            },
+            {
+              "symbol": "KPITTECH",
+              "price": 588.0,
+              "volume": 10051820,
+              "r1d": 5.8,
+              "r1w": 14.06,
+              "r1m": 8.8,
+              "r3m": 2.18,
+              "r6m": -22.15
+            }
+          ]
+        },
+        {
+          "name": "OSAT & Packaging",
+          "count": 4,
+          "r1d": -0.59,
+          "r1w": -0.98,
+          "r1m": 0.04,
+          "r3m": -10.57,
+          "r6m": -0.87,
+          "advancers": 1,
+          "decliners": 3,
+          "leader": "CGPOWER",
+          "stocks": [
+            {
+              "symbol": "CGPOWER",
+              "price": 810.0,
+              "volume": 1801942,
+              "r1d": 0.01,
+              "r1w": -0.98,
+              "r1m": 4.79,
+              "r3m": -9.09,
+              "r6m": -10.34
+            },
+            {
+              "symbol": "SYRMA",
+              "price": 1660.6,
+              "volume": 947388,
+              "r1d": -0.38,
+              "r1w": 4.18,
+              "r1m": 13.79,
+              "r3m": 13.95,
+              "r6m": 38.25
+            },
+            {
+              "symbol": "MOSCHIP",
+              "price": 164.29,
+              "volume": 654118,
+              "r1d": -0.97,
+              "r1w": -7.46,
+              "r1m": -2.39,
+              "r3m": -22.59,
+              "r6m": -21.05
+            },
+            {
+              "symbol": "KAYNES",
+              "price": 2715.0,
+              "volume": 492700,
+              "r1d": -1.02,
+              "r1w": 0.33,
+              "r1m": -16.02,
+              "r3m": -24.54,
+              "r6m": -10.32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Renewables & Solar",
+      "subtheme_count": 2,
+      "stock_count": 4,
+      "r1d": -0.99,
+      "r1w": 1.37,
+      "r1m": 0.24,
+      "r3m": -12.2,
+      "r6m": -23.65,
+      "advancers": 1,
+      "decliners": 3,
+      "leader": "SHAKTIPUMP",
+      "subthemes": [
+        {
+          "name": "Solar EPC & Pumps",
+          "count": 2,
+          "r1d": -0.2,
+          "r1w": 1.31,
+          "r1m": 4.8,
+          "r3m": -11.18,
+          "r6m": -25.15,
+          "advancers": 1,
+          "decliners": 1,
+          "leader": "SHAKTIPUMP",
+          "stocks": [
+            {
+              "symbol": "SHAKTIPUMP",
+              "price": 367.25,
+              "volume": 472742,
+              "r1d": 0.07,
+              "r1w": 4.33,
+              "r1m": 5.33,
+              "r3m": -22.36,
+              "r6m": -29.07
+            },
+            {
+              "symbol": "KPIGREEN",
+              "price": 307.0,
+              "volume": 404963,
+              "r1d": -0.47,
+              "r1w": -1.71,
+              "r1m": 4.28,
+              "r3m": 0.0,
+              "r6m": -21.23
+            }
+          ]
+        },
+        {
+          "name": "Solar Modules & Cells",
+          "count": 2,
+          "r1d": -1.79,
+          "r1w": 1.43,
+          "r1m": -4.33,
+          "r3m": -13.22,
+          "r6m": -22.14,
+          "advancers": 0,
+          "decliners": 2,
+          "leader": "PREMIERENE",
+          "stocks": [
+            {
+              "symbol": "PREMIERENE",
+              "price": 834.0,
+              "volume": 514321,
+              "r1d": -0.95,
+              "r1w": 1.58,
+              "r1m": -6.29,
+              "r3m": -16.77,
+              "r6m": -23.52
+            },
+            {
+              "symbol": "WAAREEENER",
+              "price": 2380.0,
+              "volume": 586289,
+              "r1d": -2.62,
+              "r1w": 1.28,
+              "r1m": -2.38,
+              "r3m": -9.68,
+              "r6m": -20.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defence",
+      "subtheme_count": 3,
+      "stock_count": 8,
+      "r1d": -1.36,
+      "r1w": 1.54,
+      "r1m": 5.97,
+      "r3m": -6.56,
+      "r6m": -1.69,
+      "advancers": 2,
+      "decliners": 6,
+      "leader": "BEL",
+      "subthemes": [
+        {
+          "name": "Shipbuilding",
+          "count": 2,
+          "r1d": 0.12,
+          "r1w": 1.63,
+          "r1m": -0.13,
+          "r3m": -22.44,
+          "r6m": -18.52,
+          "advancers": 1,
+          "decliners": 1,
+          "leader": "COCHINSHIP",
+          "stocks": [
+            {
+              "symbol": "COCHINSHIP",
+              "price": 1148.9,
+              "volume": 2015472,
+              "r1d": 0.52,
+              "r1w": 1.4,
+              "r1m": -5.83,
+              "r3m": -23.36,
+              "r6m": -18.35
+            },
+            {
+              "symbol": "MAZDOCK",
+              "price": 1942.5,
+              "volume": 1405915,
+              "r1d": -0.28,
+              "r1w": 1.86,
+              "r1m": 5.57,
+              "r3m": -21.52,
+              "r6m": -18.69
+            }
+          ]
+        },
+        {
+          "name": "Aerospace & Electronics",
+          "count": 4,
+          "r1d": -1.72,
+          "r1w": 1.06,
+          "r1m": 7.73,
+          "r3m": 0.42,
+          "r6m": 3.05,
+          "advancers": 1,
+          "decliners": 3,
+          "leader": "BEL",
+          "stocks": [
+            {
+              "symbol": "BEL",
+              "price": 411.7,
+              "volume": 10907194,
+              "r1d": 0.6,
+              "r1w": -1.39,
+              "r1m": 3.96,
+              "r3m": 1.57,
+              "r6m": -0.3
+            },
+            {
+              "symbol": "HAL",
+              "price": 5438.0,
+              "volume": 563752,
+              "r1d": -1.22,
+              "r1w": -0.4,
+              "r1m": 9.2,
+              "r3m": 11.99,
+              "r6m": 28.32
+            },
+            {
+              "symbol": "ASTRAZEN",
+              "price": 6081.0,
+              "volume": 40078,
+              "r1d": -2.05,
+              "r1w": 0.53,
+              "r1m": -4.59,
+              "r3m": -12.43,
+              "r6m": -27.12
+            },
+            {
+              "symbol": "DATAPATTNS",
+              "price": 4609.9,
+              "volume": 2201679,
+              "r1d": -4.2,
+              "r1w": 5.49,
+              "r1m": 22.35,
+              "r3m": 0.54,
+              "r6m": 11.32
+            }
+          ]
+        },
+        {
+          "name": "Ammunition & Systems",
+          "count": 2,
+          "r1d": -2.12,
+          "r1w": 2.44,
+          "r1m": 8.54,
+          "r3m": -4.63,
+          "r6m": 5.64,
+          "advancers": 0,
+          "decliners": 2,
+          "leader": "SOLARINDS",
+          "stocks": [
+            {
+              "symbol": "SOLARINDS",
+              "price": 20200.0,
+              "volume": 108957,
+              "r1d": -0.25,
+              "r1w": -0.49,
+              "r1m": 8.56,
+              "r3m": -5.81,
+              "r6m": 11.52
+            },
+            {
+              "symbol": "BHARATFORG",
+              "price": 1888.5,
+              "volume": 2633854,
+              "r1d": -4.0,
+              "r1w": 5.36,
+              "r1m": 8.53,
+              "r3m": -3.45,
+              "r6m": -0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Power & Grid",
+      "subtheme_count": 1,
+      "stock_count": 2,
+      "r1d": -1.68,
+      "r1w": -1.99,
+      "r1m": 5.5,
+      "r3m": -4.54,
+      "r6m": 3.17,
+      "advancers": 0,
+      "decliners": 2,
+      "leader": "SIEMENS",
+      "subthemes": [
+        {
+          "name": "Transformers & T&D",
+          "count": 2,
+          "r1d": -1.68,
+          "r1w": -1.99,
+          "r1m": 5.5,
+          "r3m": -4.54,
+          "r6m": 3.17,
+          "advancers": 0,
+          "decliners": 2,
+          "leader": "SIEMENS",
+          "stocks": [
+            {
+              "symbol": "SIEMENS",
+              "price": 3680.0,
+              "volume": 125817,
+              "r1d": -0.44,
+              "r1w": -1.85,
+              "r1m": 3.37,
+              "r3m": -7.47,
+              "r6m": 1.55
+            },
+            {
+              "symbol": "ABB",
+              "price": 7291.0,
+              "volume": 224811,
+              "r1d": -2.91,
+              "r1w": -2.13,
+              "r1m": 7.63,
+              "r3m": -1.61,
+              "r6m": 4.79
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
