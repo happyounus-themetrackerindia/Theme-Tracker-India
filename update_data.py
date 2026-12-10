@@ -34,28 +34,22 @@ WIKI_HEADERS = {
 
 THEME_ALIAS_MAP = {
     "Education & Digital Learning": "Education & EdTech",
-    "Chemicals & Agrochemicals": "Chemicals & Agrochemicals",
 }
 
 YF_INDUSTRY_MAP = {
-    # Education & EdTech
     "education-training-services": ("Education & EdTech", "EdTech & Test Prep Platforms"),
     "publishing": ("Education & EdTech", "Corporate Skilling Schools & Publishing"),
-    # Semiconductors & Electronics
     "semiconductors": ("Semiconductors & Electronics", "OSAT & Chip Packaging"),
     "semiconductor-equipment-materials": ("Semiconductors & Electronics", "OSAT & Chip Packaging"),
     "electronic-components": ("Semiconductors & Electronics", "EMS & Contract Manufacturing"),
     "consumer-electronics": ("Semiconductors & Electronics", "EMS & Contract Manufacturing"),
     "scientific-technical-instruments": ("Semiconductors & Electronics", "Semiconductor Design & Embedded IP"),
-    # AI Cloud & Data Centers
     "computer-hardware": ("AI Cloud & Data Centers", "AI Servers & Cloud Infra"),
     "software-infrastructure": ("AI Cloud & Data Centers", "AI Servers & Cloud Infra"),
     "software-application": ("AI Cloud & Data Centers", "Digital Platforms & Enterprise SaaS"),
     "internet-content-information": ("Consumer Internet & QSR", "Quick Commerce & Consumer Tech"),
     "internet-retail": ("Consumer Internet & QSR", "Quick Commerce & Consumer Tech"),
-    # Defence & SpaceTech
     "aerospace-defense": ("India Defence & SpaceTech", "Aerospace & Defence Electronics"),
-    # Power, Grid & Renewables
     "electrical-equipment-parts": ("Power Grid & Smart Meters", "Transformers & HV T&D"),
     "utilities-regulated-electric": ("Power Grid & Smart Meters", "Power Generation & Utilities"),
     "utilities-independent-power-producers": ("Power Grid & Smart Meters", "Power Generation & Utilities"),
@@ -63,15 +57,12 @@ YF_INDUSTRY_MAP = {
     "utilities-regulated-gas": ("Oil Gas & Petrochemicals", "Gas Transmission & City Gas"),
     "utilities-renewable": ("Renewables & Clean Energy", "Solar Pumps & EPC"),
     "solar": ("Renewables & Clean Energy", "Solar Modules Cells & Glass"),
-    # EV & Auto Ecosystem
     "auto-manufacturers": ("EV & Auto Ecosystem", "Passenger & 2W OEMs"),
     "auto-parts": ("EV & Auto Ecosystem", "EV Batteries & Auto Components"),
     "auto-truck-dealerships": ("EV & Auto Ecosystem", "Commercial Vehicles & Tractors"),
     "recreational-vehicles": ("EV & Auto Ecosystem", "Passenger & 2W OEMs"),
-    # IT Services & ER&D
     "information-technology-services": ("IT Services & ER&D", "Mid-Cap IT & ER&D"),
     "consulting-services": ("IT Services & ER&D", "Mid-Cap IT & ER&D"),
-    # Pharma, Hospitals & Diagnostics
     "biotechnology": ("Pharma & Life Sciences", "CDMO CRAMS & APIs"),
     "drug-manufacturers-general": ("Pharma & Life Sciences", "Large-Cap Formulations"),
     "drug-manufacturers-specialty-generic": ("Pharma & Life Sciences", "Specialty & Domestic Pharma"),
@@ -81,7 +72,6 @@ YF_INDUSTRY_MAP = {
     "medical-instruments-supplies": ("Hospitals & Diagnostics", "Diagnostic Labs & MedTech"),
     "medical-distribution": ("Pharma & Life Sciences", "Specialty & Domestic Pharma"),
     "health-information-services": ("Hospitals & Diagnostics", "Diagnostic Labs & MedTech"),
-    # Banking, NBFCs, Fintech, Capital Markets & Insurance
     "banks-regional": ("Banking", "Regional & Mid Private Banks"),
     "banks-diversified": ("Banking", "Large Private Banks"),
     "credit-services": ("Fintech & Digital Payments", "Digital Payments & Merchant Tech"),
@@ -97,7 +87,6 @@ YF_INDUSTRY_MAP = {
     "insurance-reinsurance": ("Insurance", "General & Health Insurance"),
     "insurance-brokers": ("Fintech & Digital Payments", "InsurTech LendingTech & Wealth Infra"),
     "healthcare-plans": ("Insurance", "General & Health Insurance"),
-    # Chemicals, Agri-Inputs, Metals & Oil/Gas
     "specialty-chemicals": ("Chemicals & Agrochemicals", "Specialty & Fluorochemicals"),
     "chemicals": ("Chemicals & Agrochemicals", "Specialty & Fluorochemicals"),
     "agricultural-inputs": ("Agri-Inputs Seeds & Aquaculture", "Agrochemicals Seeds & Fertilizers"),
@@ -117,7 +106,6 @@ YF_INDUSTRY_MAP = {
     "oil-gas-midstream": ("Oil Gas & Petrochemicals", "Gas Transmission & City Gas"),
     "oil-gas-equipment-services": ("Oil Gas & Petrochemicals", "Upstream & Refining"),
     "oil-gas-drilling": ("Oil Gas & Petrochemicals", "Upstream & Refining"),
-    # Infrastructure, Real Estate, Cement & Paints/Home Decor
     "engineering-construction": ("Infrastructure & EPC", "Heavy EPC & Civil Engineering"),
     "real-estate-development": ("Real Estate & REITs", "Residential & Commercial Developers"),
     "real-estate-services": ("Real Estate & REITs", "Residential & Commercial Developers"),
@@ -127,7 +115,6 @@ YF_INDUSTRY_MAP = {
     "reit-diversified": ("Real Estate & REITs", "Listed REITs"),
     "building-materials": ("Cement & Building Materials", "Cement Manufacturers"),
     "building-products-equipment": ("Paints Tiles & Home Decor", "Tiles Sanitaryware & Wood Panels"),
-    # Consumer, Retail, QSR & FMCG
     "apparel-retail": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
     "department-stores": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
     "discount-stores": ("Consumer Discretionary & Retail", "Apparel & Value Retail"),
@@ -145,7 +132,6 @@ YF_INDUSTRY_MAP = {
     "beverages-brewers": ("FMCG Staples & Beverages", "Alcoholic Beverages"),
     "beverages-wineries-distilleries": ("FMCG Staples & Beverages", "Alcoholic Beverages"),
     "tobacco": ("FMCG Staples & Beverages", "Personal Care & Staples"),
-    # Hotels, Aviation & Logistics
     "lodging": ("Hotels Aviation & Tourism", "Hotels & Hospitality"),
     "resorts-casinos": ("Hotels Aviation & Tourism", "Hotels & Hospitality"),
     "airlines": ("Hotels Aviation & Tourism", "Aviation Airports & Travel Tech"),
@@ -154,7 +140,6 @@ YF_INDUSTRY_MAP = {
     "railroads": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
     "integrated-freight-logistics": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
     "trucking": ("Logistics Ports & Shipping", "Rail Road & Express Logistics"),
-    # Telecom, Textiles, Water/ESG, Media, Packaging & Industrials
     "telecom-services": ("Telecom & Connectivity", "Telecom Operators & Towers"),
     "communication-equipment": ("Telecom & Connectivity", "Telecom Equipment & Optical Fiber"),
     "apparel-manufacturing": ("Textiles & Apparel", "Apparel & Garment Exporters"),
@@ -198,7 +183,6 @@ SCORED_SUBTHEMES = [
         "phrases": {
             "digital signature": 10, "certifying authority": 10, "pki": 10, "public key infrastructure": 10,
             "digital trust": 10, "emudhra": 10, "protean": 10, "e-governance": 9, "digital identity": 10,
-            "authentication": 8, "payment infrastructure": 8,
         },
         "threshold": 7,
     },
@@ -219,7 +203,7 @@ SCORED_SUBTHEMES = [
         "allowed_ik": set(),
         "phrases": {
             "insurtech": 10, "insurance aggregator": 10, "policybazaar": 10, "paisabazaar": 10,
-            "registrar and transfer agent": 10, "rta": 8, "mutual fund servicing": 10, "digital lending": 9,
+            "registrar and transfer agent": 10, "mutual fund servicing": 10, "digital lending": 9,
         },
         "threshold": 8,
     },
@@ -239,7 +223,6 @@ SCORED_SUBTHEMES = [
         "allowed_ik": set(),
         "phrases": {
             "industrial automation": 10, "robotics": 10, "process automation": 9, "control system": 8,
-            "cnc": 8, "precision engineering": 8, "gearbox": 8,
         },
         "threshold": 8,
     },
@@ -282,7 +265,7 @@ SCORED_SUBTHEMES = [
         "allowed_ik": set(),
         "phrases": {
             "shrimp": 10, "aquaculture": 10, "prawn": 10, "fish feed": 10, "poultry": 10,
-            "basmati": 10, "rice": 8, "animal feed": 9,
+            "basmati": 10, "animal feed": 9,
         },
         "threshold": 8,
     },
@@ -340,7 +323,7 @@ SCORED_SUBTHEMES = [
         "allowed_ik": set(),
         "phrases": {
             "electronics manufacturing services": 10, "ems": 9, "printed circuit board": 10,
-            "pcb": 9, "contract manufacturing": 8, "consumer electronics": 7,
+            "pcb": 9, "contract manufacturing": 8,
         },
         "threshold": 8,
     },
@@ -511,7 +494,7 @@ def save_profiles_cache(cache: dict):
 def fetch_nse_equity_names() -> dict:
     url = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp = requests.get(url, headers=HEADERS, timeout=15)
         if resp.status_code != 200:
             return {}
         df = pd.read_csv(io.StringIO(resp.text))
@@ -524,7 +507,6 @@ def fetch_nse_equity_names() -> dict:
             cname = str(row["NAME OF COMPANY"]).strip()
             if sym and cname:
                 name_map[sym] = cname
-        print(f"Loaded {len(name_map)} official NSE company names from EQUITY_L.csv")
         return name_map
     except Exception as e:
         print(f"EQUITY_L.csv skip: {e}")
@@ -583,11 +565,6 @@ def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, day
     newly_added_symbols = known_universe - meta["symbols"]
     mode_upgraded = INCLUDE_ALL_NSE_EQUITIES and not meta["all_eq"]
 
-    if mode_upgraded:
-        print("Upgrading cache to include all NSE EQ/BE/BZ equities...")
-    elif newly_added_symbols:
-        print(f"Detected {len(newly_added_symbols)} new NSE symbols. Backfilling...")
-
     for i in range(days_back, -1, -1):
         dt = now_ist - timedelta(days=i)
         if dt.weekday() >= 5:
@@ -629,7 +606,7 @@ def fetch_wikipedia_summary(company_name: str) -> str:
     try:
         slug = urllib.parse.quote(clean.replace(" ", "_"))
         url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{slug}"
-        resp = requests.get(url, headers=WIKI_HEADERS, timeout=6)
+        resp = requests.get(url, headers=WIKI_HEADERS, timeout=5)
         if resp.status_code == 200:
             data = resp.json()
             if data.get("type") == "standard":
@@ -695,8 +672,6 @@ def enrich_profiles_cache(symbols_by_turnover: list, nse_name_map: dict, cache: 
 
     if updated > 0:
         save_profiles_cache(cache)
-        with_sum = sum(1 for v in cache.values() if v.get("sum"))
-        print(f"Updated {updated} NSE profiles (total with descriptions: {with_sum}/{len(cache)})")
     return cache
 
 
@@ -751,9 +726,7 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=45)
             if resp.status_code != 200:
-                print(f"Gemini LLM batch {b_idx + 1} HTTP {resp.status_code}: {resp.text[:180]}")
                 break
-
             raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(raw_text)
             valid_set = set(allowed_pairs)
@@ -768,14 +741,12 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
                         cache[sym_u]["ai_s"] = s_val
                         cache[sym_u]["llm_v"] = 2
                         classified_count += 1
-            time.sleep(0.5)
-        except Exception as e:
-            print(f"Gemini LLM batch {b_idx + 1} skip: {e}")
+            time.sleep(0.4)
+        except Exception:
             break
 
     if classified_count > 0:
         save_profiles_cache(cache)
-        print(f"Gemini LLM semantically classified {classified_count} NSE stocks")
     return cache
 
 
@@ -902,6 +873,7 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
 
 
 def fetch_zerodha_intraday(symbols: list):
+    """Fetches real-time quotes from Zerodha Kite Connect in batches of 500 (~2s for 2,200 stocks)."""
     api_key = os.getenv("KITE_API_KEY", "").strip()
     access_token = os.getenv("KITE_ACCESS_TOKEN", "").strip()
     if not api_key or not access_token:
@@ -927,37 +899,68 @@ def fetch_zerodha_intraday(symbols: list):
                         "prev_close": prev_close,
                         "volume": int(q.get("volume", 0)),
                     }
-            time.sleep(0.4)
+            time.sleep(0.35)
         return live_data if live_data else None
     except Exception as e:
         print(f"Zerodha intraday fallback triggered: {e}")
         return None
 
 
-def fetch_yfinance_fallback(symbols: list):
-    try:
-        tickers = [f"{s}.NS" for s in symbols]
-        df = yf.download(tickers, period="5d", interval="1d", group_by="ticker", threads=True, progress=False)
-        live_data = {}
-        for s in symbols:
-            t = f"{s}.NS"
-            try:
-                sub = df[t].dropna() if len(symbols) > 1 else df.dropna()
-                if len(sub) >= 2:
-                    ltp = float(sub["Close"].iloc[-1])
-                    prev = float(sub["Close"].iloc[-2])
-                    vol = int(sub["Volume"].iloc[-1])
-                    live_data[s] = {
-                        "price": ltp,
-                        "prev_close": prev,
-                        "volume": vol,
-                    }
-            except Exception:
+def fetch_yfinance_intraday_15m(symbols: list, today_iso: str):
+    """Fetches actual 15-minute intraday candles for today across all NSE stocks (~15s total)."""
+    live_data = {}
+    chunk_size = 450
+
+    for i in range(0, len(symbols), chunk_size):
+        chunk = symbols[i : i + chunk_size]
+        tickers = [f"{s}.NS" for s in chunk]
+        try:
+            df = yf.download(
+                tickers,
+                period="2d",
+                interval="15m",
+                group_by="ticker",
+                threads=True,
+                progress=False,
+            )
+            if df is None or df.empty:
                 continue
-        return live_data if live_data else None
-    except Exception as e:
-        print(f"yfinance fallback error: {e}")
-        return None
+
+            avail = set(df.columns.get_level_values(0)) if len(chunk) > 1 else {tickers[0]}
+            for s in chunk:
+                t = f"{s}.NS"
+                if t not in avail:
+                    continue
+                try:
+                    sub = df[t].dropna(subset=["Close"]) if len(chunk) > 1 else df.dropna(subset=["Close"])
+                    if sub.empty:
+                        continue
+                    # Convert UTC index to IST and isolate today's session bars
+                    idx_ist = sub.index.tz_convert(IST) if sub.index.tz is not None else sub.index.tz_localize("UTC").tz_convert(IST)
+                    today_mask = idx_ist.strftime("%Y-%m-%d") == today_iso
+                    today_bars = sub[today_mask]
+                    prev_bars = sub[~today_mask]
+
+                    if today_bars.empty:
+                        continue
+
+                    ltp = float(today_bars["Close"].iloc[-1])
+                    vol = int(today_bars["Volume"].fillna(0).sum())
+                    prev_close = float(prev_bars["Close"].iloc[-1]) if not prev_bars.empty else ltp
+
+                    if ltp > 0:
+                        live_data[s] = {
+                            "price": ltp,
+                            "prev_close": prev_close,
+                            "volume": vol,
+                        }
+                except Exception:
+                    continue
+            time.sleep(0.25)
+        except Exception as e:
+            print(f"yfinance 15m chunk warning: {e}")
+
+    return live_data if live_data else None
 
 
 def extract_close(entry):
@@ -978,6 +981,38 @@ def pct_change(curr, past):
     return 0.0
 
 
+def build_split_adjusted_series(sym: str, hist_dates: list, history: dict, live_prev_close: float = None):
+    """Builds a split/bonus-adjusted close list for a stock so corporate actions (like SPAL) never distort 1W-6M %."""
+    raw = []
+    for d in hist_dates:
+        c = extract_close(history[d].get(sym))
+        if c and c > 0:
+            raw.append((d, float(c)))
+    if not raw:
+        return []
+
+    # 1. Anchor latest historical close to live_prev_close if an overnight split/bonus occurred since last Bhavcopy
+    adj_closes = [c for _, c in raw]
+    if live_prev_close and live_prev_close > 0:
+        ratio_latest = live_prev_close / adj_closes[-1]
+        if ratio_latest < 0.72 or ratio_latest > 1.38:
+            adj_closes = [c * ratio_latest for c in adj_closes]
+
+    # 2. Walk backwards through history to neutralize any historical overnight split/bonus (>38% gap)
+    cum_factor = 1.0
+    normalized = [0.0] * len(adj_closes)
+    normalized[-1] = adj_closes[-1]
+    for idx in range(len(adj_closes) - 2, -1, -1):
+        newer = adj_closes[idx + 1]
+        older = adj_closes[idx]
+        step_ratio = older / newer if newer > 0 else 1.0
+        if step_ratio > 1.38 or step_ratio < 0.65:
+            cum_factor *= (newer / older)
+        normalized[idx] = older * cum_factor
+
+    return normalized
+
+
 def build_dashboard_json():
     themes_df = pd.read_csv(THEMES_FILE)
     themes_df["Theme"] = themes_df["Theme"].str.strip().map(lambda t: THEME_ALIAS_MAP.get(t, t))
@@ -985,21 +1020,27 @@ def build_dashboard_json():
     themes_df["Symbol"] = themes_df["Symbol"].str.strip().str.upper()
 
     mapped_symbols = set(themes_df["Symbol"].unique().tolist())
-    nse_name_map = fetch_nse_equity_names()
 
     now_ist = datetime.now(IST)
-    history = load_history()
-    history = backfill_history(history, mapped_symbols, nse_name_map, days_back=195)
-    sorted_dates = sorted(history.keys())
-
-    latest_date = sorted_dates[-1] if sorted_dates else None
-    all_universe = sorted(
-        list(mapped_symbols | (set(history[latest_date].keys()) if latest_date else set()))
-    )
-
+    today_iso = now_ist.strftime("%Y-%m-%d")
     is_market_hours = (
         now_ist.weekday() < 5
         and ((now_ist.hour == 9 and now_ist.minute >= 15) or (10 <= now_ist.hour <= 15))
+    )
+
+    history = load_history()
+
+    # Only run heavy Bhavcopy backfill & EQUITY_L fetch outside market hours so intraday updates stay fast (~15s)
+    if not is_market_hours or not history:
+        nse_name_map = fetch_nse_equity_names()
+        history = backfill_history(history, mapped_symbols, nse_name_map, days_back=195)
+    else:
+        nse_name_map = {}
+
+    sorted_dates = sorted(history.keys())
+    latest_date = sorted_dates[-1] if sorted_dates else None
+    all_universe = sorted(
+        list(mapped_symbols | (set(history[latest_date].keys()) if latest_date else set()))
     )
 
     current_quotes = {}
@@ -1011,174 +1052,13 @@ def build_dashboard_json():
         kite_quotes = fetch_zerodha_intraday(all_universe)
         if kite_quotes:
             current_quotes = kite_quotes
-            source_label = "10m Update • Zerodha API & NSE EOD"
+            source_label = "Live 10m • Zerodha Kite & NSE EOD"
         else:
-            yf_quotes = fetch_yfinance_fallback(sorted(list(mapped_symbols)))
+            yf_quotes = fetch_yfinance_intraday_15m(all_universe, today_iso)
             if yf_quotes:
                 current_quotes = yf_quotes
-                source_label = "15m Fallback • Intraday & NSE EOD"
+                source_label = "Intraday 15m • Yahoo & NSE EOD"
 
-    if not current_quotes and sorted_dates:
-        prev_date = sorted_dates[-2] if len(sorted_dates) >= 2 else latest_date
-        for sym in all_universe:
-            curr_entry = history[latest_date].get(sym)
-            prev_entry = history[prev_date].get(sym, curr_entry)
-            curr_px = extract_close(curr_entry)
-            prev_px = extract_close(prev_entry)
-            if curr_px:
-                current_quotes[sym] = {
-                    "price": curr_px,
-                    "prev_close": prev_px,
-                    "volume": extract_vol(curr_entry),
-                }
-        source_label = f"NSE EOD Bhavcopy ({latest_date})"
-
-    def get_past_close(sym, trading_days_ago):
-        if not sorted_dates:
-            return None
-        hist_dates = [d for d in sorted_dates if d != now_ist.strftime("%Y-%m-%d")] or sorted_dates
-        idx = max(0, len(hist_dates) - trading_days_ago)
-        for offset in range(idx, len(hist_dates)):
-            val = extract_close(history[hist_dates[offset]].get(sym))
-            if val:
-                return val
-        return None
-
-    stock_metrics = {}
-    for sym in all_universe:
-        q = current_quotes.get(sym)
-        if not q:
-            continue
-        px = q["price"]
-        vol = q.get("volume", 0)
-        stock_metrics[sym] = {
-            "symbol": sym,
-            "price": round(px, 2),
-            "volume": vol,
-            "r1d": pct_change(px, q["prev_close"]),
-            "r1w": pct_change(px, get_past_close(sym, 5)),
-            "r1m": pct_change(px, get_past_close(sym, 21)),
-            "r3m": pct_change(px, get_past_close(sym, 63)),
-            "r6m": pct_change(px, get_past_close(sym, 126)),
-        }
-
-    unmapped_by_turnover = sorted(
-        [s for s in stock_metrics.keys() if s not in mapped_symbols],
-        key=lambda s: stock_metrics[s]["price"] * stock_metrics[s]["volume"],
-        reverse=True,
-    )
-
-    allowed_pairs = sorted(
-        list(
-            set(zip(themes_df["Theme"], themes_df["SubTheme"]))
-            | set(YF_INDUSTRY_MAP.values())
-            | {(r["theme"], r["subtheme"]) for r in SCORED_SUBTHEMES}
-        )
-    )
-
-    profiles_cache = load_profiles_cache()
-    if INCLUDE_ALL_NSE_EQUITIES:
-        profiles_cache = enrich_profiles_cache(unmapped_by_turnover, nse_name_map, profiles_cache)
-        profiles_cache = classify_with_gemini_llm(unmapped_by_turnover, nse_name_map, profiles_cache, allowed_pairs)
-
-    hierarchy = {}
-    all_unique_loaded = {}
-
-    for _, row in themes_df.iterrows():
-        t_name = row["Theme"]
-        s_name = row["SubTheme"]
-        sym = row["Symbol"]
-        if sym in stock_metrics:
-            hierarchy.setdefault(t_name, {}).setdefault(s_name, {})[sym] = stock_metrics[sym]
-            all_unique_loaded[sym] = stock_metrics[sym]
-
-    if INCLUDE_ALL_NSE_EQUITIES:
-        for sym in unmapped_by_turnover:
-            m = stock_metrics[sym]
-            t_name, s_name = classify_nse_stock_smart(
-                sym,
-                nse_name_map.get(sym, ""),
-                profiles_cache.get(sym, {}),
-            )
-            hierarchy.setdefault(t_name, {}).setdefault(s_name, {})[sym] = m
-            all_unique_loaded[sym] = m
-
-    themes_output = []
-    for t_name, sub_dict in hierarchy.items():
-        subthemes_output = []
-        theme_stocks_seen = {}
-
-        for s_name, sym_map in sub_dict.items():
-            stocks_list = sorted(list(sym_map.values()), key=lambda x: x["r1d"], reverse=True)
-            if not stocks_list:
-                continue
-            for st in stocks_list:
-                theme_stocks_seen[st["symbol"]] = st
-            n = len(stocks_list)
-            subthemes_output.append(
-                {
-                    "name": s_name,
-                    "count": n,
-                    "r1d": round(sum(s["r1d"] for s in stocks_list) / n, 2),
-                    "r1w": round(sum(s["r1w"] for s in stocks_list) / n, 2),
-                    "r1m": round(sum(s["r1m"] for s in stocks_list) / n, 2),
-                    "r3m": round(sum(s["r3m"] for s in stocks_list) / n, 2),
-                    "r6m": round(sum(s["r6m"] for s in stocks_list) / n, 2),
-                    "advancers": sum(1 for s in stocks_list if s["r1d"] > 0),
-                    "decliners": sum(1 for s in stocks_list if s["r1d"] < 0),
-                    "leader": stocks_list[0]["symbol"],
-                    "stocks": stocks_list,
-                }
-            )
-
-        if not theme_stocks_seen:
-            continue
-
-        all_t_stocks = list(theme_stocks_seen.values())
-        tn = len(all_t_stocks)
-        subthemes_output.sort(key=lambda x: x["r1d"], reverse=True)
-
-        themes_output.append(
-            {
-                "name": t_name,
-                "subtheme_count": len(subthemes_output),
-                "stock_count": tn,
-                "r1d": round(sum(s["r1d"] for s in all_t_stocks) / tn, 2),
-                "r1w": round(sum(s["r1w"] for s in all_t_stocks) / tn, 2),
-                "r1m": round(sum(s["r1m"] for s in all_t_stocks) / tn, 2),
-                "r3m": round(sum(s["r3m"] for s in all_t_stocks) / tn, 2),
-                "r6m": round(sum(s["r6m"] for s in all_t_stocks) / tn, 2),
-                "advancers": sum(1 for s in all_t_stocks if s["r1d"] > 0),
-                "decliners": sum(1 for s in all_t_stocks if s["r1d"] < 0),
-                "leader": max(all_t_stocks, key=lambda x: x["r1d"])["symbol"],
-                "subthemes": subthemes_output,
-            }
-        )
-
-    themes_output.sort(key=lambda x: x["r1d"], reverse=True)
-
-    total_adv = sum(1 for s in all_unique_loaded.values() if s["r1d"] > 0)
-    total_dec = sum(1 for s in all_unique_loaded.values() if s["r1d"] < 0)
-
-    payload = {
-        "updated_at": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-        "source": source_label,
-        "market_status": market_status,
-        "summary": {
-            "themes": len(themes_output),
-            "subthemes": sum(t["subtheme_count"] for t in themes_output),
-            "stocks": len(all_unique_loaded),
-            "advancers": total_adv,
-            "decliners": total_dec,
-        },
-        "themes": themes_output,
-    }
-
-    os.makedirs(DATA_DIR, exist_ok=True)
-    with open(OUTPUT_FILE, "w") as f:
-        json.dump(payload, f, indent=2)
-    print(f"Successfully wrote {OUTPUT_FILE} ({len(themes_output)} themes, {len(all_unique_loaded)} stocks)")
-
-
-if __name__ == "__main__":
-    build_dashboard_json()
+    # Fill any symbols without intraday ticks from latest NSE Bhavcopy EOD so all ~2,200 stocks stay loaded all day
+    if sorted_dates:
+        prev_date = sorted_dates[-2] if len(sorted_dates) >=
