@@ -3,13 +3,17 @@ name: Update NSE Theme Tracker Data
 on:
   workflow_dispatch:
   schedule:
-    # Every 10 mins from 03:45 UTC (09:15 IST) to 10:05 UTC (15:35 IST), Mon-Fri
+    # Every 10 mins during NSE market hours (09:15 - 15:35 IST = 03:45 - 10:05 UTC), Mon-Fri
     - cron: "*/10 3-10 * * 1-5"
-    # Official NSE Bhavcopy EOD at 13:00 UTC (18:30 IST), Mon-Fri
+    # Post-close EOD NSE Bhavcopy settlement (18:30 IST = 13:00 UTC), Mon-Fri
     - cron: "0 13 * * 1-5"
 
 permissions:
   contents: write
+
+concurrency:
+  group: nse-theme-tracker-update
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -24,12 +28,13 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install pandas requests kiteconnect yfinance
+        run: pip install pandas requests yfinance kiteconnect
 
-      - name: Fetch NSE / Zerodha data & build JSON
+      - name: Fetch NSE market data & build JSON
         env:
           KITE_API_KEY: ${{ secrets.KITE_API_KEY }}
           KITE_ACCESS_TOKEN: ${{ secrets.KITE_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python update_data.py
 
       - name: Commit updated JSON
@@ -37,5 +42,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "chore: update NSE theme data"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update NSE theme data"
+            git pull --rebase origin main
+            git push
+          fi
