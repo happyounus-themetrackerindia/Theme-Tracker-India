@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import traceback
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
@@ -440,55 +441,49 @@ SCORED_SUBTHEMES = [
 ]
 
 
-def load_history():
-    if os.path.exists(HISTORY_FILE):
-        with open(HISTORY_FILE, "r") as f:
-            return json.load(f)
-    return {}
+def load_json_safe(path: str, default):
+    if os.path.exists(path):
+        try:
+            with open(path, "r") as f:
+                data = json.load(f)
+                return data if isinstance(data, type(default)) else default
+        except Exception as e:
+            print(f"Cache read warning ({path}): {e}")
+    return default
 
 
-def save_history(history):
+def save_json(path: str, data):
     os.makedirs(DATA_DIR, exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(data, f)
+
+
+def save_history(history: dict):
     sorted_dates = sorted(history.keys())[-140:]
     trimmed = {d: history[d] for d in sorted_dates}
-    with open(HISTORY_FILE, "w") as f:
-        json.dump(trimmed, f)
+    save_json(HISTORY_FILE, trimmed)
     return trimmed
 
 
 def load_cache_meta():
     if os.path.exists(SYMBOLS_CACHE_FILE):
-        with open(SYMBOLS_CACHE_FILE, "r") as f:
-            data = json.load(f)
-            if isinstance(data, list):
-                return {"symbols": set(data), "all_eq": False}
-            return {
-                "symbols": set(data.get("symbols", [])),
-                "all_eq": bool(data.get("all_eq", False)),
-            }
+        try:
+            with open(SYMBOLS_CACHE_FILE, "r") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    return {"symbols": set(data), "all_eq": False}
+                if isinstance(data, dict):
+                    return {
+                        "symbols": set(data.get("symbols", [])),
+                        "all_eq": bool(data.get("all_eq", False)),
+                    }
+        except Exception:
+            pass
     return {"symbols": set(), "all_eq": False}
 
 
 def save_cache_meta(symbols: set, all_eq: bool):
-    os.makedirs(DATA_DIR, exist_ok=True)
-    with open(SYMBOLS_CACHE_FILE, "w") as f:
-        json.dump({"symbols": sorted(list(symbols)), "all_eq": all_eq}, f)
-
-
-def load_profiles_cache():
-    if os.path.exists(PROFILES_CACHE_FILE):
-        try:
-            with open(PROFILES_CACHE_FILE, "r") as f:
-                return json.load(f)
-        except Exception:
-            return {}
-    return {}
-
-
-def save_profiles_cache(cache: dict):
-    os.makedirs(DATA_DIR, exist_ok=True)
-    with open(PROFILES_CACHE_FILE, "w") as f:
-        json.dump(cache, f)
+    save_json(SYMBOLS_CACHE_FILE, {"symbols": sorted(list(symbols)), "all_eq": all_eq})
 
 
 def fetch_nse_equity_names() -> dict:
@@ -505,8 +500,9 @@ def fetch_nse_equity_names() -> dict:
         for _, row in df.iterrows():
             sym = str(row["SYMBOL"]).strip().upper()
             cname = str(row["NAME OF COMPANY"]).strip()
-            if sym and cname:
+            if sym and cname and sym != "NAN":
                 name_map[sym] = cname
+        print(f"Loaded {len(name_map)} NSE company names from EQUITY_L.csv")
         return name_map
     except Exception as e:
         print(f"EQUITY_L.csv skip: {e}")
@@ -522,7 +518,7 @@ def fetch_nse_bhavcopy_for_date(dt: datetime, mapped_symbols: set, include_all_e
             return None
         df = pd.read_csv(io.StringIO(resp.text))
         df.columns = [c.strip() for c in df.columns]
-        if "SYMBOL" not in df.columns or "SERIES" not in df.columns:
+        if "SYMBOL" not in df.columns or "SERIES" not in df.columns or "CLOSE_PRICE" not in df.columns:
             return None
 
         df["SYMBOL"] = df["SYMBOL"].astype(str).str.strip().str.upper()
@@ -536,22 +532,30 @@ def fetch_nse_bhavcopy_for_date(dt: datetime, mapped_symbols: set, include_all_e
         else:
             df = df[df["SERIES"].isin(["EQ", "BE", "BZ", "SM", "ST", "SZ"]) & df["SYMBOL"].isin(mapped_symbols)]
 
-        if "DATE1" in df.columns and not df.empty:
-            actual_date = pd.to_datetime(df["DATE1"].iloc[0].strip()).strftime("%Y-%m-%d")
-        else:
-            actual_date = dt.strftime("%Y-%m-%d")
+        if df.empty:
+            return None
+
+        df["CLOSE_NUM"] = pd.to_numeric(df["CLOSE_PRICE"], errors="coerce")
+        df["PREV_NUM"] = pd.to_numeric(df.get("PREV_CLOSE", df["CLOSE_PRICE"]), errors="coerce")
+        df["VOL_NUM"] = pd.to_numeric(df.get("TTL_TRD_QNTY", 0), errors="coerce").fillna(0)
+        df = df[df["CLOSE_NUM"].notna() & (df["CLOSE_NUM"] > 0)]
+        if df.empty:
+            return None
+
+        actual_date = dt.strftime("%Y-%m-%d")
+        if "DATE1" in df.columns:
+            try:
+                actual_date = pd.to_datetime(str(df["DATE1"].iloc[0]).strip()).strftime("%Y-%m-%d")
+            except Exception:
+                pass
 
         records = {}
         for _, row in df.iterrows():
             sym = row["SYMBOL"]
-            close_px = float(row["CLOSE_PRICE"])
-            prev_px = float(row["PREV_CLOSE"])
-            vol = int(float(row["TTL_TRD_QNTY"])) if "TTL_TRD_QNTY" in df.columns else 0
-            records[sym] = {
-                "close": close_px,
-                "prev_close": prev_px,
-                "volume": vol,
-            }
+            close_px = float(row["CLOSE_NUM"])
+            prev_px = float(row["PREV_NUM"]) if pd.notna(row["PREV_NUM"]) and row["PREV_NUM"] > 0 else close_px
+            vol = int(float(row["VOL_NUM"]))
+            records[sym] = {"close": close_px, "prev_close": prev_px, "volume": vol}
         return actual_date, records
     except Exception as e:
         print(f"Bhavcopy skip {date_str}: {e}")
@@ -565,6 +569,11 @@ def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, day
     newly_added_symbols = known_universe - meta["symbols"]
     mode_upgraded = INCLUDE_ALL_NSE_EQUITIES and not meta["all_eq"]
 
+    if mode_upgraded or not history:
+        print("Seeding NSE Bhavcopy history cache...")
+    elif newly_added_symbols:
+        print(f"Detected {len(newly_added_symbols)} new symbols. Backfilling...")
+
     for i in range(days_back, -1, -1):
         dt = now_ist - timedelta(days=i)
         if dt.weekday() >= 5:
@@ -572,7 +581,6 @@ def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, day
         iso_guess = dt.strftime("%Y-%m-%d")
         if i == 0 and now_ist.hour < 18:
             continue
-
         if iso_guess in history and not newly_added_symbols and not mode_upgraded:
             continue
 
@@ -584,7 +592,7 @@ def backfill_history(history: dict, mapped_symbols: set, nse_name_map: dict, day
             for s, r in records.items():
                 history[actual_date][s] = {"c": r["close"], "v": r["volume"]}
             print(f"Cached EOD Bhavcopy for {actual_date} ({len(records)} symbols)")
-            time.sleep(0.35)
+            time.sleep(0.3)
 
     save_cache_meta(known_universe, INCLUDE_ALL_NSE_EQUITIES)
     return save_history(history)
@@ -625,15 +633,9 @@ def fetch_single_nse_profile(sym: str, company_name: str):
         ind_key = str(info.get("industryKey") or "").strip().lower()
         sec_key = str(info.get("sectorKey") or "").strip().lower()
         best_name = str(info.get("longName") or info.get("shortName") or company_name or "").strip()
-
         if not summary:
             summary = fetch_wikipedia_summary(best_name)
-
-        return sym, {
-            "ik": ind_key,
-            "sk": sec_key,
-            "sum": summary[:1100],
-        }
+        return sym, {"ik": ind_key, "sk": sec_key, "sum": summary[:1100]}
     except Exception:
         summary = fetch_wikipedia_summary(company_name)
         return sym, {"ik": "", "sk": "", "sum": summary[:1100]} if summary else None
@@ -671,7 +673,7 @@ def enrich_profiles_cache(symbols_by_turnover: list, nse_name_map: dict, cache: 
             updated += 1
 
     if updated > 0:
-        save_profiles_cache(cache)
+        save_json(PROFILES_CACHE_FILE, cache)
     return cache
 
 
@@ -688,11 +690,9 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
         return cache
 
     taxonomy_text = "\n".join([f"- {t} > {st}" for t, st in allowed_pairs])
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-    headers = {
-        "Content-Type": "application/json",
-        "x-goog-api-key": api_key,
-    }
+    model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+    headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
 
     batch_size = 60
     batches = [to_classify[i : i + batch_size] for i in range(0, len(to_classify), batch_size)][:MAX_LLM_BATCHES_PER_RUN]
@@ -717,15 +717,13 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
 
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "thinkingConfig": {"thinkingLevel": "MINIMAL"},
-            },
+            "generationConfig": {"responseMimeType": "application/json"},
         }
 
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=45)
             if resp.status_code != 200:
+                print(f"Gemini batch {b_idx + 1} HTTP {resp.status_code}: {resp.text[:160]}")
                 break
             raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(raw_text)
@@ -742,20 +740,19 @@ def classify_with_gemini_llm(symbols_by_turnover: list, nse_name_map: dict, cach
                         cache[sym_u]["llm_v"] = 2
                         classified_count += 1
             time.sleep(0.4)
-        except Exception:
+        except Exception as e:
+            print(f"Gemini batch {b_idx + 1} skip: {e}")
             break
 
     if classified_count > 0:
-        save_profiles_cache(cache)
+        save_json(PROFILES_CACHE_FILE, cache)
     return cache
 
 
 def split_core_and_body(text: str):
     clean = re.sub(r"\s+", " ", (text or "").lower()).strip()
     sentences = re.split(r"(?<=[.!?])\s+", clean)
-    core = " ".join(sentences[:2])
-    body = " ".join(sentences[2:])
-    return core, body
+    return " ".join(sentences[:2]), " ".join(sentences[2:])
 
 
 def score_phrase_match(core_text: str, body_text: str, phrase: str, weight: int) -> float:
@@ -775,7 +772,6 @@ def score_phrase_match(core_text: str, body_text: str, phrase: str, weight: int)
 
 def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
     prof = profile or {}
-
     if prof.get("llm_v") == 2 and prof.get("ai_t") and prof.get("ai_s"):
         return (prof["ai_t"], prof["ai_s"])
 
@@ -790,9 +786,10 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
     for rule in SCORED_SUBTHEMES:
         if ik and rule["allowed_ik"] and ik not in rule["allowed_ik"]:
             continue
-        score = 0.0
-        for phrase, weight in rule["phrases"].items():
-            score += score_phrase_match(core_text, body_text, phrase, weight)
+        score = sum(
+            score_phrase_match(core_text, body_text, phrase, weight)
+            for phrase, weight in rule["phrases"].items()
+        )
         if score >= rule["threshold"] and score > best_score:
             best_score = score
             best_pair = (rule["theme"], rule["subtheme"])
@@ -873,18 +870,15 @@ def classify_nse_stock_smart(sym: str, company_name: str, profile: dict):
 
 
 def fetch_zerodha_intraday(symbols: list):
-    """Fetches real-time quotes from Zerodha Kite Connect in batches of 500 (~2s for 2,200 stocks)."""
     api_key = os.getenv("KITE_API_KEY", "").strip()
     access_token = os.getenv("KITE_ACCESS_TOKEN", "").strip()
     if not api_key or not access_token:
         return None
-
     try:
         from kiteconnect import KiteConnect
 
         kite = KiteConnect(api_key=api_key)
         kite.set_access_token(access_token)
-
         live_data = {}
         for i in range(0, len(symbols), 500):
             batch = [f"NSE:{s}" for s in symbols[i : i + 500]]
@@ -906,10 +900,10 @@ def fetch_zerodha_intraday(symbols: list):
         return None
 
 
-def fetch_yfinance_intraday_15m(symbols: list, today_iso: str):
-    """Fetches actual 15-minute intraday candles for today across all NSE stocks (~15s total)."""
+def fetch_yfinance_intraday(symbols: list, today_iso: str):
+    """Fetches 15-minute intraday candles safely across all NSE stocks."""
     live_data = {}
-    chunk_size = 450
+    chunk_size = 300
 
     for i in range(0, len(symbols), chunk_size):
         chunk = symbols[i : i + chunk_size]
@@ -926,53 +920,71 @@ def fetch_yfinance_intraday_15m(symbols: list, today_iso: str):
             if df is None or df.empty:
                 continue
 
-            avail = set(df.columns.get_level_values(0)) if len(chunk) > 1 else {tickers[0]}
+            is_multi = isinstance(df.columns, pd.MultiIndex)
+            lvl0 = set(df.columns.get_level_values(0)) if is_multi else set()
+
             for s in chunk:
                 t = f"{s}.NS"
-                if t not in avail:
-                    continue
                 try:
-                    sub = df[t].dropna(subset=["Close"]) if len(chunk) > 1 else df.dropna(subset=["Close"])
+                    if is_multi:
+                        if t not in lvl0:
+                            continue
+                        sub = df[t]
+                    else:
+                        if len(chunk) != 1:
+                            continue
+                        sub = df
+
+                    if "Close" not in sub.columns:
+                        continue
+                    sub = sub.dropna(subset=["Close"])
                     if sub.empty:
                         continue
-                    # Convert UTC index to IST and isolate today's session bars
+
                     idx_ist = sub.index.tz_convert(IST) if sub.index.tz is not None else sub.index.tz_localize("UTC").tz_convert(IST)
                     today_mask = idx_ist.strftime("%Y-%m-%d") == today_iso
                     today_bars = sub[today_mask]
                     prev_bars = sub[~today_mask]
-
                     if today_bars.empty:
                         continue
 
-                    ltp = float(today_bars["Close"].iloc[-1])
-                    vol = int(today_bars["Volume"].fillna(0).sum())
-                    prev_close = float(prev_bars["Close"].iloc[-1]) if not prev_bars.empty else ltp
+                    c_ser = today_bars["Close"]
+                    if isinstance(c_ser, pd.DataFrame):
+                        c_ser = c_ser.iloc[:, 0]
+                    ltp = float(c_ser.iloc[-1])
+
+                    vol = 0
+                    if "Volume" in today_bars.columns:
+                        v_ser = today_bars["Volume"]
+                        if isinstance(v_ser, pd.DataFrame):
+                            v_ser = v_ser.iloc[:, 0]
+                        vol = int(v_ser.fillna(0).sum())
+
+                    if not prev_bars.empty:
+                        p_ser = prev_bars["Close"]
+                        if isinstance(p_ser, pd.DataFrame):
+                            p_ser = p_ser.iloc[:, 0]
+                        prev_close = float(p_ser.iloc[-1])
+                    else:
+                        prev_close = ltp
 
                     if ltp > 0:
-                        live_data[s] = {
-                            "price": ltp,
-                            "prev_close": prev_close,
-                            "volume": vol,
-                        }
+                        live_data[s] = {"price": ltp, "prev_close": prev_close, "volume": vol}
                 except Exception:
                     continue
             time.sleep(0.25)
         except Exception as e:
-            print(f"yfinance 15m chunk warning: {e}")
+            print(f"yfinance 15m chunk {i} skip: {e}")
 
     return live_data if live_data else None
 
 
 def extract_close(entry):
-    if isinstance(entry, dict):
-        return entry.get("c")
-    return entry
+    return entry.get("c") if isinstance(entry, dict) else entry
 
 
 def extract_vol(entry):
-    if isinstance(entry, dict):
-        return entry.get("v", 0)
-    return 0
+    return entry.get("v", 0) if isinstance(entry, dict) else 0
 
 
 def pct_change(curr, past):
@@ -981,46 +993,49 @@ def pct_change(curr, past):
     return 0.0
 
 
-def build_split_adjusted_series(sym: str, hist_dates: list, history: dict, live_prev_close: float = None):
-    """Builds a split/bonus-adjusted close list for a stock so corporate actions (like SPAL) never distort 1W-6M %."""
+def build_split_adjusted_series(sym: str, base_dates: list, history: dict, anchor_px: float = None):
+    """Normalizes split/bonus jumps (e.g. 1:2, 1:5, 1:10 or 1:1 bonus) so 1W-6M returns stay accurate."""
     raw = []
-    for d in hist_dates:
+    for d in base_dates:
         c = extract_close(history[d].get(sym))
         if c and c > 0:
-            raw.append((d, float(c)))
-    if not raw:
+            raw.append(float(c))
+    if not raw or raw[-1] <= 0:
         return []
 
-    # 1. Anchor latest historical close to live_prev_close if an overnight split/bonus occurred since last Bhavcopy
-    adj_closes = [c for _, c in raw]
-    if live_prev_close and live_prev_close > 0:
-        ratio_latest = live_prev_close / adj_closes[-1]
-        if ratio_latest < 0.72 or ratio_latest > 1.38:
+    adj_closes = list(raw)
+    if anchor_px and anchor_px > 0:
+        ratio_latest = anchor_px / adj_closes[-1]
+        if ratio_latest >= 1.85 or ratio_latest <= 0.54:
             adj_closes = [c * ratio_latest for c in adj_closes]
 
-    # 2. Walk backwards through history to neutralize any historical overnight split/bonus (>38% gap)
     cum_factor = 1.0
     normalized = [0.0] * len(adj_closes)
     normalized[-1] = adj_closes[-1]
     for idx in range(len(adj_closes) - 2, -1, -1):
         newer = adj_closes[idx + 1]
         older = adj_closes[idx]
-        step_ratio = older / newer if newer > 0 else 1.0
-        if step_ratio > 1.38 or step_ratio < 0.65:
-            cum_factor *= (newer / older)
+        if newer > 0 and older > 0:
+            step_ratio = older / newer
+            if step_ratio >= 1.85 or step_ratio <= 0.54:
+                cum_factor *= (newer / older)
         normalized[idx] = older * cum_factor
 
     return normalized
 
 
 def build_dashboard_json():
-    themes_df = pd.read_csv(THEMES_FILE)
+    themes_df = pd.read_csv(THEMES_FILE, on_bad_lines="skip", dtype=str)
+    themes_df.columns = [c.strip() for c in themes_df.columns]
+    themes_df = themes_df.dropna(subset=["Theme", "SubTheme", "Symbol"])
     themes_df["Theme"] = themes_df["Theme"].str.strip().map(lambda t: THEME_ALIAS_MAP.get(t, t))
     themes_df["SubTheme"] = themes_df["SubTheme"].str.strip()
     themes_df["Symbol"] = themes_df["Symbol"].str.strip().str.upper()
+    themes_df = themes_df[
+        (themes_df["Theme"] != "") & (themes_df["SubTheme"] != "") & (themes_df["Symbol"] != "")
+    ]
 
     mapped_symbols = set(themes_df["Symbol"].unique().tolist())
-
     now_ist = datetime.now(IST)
     today_iso = now_ist.strftime("%Y-%m-%d")
     is_market_hours = (
@@ -1028,14 +1043,12 @@ def build_dashboard_json():
         and ((now_ist.hour == 9 and now_ist.minute >= 15) or (10 <= now_ist.hour <= 15))
     )
 
-    history = load_history()
+    history = load_json_safe(HISTORY_FILE, {})
+    nse_name_map = {}
 
-    # Only run heavy Bhavcopy backfill & EQUITY_L fetch outside market hours so intraday updates stay fast (~15s)
     if not is_market_hours or not history:
         nse_name_map = fetch_nse_equity_names()
         history = backfill_history(history, mapped_symbols, nse_name_map, days_back=195)
-    else:
-        nse_name_map = {}
 
     sorted_dates = sorted(history.keys())
     latest_date = sorted_dates[-1] if sorted_dates else None
@@ -1054,12 +1067,11 @@ def build_dashboard_json():
             current_quotes = kite_quotes
             source_label = "Live 10m • Zerodha Kite & NSE EOD"
         else:
-            yf_quotes = fetch_yfinance_intraday_15m(all_universe, today_iso)
+            yf_quotes = fetch_yfinance_intraday(all_universe, today_iso)
             if yf_quotes:
                 current_quotes = yf_quotes
                 source_label = "Intraday 15m • Yahoo & NSE EOD"
 
-    # Fill any symbols without intraday ticks from latest NSE Bhavcopy EOD so all ~2,200 stocks stay loaded all day
     if sorted_dates:
         prev_date = sorted_dates[-2] if len(sorted_dates) >= 2 else latest_date
         for sym in all_universe:
@@ -1069,10 +1081,9 @@ def build_dashboard_json():
             hist_prev_px = extract_close(prev_entry)
 
             if sym in current_quotes:
-                # Prefer official NSE Bhavcopy close as prev_close unless a split/bonus occurred overnight
                 if hist_curr_px and latest_date != today_iso:
                     yf_prev = current_quotes[sym]["prev_close"]
-                    if yf_prev > 0 and 0.72 <= (yf_prev / hist_curr_px) <= 1.38:
+                    if yf_prev > 0 and 0.54 <= (yf_prev / hist_curr_px) <= 1.85:
                         current_quotes[sym]["prev_close"] = hist_curr_px
             elif hist_curr_px:
                 current_quotes[sym] = {
@@ -1084,30 +1095,20 @@ def build_dashboard_json():
     if not is_market_hours and latest_date:
         source_label = f"NSE EOD Bhavcopy ({latest_date})"
 
-    hist_dates = [d for d in sorted_dates if d != today_iso] or sorted_dates
-    recent_20_dates = hist_dates[-20:]
+    # Base dates always end on the session immediately prior to the current quote price
+    if is_market_hours:
+        base_dates = [d for d in sorted_dates if d != today_iso] or sorted_dates
+    else:
+        base_dates = [d for d in sorted_dates if latest_date and d < latest_date] or sorted_dates
 
     stock_metrics = {}
-    avg_dv_20d_map = {}
-
     for sym in all_universe:
         q = current_quotes.get(sym)
         if not q:
             continue
         px = q["price"]
         vol = q.get("volume", 0)
-
-        # Compute 20-day average daily rupee turnover from Bhavcopy history for accurate RVOL
-        turnovers = []
-        for d in recent_20_dates:
-            e = history[d].get(sym)
-            c, v = extract_close(e), extract_vol(e)
-            if c and v:
-                turnovers.append(float(c) * float(v))
-        avg_dv_20d_map[sym] = (sum(turnovers) / len(turnovers)) if turnovers else (px * vol)
-
-        # Compute split-adjusted historical closes so corporate actions never distort 1W-6M %
-        adj_series = build_split_adjusted_series(sym, hist_dates, history, q.get("prev_close"))
+        adj_series = build_split_adjusted_series(sym, base_dates, history, q.get("prev_close"))
 
         def ret_from_adj(days_back):
             if not adj_series:
@@ -1128,7 +1129,7 @@ def build_dashboard_json():
 
     unmapped_by_turnover = sorted(
         [s for s in stock_metrics.keys() if s not in mapped_symbols],
-        key=lambda s: avg_dv_20d_map.get(s, 0),
+        key=lambda s: stock_metrics[s]["price"] * stock_metrics[s]["volume"],
         reverse=True,
     )
 
@@ -1140,8 +1141,7 @@ def build_dashboard_json():
         )
     )
 
-    profiles_cache = load_profiles_cache()
-    # Only scrape new profiles / run LLM outside market hours so intraday runs complete in ~15 seconds
+    profiles_cache = load_json_safe(PROFILES_CACHE_FILE, {})
     if INCLUDE_ALL_NSE_EQUITIES and not is_market_hours:
         if not nse_name_map:
             nse_name_map = fetch_nse_equity_names()
@@ -1152,9 +1152,7 @@ def build_dashboard_json():
     all_unique_loaded = {}
 
     for _, row in themes_df.iterrows():
-        t_name = row["Theme"]
-        s_name = row["SubTheme"]
-        sym = row["Symbol"]
+        t_name, s_name, sym = row["Theme"], row["SubTheme"], row["Symbol"]
         if sym in stock_metrics:
             hierarchy.setdefault(t_name, {}).setdefault(s_name, {})[sym] = stock_metrics[sym]
             all_unique_loaded[sym] = stock_metrics[sym]
@@ -1163,63 +1161,10 @@ def build_dashboard_json():
         for sym in unmapped_by_turnover:
             m = stock_metrics[sym]
             t_name, s_name = classify_nse_stock_smart(
-                sym,
-                nse_name_map.get(sym, ""),
-                profiles_cache.get(sym, {}),
+                sym, nse_name_map.get(sym, ""), profiles_cache.get(sym, {})
             )
             hierarchy.setdefault(t_name, {}).setdefault(s_name, {})[sym] = m
             all_unique_loaded[sym] = m
-
-    ticker_themes_map = {}
-    for t_name, sub_dict in hierarchy.items():
-        for s_name, sym_map in sub_dict.items():
-            for sym in sym_map.keys():
-                ticker_themes_map.setdefault(sym, set()).add(t_name)
-
-    def calc_flow_stats(stocks_list):
-        n = len(stocks_list)
-        r1d = round(sum(s["r1d"] for s in stocks_list) / n, 2)
-        r1w = round(sum(s["r1w"] for s in stocks_list) / n, 2)
-        r1m = round(sum(s["r1m"] for s in stocks_list) / n, 2)
-        r3m = round(sum(s["r3m"] for s in stocks_list) / n, 2)
-        r6m = round(sum(s["r6m"] for s in stocks_list) / n, 2)
-        adv = sum(1 for s in stocks_list if s["r1d"] > 0)
-        dec = sum(1 for s in stocks_list if s["r1d"] < 0)
-
-        tot_dv_today = 0.0
-        tot_dv_avg = 0.0
-        net_dv = 0.0
-        for s in stocks_list:
-            sym = s["symbol"]
-            dv_today = float(s["price"]) * float(s.get("volume", 0))
-            avg_dv = avg_dv_20d_map.get(sym, dv_today)
-            tot_dv_today += dv_today
-            tot_dv_avg += avg_dv
-            if s["r1d"] > 0:
-                net_dv += dv_today
-            elif s["r1d"] < 0:
-                net_dv -= dv_today
-
-        rvol = round(tot_dv_today / tot_dv_avg, 2) if tot_dv_avg > 0 else 1.0
-        accel = round(r1w - (r1m / 4.0), 2)
-        breadth_ratio = adv / max(1, n)
-        rvol_capped = min(rvol, 3.5)
-        flow_score = round(((r1d * 0.5) + (r1w * 0.3) + (accel * 0.2)) * rvol_capped * (0.5 + breadth_ratio), 2)
-
-        return {
-            "count": n,
-            "r1d": r1d,
-            "r1w": r1w,
-            "r1m": r1m,
-            "r3m": r3m,
-            "r6m": r6m,
-            "advancers": adv,
-            "decliners": dec,
-            "rvol": rvol,
-            "net_dv": round(net_dv, 0),
-            "accel": accel,
-            "flow_score": flow_score,
-        }
 
     themes_output = []
     for t_name, sub_dict in hierarchy.items():
@@ -1227,23 +1172,23 @@ def build_dashboard_json():
         theme_stocks_seen = {}
 
         for s_name, sym_map in sub_dict.items():
-            stocks_list = []
-            for sym, st in sym_map.items():
-                st_copy = dict(st)
-                other_themes = sorted([ot for ot in ticker_themes_map.get(sym, set()) if ot != t_name])
-                if other_themes:
-                    st_copy["also_in"] = other_themes
-                stocks_list.append(st_copy)
-                theme_stocks_seen[sym] = st_copy
-
+            stocks_list = sorted(list(sym_map.values()), key=lambda x: x["r1d"], reverse=True)
             if not stocks_list:
                 continue
-            stocks_list.sort(key=lambda x: x["r1d"], reverse=True)
-            stats = calc_flow_stats(stocks_list)
+            for st in stocks_list:
+                theme_stocks_seen[st["symbol"]] = st
+            n = len(stocks_list)
             subthemes_output.append(
                 {
                     "name": s_name,
-                    **stats,
+                    "count": n,
+                    "r1d": round(sum(s["r1d"] for s in stocks_list) / n, 2),
+                    "r1w": round(sum(s["r1w"] for s in stocks_list) / n, 2),
+                    "r1m": round(sum(s["r1m"] for s in stocks_list) / n, 2),
+                    "r3m": round(sum(s["r3m"] for s in stocks_list) / n, 2),
+                    "r6m": round(sum(s["r6m"] for s in stocks_list) / n, 2),
+                    "advancers": sum(1 for s in stocks_list if s["r1d"] > 0),
+                    "decliners": sum(1 for s in stocks_list if s["r1d"] < 0),
                     "leader": stocks_list[0]["symbol"],
                     "stocks": stocks_list,
                 }
@@ -1253,46 +1198,38 @@ def build_dashboard_json():
             continue
 
         all_t_stocks = list(theme_stocks_seen.values())
-        t_stats = calc_flow_stats(all_t_stocks)
-        subthemes_output.sort(key=lambda x: x["flow_score"], reverse=True)
+        tn = len(all_t_stocks)
+        subthemes_output.sort(key=lambda x: x["r1d"], reverse=True)
 
         themes_output.append(
             {
                 "name": t_name,
                 "subtheme_count": len(subthemes_output),
-                "stock_count": t_stats["count"],
-                "r1d": t_stats["r1d"],
-                "r1w": t_stats["r1w"],
-                "r1m": t_stats["r1m"],
-                "r3m": t_stats["r3m"],
-                "r6m": t_stats["r6m"],
-                "advancers": t_stats["advancers"],
-                "decliners": t_stats["decliners"],
-                "rvol": t_stats["rvol"],
-                "net_dv": t_stats["net_dv"],
-                "accel": t_stats["accel"],
-                "flow_score": t_stats["flow_score"],
+                "stock_count": tn,
+                "r1d": round(sum(s["r1d"] for s in all_t_stocks) / tn, 2),
+                "r1w": round(sum(s["r1w"] for s in all_t_stocks) / tn, 2),
+                "r1m": round(sum(s["r1m"] for s in all_t_stocks) / tn, 2),
+                "r3m": round(sum(s["r3m"] for s in all_t_stocks) / tn, 2),
+                "r6m": round(sum(s["r6m"] for s in all_t_stocks) / tn, 2),
+                "advancers": sum(1 for s in all_t_stocks if s["r1d"] > 0),
+                "decliners": sum(1 for s in all_t_stocks if s["r1d"] < 0),
                 "leader": max(all_t_stocks, key=lambda x: x["r1d"])["symbol"],
                 "subthemes": subthemes_output,
             }
         )
 
-    themes_output.sort(key=lambda x: x["flow_score"], reverse=True)
-
-    total_adv = sum(1 for s in all_unique_loaded.values() if s["r1d"] > 0)
-    total_dec = sum(1 for s in all_unique_loaded.values() if s["r1d"] < 0)
+    themes_output.sort(key=lambda x: x["r1d"], reverse=True)
 
     payload = {
         "updated_at": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-        "currency": "INR",
         "source": source_label,
         "market_status": market_status,
         "summary": {
             "themes": len(themes_output),
             "subthemes": sum(t["subtheme_count"] for t in themes_output),
             "stocks": len(all_unique_loaded),
-            "advancers": total_adv,
-            "decliners": total_dec,
+            "advancers": sum(1 for s in all_unique_loaded.values() if s["r1d"] > 0),
+            "decliners": sum(1 for s in all_unique_loaded.values() if s["r1d"] < 0),
         },
         "themes": themes_output,
     }
@@ -1304,4 +1241,8 @@ def build_dashboard_json():
 
 
 if __name__ == "__main__":
-    build_dashboard_json()
+    try:
+        build_dashboard_json()
+    except Exception:
+        traceback.print_exc()
+        raise
